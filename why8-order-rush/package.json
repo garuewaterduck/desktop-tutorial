@@ -1,0 +1,14 @@
+{
+  "name": "why8-order-rush",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Why8 · ออเดอร์ถล่มร้าน — เกมจำออเดอร์อาหารแบบเล่นหลายคน",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}
