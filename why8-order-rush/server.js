@@ -7,9 +7,11 @@ const { CATEGORIES, makeCard, gradeAnswer, shuffle } = require('./menu');
 
 const PORT = process.env.PORT || 3000;
 const app = express();
+app.set('trust proxy', true);
+app.get('/healthz', (req, res) => res.json({ ok: true, rooms: rooms.size }));
 app.use(express.static(path.join(__dirname, 'public')));
 const server = http.createServer(app);
-const io = new Server(server);
+const io = new Server(server, { pingInterval: 20000, pingTimeout: 25000 });
 
 const rooms = new Map();
 const uid = () => Math.random().toString(36).slice(2, 10);
@@ -310,4 +312,5 @@ io.on('connection', (socket) => {
 
 function cleanName(n) { return String(n || '').trim().slice(0, 16) || 'พนักงานใหม่'; }
 
-server.listen(PORT, () => console.log(`Why8 ออเดอร์ถล่มร้าน พร้อมที่ http://localhost:${PORT}`));
+process.on('uncaughtException', (e) => console.error('uncaught', e));
+server.listen(PORT, '0.0.0.0', () => console.log(`Why8 ออเดอร์ถล่มร้าน พร้อมที่ http://localhost:${PORT}`));

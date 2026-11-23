@@ -1,0 +1,11 @@
+# Render Blueprint — กด "New > Blueprint" แล้วเลือก repo นี้
+services:
+  - type: web
+    name: why8-order-rush
+    runtime: node
+    rootDir: why8-order-rush
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
