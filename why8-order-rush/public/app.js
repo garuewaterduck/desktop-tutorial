@@ -26,6 +26,7 @@ function nameOrErr() {
   return n;
 }
 $('#btn-create').onclick = () => { const n = nameOrErr(); if (n) socket.emit('create', { name: n }); };
+$('#btn-practice').onclick = () => { const n = nameOrErr(); if (n) socket.emit('create', { name: n, practice: true }); };
 $('#btn-join').onclick = () => {
   const n = nameOrErr(); if (!n) return;
   const code = $('#in-code').value.trim().toUpperCase();
@@ -95,7 +96,7 @@ function render() {
   renderPlayers();
   renderTables();
 
-  const key = [S.phase, S.round, S.countdown, S.showIndex, S.showing ? 1 : 0, S.serveIndex, S.phase === 'reveal' ? S.current && S.current.adjust : '', isHost(), S.phase === 'lobby' ? JSON.stringify(S.settings) + S.players.length + S.effectiveCardsPerPlayer : '', ['roundEnd', 'gameOver'].includes(S.phase) ? S.players.map((p) => p.score).join() : ''].join('|');
+  const key = [S.phase, S.round, S.countdown, S.showIndex, S.showing ? 1 : 0, S.serveIndex, S.phase === 'reveal' ? S.current && S.current.adjust : '', isHost(), S.phase === 'lobby' ? JSON.stringify(S.settings) + S.players.map((p) => p.id + p.bot).join() + S.effectiveCardsPerPlayer : '', ['roundEnd', 'gameOver'].includes(S.phase) ? S.players.map((p) => p.score).join() : ''].join('|');
   if (key !== viewKey) { viewKey = key; renderView(); }
 }
 
@@ -105,7 +106,7 @@ function renderPlayers() {
   const list = [...S.players].sort((a, b) => (S.phase === 'lobby' ? 0 : b.score - a.score));
   $('#players').innerHTML = list.map((p) => `
     <li class="${p.id === myId ? 'me' : ''} ${p.connected ? '' : 'off'} ${p.id === turnId ? 'turn' : ''}">
-      <span>${p.id === S.hostId ? '👑' : p.spectator ? '👀' : '🧑‍🍳'}</span>
+      <span>${p.id === S.hostId ? '👑' : p.bot ? '🤖' : p.spectator ? '👀' : '🧑‍🍳'}</span>
       <span class="pname">${esc(p.name)}${p.id === myId ? ' (เรา)' : ''}</span>
       ${typingNow.has(p.id) ? '<span class="typing">กำลังพิมพ์…</span>' : ''}
       ${S.phase === 'lobby' ? '' : `<span class="pscore">${p.score}</span>`}
@@ -170,6 +171,13 @@ function renderView() {
         <div class="setting"><div class="lbl">จำนวนรอบ<small>รอบหลังส่วนเสริมเยอะขึ้น</small></div>${seg('rounds', [[1, '1'], [2, '2'], [3, '3'], [5, '5']], st.rounds)}</div>
         <div class="setting"><div class="lbl">หมวดเมนู</div><div class="seg" id="cats">${catBtns}</div></div>
       </div>
+      <div class="panel">
+        <h3>🤖 บอทซ้อมมือ ${host ? '' : '<small class="muted">(หัวหน้าห้องเพิ่มได้)</small>'}</h3>
+        <p class="muted" style="margin:0 0 8px">${S.practice ? 'ห้องซ้อม — เล่นคนเดียวกับบอทได้เลย หรือชวนเพื่อนมาเพิ่มก็ได้' : 'เพิ่มบอทมาเล่นด้วยได้ ถ้าคนไม่ครบหรืออยากซ้อม'}</p>
+        ${S.players.filter((p) => p.bot).map((b) => `<div class="setting"><div class="lbl">🤖 ${esc(b.name)}</div>
+          <div class="seg" data-bot="${b.id}">${Object.entries(S.botLevels).map(([k, l]) => `<button data-lv="${k}" class="${b.bot === k ? 'on' : ''}" ${host ? '' : 'disabled'}>${l}</button>`).join('')}${host ? '<button data-lv="remove">✕</button>' : ''}</div></div>`).join('')}
+        ${host ? `<div class="seg" style="justify-content:flex-start;max-width:none;margin-top:8px">${Object.entries(S.botLevels).map(([k, l]) => `<button data-addbot="${k}">+ บอท${l}</button>`).join('')}</div>` : ''}
+      </div>
       ${host ? '<button id="btn-start" class="btn primary">เปิดร้าน! เริ่มเกม</button>' : '<p class="muted" style="text-align:center">รอหัวหน้าห้องกดเริ่ม…</p>'}
     </div>`;
     if (host) {
@@ -183,6 +191,8 @@ function renderView() {
         if (set.size) socket.emit('settings', { cats: [...set] });
       });
       $('#btn-start').onclick = () => socket.emit('start');
+      v.querySelectorAll('[data-addbot]').forEach((b) => b.onclick = () => socket.emit('addBot', { level: b.dataset.addbot }));
+      v.querySelectorAll('.seg[data-bot] button').forEach((b) => b.onclick = () => socket.emit('setBot', { id: b.parentElement.dataset.bot, level: b.dataset.lv }));
     }
     return;
   }

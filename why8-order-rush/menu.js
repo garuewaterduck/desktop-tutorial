@@ -220,3 +220,33 @@ function gradeAnswer(card, answer) {
 }
 
 module.exports = { CATEGORIES, MENU, makeCard, gradeAnswer, shuffle };
+
+// ---------- คำตอบของบอท (โหมดซ้อม) ----------
+const BOT_LEVELS = {
+  easy: { label: 'มือใหม่', dish: 0.85, item: 0.55, extra: 0.25 },
+  normal: { label: 'พนักงานประจำ', dish: 0.95, item: 0.75, extra: 0.12 },
+  hard: { label: 'หัวหน้าเชฟ', dish: 1, item: 0.92, extra: 0.03 },
+};
+function botAnswer(card, level) {
+  const L = BOT_LEVELS[level] || BOT_LEVELS.normal;
+  const m = MENU[card.menuIndex];
+  const words = [];
+  if (Math.random() < L.dish) words.push(pick(m.dish));
+  else words.push(pick(MENU.filter((o) => o.cat === m.cat && o !== m)).dish[0]);
+  for (const it of card.items) {
+    if (Math.random() < L.item) { words.push(it.value); continue; }
+    const g = m.groups.find((x) => x.name === it.group);
+    const others = g ? g.values.map((v) => v[0]).filter((v) => v !== it.value) : [];
+    if (others.length && Math.random() < 0.6) words.push(pick(others)); // จำสลับ
+    // ไม่งั้นลืมไปเลย
+  }
+  if (Math.random() < L.extra) {
+    const used = new Set(card.items.map((i) => i.group));
+    const free = m.groups.filter((g) => !used.has(g.name));
+    if (free.length) words.push(pick(pick(free).values)[0]);
+  }
+  return words.join(' ');
+}
+
+module.exports.botAnswer = botAnswer;
+module.exports.BOT_LEVELS = BOT_LEVELS;
