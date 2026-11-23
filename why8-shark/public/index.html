@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why8 · Shark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- หน้าเข้าห้อง -->
+  <section id="screen-join" class="screen">
+    <div class="join-card">
+      <div class="logo">🦈 <span>Why8</span></div>
+      <h1>SHARK</h1>
+      <p class="sub">ลงไพ่ใส่ปากฉลามทีละใบ <b>ห้ามซ้ำเลข</b>ที่อยู่ในปาก ไม่งั้นโดนงับ อวัยวะหาย!</p>
+      <label>ชื่อเล่น<input id="in-name" maxlength="16" placeholder="เช่น น้องเอ"></label>
+      <button id="btn-create" class="btn primary">เปิดห้องใหม่</button>
+      <div class="or">หรือ</div>
+      <div class="row">
+        <input id="in-code" maxlength="4" placeholder="รหัสห้อง" autocapitalize="characters">
+        <button id="btn-join" class="btn">เข้าห้อง</button>
+      </div>
+      <p id="join-err" class="err"></p>
+    </div>
+  </section>
+
+  <!-- หน้าเกม -->
+  <section id="screen-game" class="screen hidden">
+    <main id="stage">
+      <header class="topbar">
+        <div class="brand">🦈 Why8 · SHARK</div>
+        <div class="room">ห้อง <b id="room-code">----</b> <button id="btn-copy" class="chip" title="คัดลอกลิงก์ชวนเพื่อน">ชวนเพื่อน</button></div>
+        <button id="btn-sound" class="chip" title="เปิด/ปิดเสียง">🔊</button>
+        <div id="status" class="round"></div>
+      </header>
+      <div id="view" class="view"></div>
+    </main>
+
+    <aside id="side">
+      <div class="side-block">
+        <h3>ผู้เล่น</h3>
+        <ul id="players" class="players"></ul>
+      </div>
+      <div class="side-block chat">
+        <h3>แชท</h3>
+        <div id="chat-log" class="chat-log"></div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" maxlength="300" placeholder="พิมพ์แชท..." autocomplete="off">
+          <button class="btn small">ส่ง</button>
+        </form>
+      </div>
+    </aside>
+  </section>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

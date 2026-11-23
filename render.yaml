@@ -9,3 +9,12 @@ services:
     startCommand: node server.js
     healthCheckPath: /healthz
     autoDeploy: true
+  - type: web
+    name: why8-shark
+    runtime: node
+    rootDir: why8-shark
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
