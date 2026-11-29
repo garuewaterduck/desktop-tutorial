@@ -1,205 +1,772 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-29 22:42",
  "season": "2026/27",
  "source": "เบอร์เสื้อจาก Premier League / ESPN (ตรวจ 29 พ.ย. 2026)",
  "note": "Mitoma: บางเว็บระบุเบอร์ 22 แต่หน้า Premier League ระบุ 7",
- "statsSource": null,
+ "statsSource": "Fantasy Premier League (สถิติ Premier League เท่านั้น)",
  "players": [
   {
    "no": 1,
    "name": "Bart Verbruggen",
    "pos": "GK",
    "photo": "img/cut/bart-verbruggen.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 12,
+     "starts": 12,
+     "minutes": 1065,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 6,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 0,
+     "assists": 1,
+     "minutes": 9615,
+     "seasons": 4
+    },
+    "status": ""
+   },
+   "fplId": 109
   },
   {
    "no": 3,
    "name": "Jaouen Hadjam",
    "pos": "DF",
    "photo": "img/cut/jaouen-hadjam.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 3,
+     "starts": 0,
+     "minutes": 37,
+     "goals": 1,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 1,
+     "awayApps": 2
+    },
+    "plCareer": {
+     "goals": 1,
+     "assists": 0,
+     "minutes": 37,
+     "seasons": 1
+    },
+    "status": ""
+   },
+   "fplId": 614
   },
   {
    "no": 4,
    "name": "Pascal Struijk",
    "pos": "DF",
    "photo": "img/cut/pascal-struijk.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 5,
+     "starts": 2,
+     "minutes": 185,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 2,
+     "red": 1,
+     "homeApps": 3,
+     "awayApps": 2
+    },
+    "plCareer": {
+     "goals": 4,
+     "assists": 4,
+     "minutes": 9440,
+     "seasons": 5
+    },
+    "status": ""
+   },
+   "fplId": 328
   },
   {
    "no": 5,
    "name": "Lewis Dunk",
    "pos": "DF",
    "photo": "img/cut/lewis-dunk.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 10,
+     "starts": 9,
+     "minutes": 839,
+     "goals": 1,
+     "assists": 0,
+     "yellow": 2,
+     "red": 0,
+     "homeApps": 4,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 18,
+     "assists": 9,
+     "minutes": 27172,
+     "seasons": 10
+    },
+    "status": "Unspecified injury - 75% chance of playing"
+   },
+   "fplId": 116
   },
   {
    "no": 7,
    "name": "Kaoru Mitoma",
    "pos": "MF",
    "photo": "img/cut/kaoru-mitoma.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 0,
+     "starts": 0,
+     "minutes": 0,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 0,
+     "awayApps": 0
+    },
+    "plCareer": {
+     "goals": 23,
+     "assists": 22,
+     "minutes": 8107,
+     "seasons": 4
+    },
+    "status": "Hamstring injury - Expected back 2 Dec"
+   },
+   "fplId": 121
   },
   {
    "no": 8,
    "name": "Jack Hinshelwood",
    "pos": "MF",
    "photo": "img/cut/jack-hinshelwood.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 6,
+     "starts": 1,
+     "minutes": 180,
+     "goals": 3,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 3,
+     "awayApps": 3
+    },
+    "plCareer": {
+     "goals": 15,
+     "assists": 8,
+     "minutes": 4622,
+     "seasons": 5
+    },
+    "status": ""
+   },
+   "fplId": 123
   },
   {
    "no": 9,
    "name": "Stefanos Tzimas",
    "pos": "FW",
    "photo": "img/cut/stefanos-tzimas.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 0,
+     "starts": 0,
+     "minutes": 0,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 0,
+     "awayApps": 0
+    },
+    "plCareer": {
+     "goals": 1,
+     "assists": 1,
+     "minutes": 132,
+     "seasons": 1
+    },
+    "status": "Knee injury - Unknown return date"
+   },
+   "fplId": 137
   },
   {
    "no": 10,
    "name": "Georginio Rutter",
    "pos": "FW",
    "photo": "img/cut/georginio-rutter.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 9,
+     "starts": 3,
+     "minutes": 295,
+     "goals": 0,
+     "assists": 2,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 5,
+     "awayApps": 4
+    },
+    "plCareer": {
+     "goals": 8,
+     "assists": 14,
+     "minutes": 3985,
+     "seasons": 4
+    },
+    "status": ""
+   },
+   "fplId": 125
   },
   {
    "no": 11,
    "name": "Yankuba Minteh",
    "pos": "FW",
    "photo": "img/cut/yankuba-minteh.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 3,
+     "starts": 0,
+     "minutes": 39,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 2,
+     "awayApps": 1
+    },
+    "plCareer": {
+     "goals": 9,
+     "assists": 13,
+     "minutes": 4259,
+     "seasons": 3
+    },
+    "status": ""
+   },
+   "fplId": 122
   },
   {
    "no": 12,
    "name": "Promise David",
    "pos": "FW",
    "photo": null,
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 2,
+     "starts": 0,
+     "minutes": 23,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 1,
+     "red": 0,
+     "homeApps": 1,
+     "awayApps": 1
+    },
+    "plCareer": {
+     "goals": 0,
+     "assists": 0,
+     "minutes": 23,
+     "seasons": 1
+    },
+    "status": ""
+   },
+   "fplId": 594
   },
   {
    "no": 13,
    "name": "Pascal Groß",
    "pos": "MF",
    "photo": "img/cut/pascal-gro.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 12,
+     "starts": 12,
+     "minutes": 1045,
+     "goals": 4,
+     "assists": 6,
+     "yellow": 4,
+     "red": 0,
+     "homeApps": 6,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 35,
+     "assists": 60,
+     "minutes": 20128,
+     "seasons": 9
+    },
+    "status": ""
+   },
+   "fplId": 124
   },
   {
    "no": 14,
    "name": "Chema Andrés",
    "pos": "MF",
    "photo": "img/cut/chema-andres.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 9,
+     "starts": 8,
+     "minutes": 615,
+     "goals": 1,
+     "assists": 1,
+     "yellow": 4,
+     "red": 0,
+     "homeApps": 4,
+     "awayApps": 5
+    },
+    "plCareer": {
+     "goals": 1,
+     "assists": 1,
+     "minutes": 615,
+     "seasons": 1
+    },
+    "status": ""
+   },
+   "fplId": 639
   },
   {
    "no": 15,
    "name": "Ibrahim Osman",
    "pos": "FW",
    "photo": "img/cut/ibrahim-osman.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 4,
+     "starts": 0,
+     "minutes": 41,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 1,
+     "awayApps": 3
+    },
+    "plCareer": {
+     "goals": 0,
+     "assists": 0,
+     "minutes": 41,
+     "seasons": 1
+    },
+    "status": ""
+   },
+   "fplId": 600
   },
   {
    "no": 19,
    "name": "Charalampos Kostoulas",
    "pos": "FW",
    "photo": "img/cut/charalampos-kostoulas.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 12,
+     "starts": 9,
+     "minutes": 755,
+     "goals": 3,
+     "assists": 4,
+     "yellow": 1,
+     "red": 0,
+     "homeApps": 6,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 5,
+     "assists": 5,
+     "minutes": 1106,
+     "seasons": 2
+    },
+    "status": ""
+   },
+   "fplId": 138
   },
   {
    "no": 20,
    "name": "João Costinha",
    "pos": "DF",
    "photo": "img/cut/costinha.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 10,
+     "starts": 3,
+     "minutes": 442,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 2,
+     "red": 1,
+     "homeApps": 4,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 0,
+     "assists": 0,
+     "minutes": 442,
+     "seasons": 1
+    },
+    "status": "Suspended until 2 Dec"
+   },
+   "fplId": 119
   },
   {
    "no": 21,
    "name": "Olivier Boscagli",
    "pos": "DF",
    "photo": "img/cut/olivier-boscagli.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 12,
+     "starts": 12,
+     "minutes": 893,
+     "goals": 0,
+     "assists": 1,
+     "yellow": 5,
+     "red": 0,
+     "homeApps": 6,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 0,
+     "assists": 2,
+     "minutes": 1692,
+     "seasons": 2
+    },
+    "status": "Suspended until 5 Dec"
+   },
+   "fplId": 114
   },
   {
    "no": 23,
    "name": "Jason Steele",
    "pos": "GK",
    "photo": "img/cut/jason-steele.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 0,
+     "starts": 0,
+     "minutes": 0,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 0,
+     "awayApps": 0
+    },
+    "plCareer": {
+     "goals": 0,
+     "assists": 1,
+     "minutes": 3150,
+     "seasons": 4
+    },
+    "status": ""
+   },
+   "fplId": 111
   },
   {
    "no": 24,
    "name": "Ferdi Kadıoğlu",
    "pos": "DF",
    "photo": "img/cut/ferdi-kadoglu.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 9,
+     "starts": 8,
+     "minutes": 593,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 1,
+     "red": 0,
+     "homeApps": 4,
+     "awayApps": 5
+    },
+    "plCareer": {
+     "goals": 2,
+     "assists": 2,
+     "minutes": 4108,
+     "seasons": 3
+    },
+    "status": ""
+   },
+   "fplId": 113
   },
   {
    "no": 25,
    "name": "Diego Gómez",
    "pos": "MF",
    "photo": "img/cut/diego-gomez.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 12,
+     "starts": 12,
+     "minutes": 1018,
+     "goals": 2,
+     "assists": 3,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 6,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 8,
+     "assists": 5,
+     "minutes": 3642,
+     "seasons": 3
+    },
+    "status": ""
+   },
+   "fplId": 127
   },
   {
    "no": 26,
    "name": "Yasin Ayari",
    "pos": "MF",
    "photo": "img/cut/yasin-ayari.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 11,
+     "starts": 11,
+     "minutes": 882,
+     "goals": 3,
+     "assists": 1,
+     "yellow": 1,
+     "red": 0,
+     "homeApps": 6,
+     "awayApps": 5
+    },
+    "plCareer": {
+     "goals": 8,
+     "assists": 6,
+     "minutes": 4826,
+     "seasons": 4
+    },
+    "status": ""
+   },
+   "fplId": 129
   },
   {
    "no": 27,
    "name": "Mats Wieffer",
    "pos": "MF",
    "photo": "img/cut/mats-wieffer.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 5,
+     "starts": 2,
+     "minutes": 257,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 1,
+     "red": 0,
+     "homeApps": 3,
+     "awayApps": 2
+    },
+    "plCareer": {
+     "goals": 3,
+     "assists": 9,
+     "minutes": 3161,
+     "seasons": 3
+    },
+    "status": ""
+   },
+   "fplId": 130
   },
   {
    "no": 28,
    "name": "Evan Ferguson",
    "pos": "FW",
    "photo": "img/cut/evan-ferguson.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 0,
+     "starts": 0,
+     "minutes": 0,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 0,
+     "awayApps": 0
+    },
+    "plCareer": {
+     "goals": 13,
+     "assists": 3,
+     "minutes": 2705,
+     "seasons": 4
+    },
+    "status": "Ankle injury - Unknown return date"
+   },
+   "fplId": 139
   },
   {
    "no": 29,
    "name": "Maxim De Cuyper",
    "pos": "DF",
    "photo": "img/cut/maxim-de-cuyper.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 12,
+     "starts": 12,
+     "minutes": 987,
+     "goals": 2,
+     "assists": 4,
+     "yellow": 3,
+     "red": 0,
+     "homeApps": 6,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 4,
+     "assists": 7,
+     "minutes": 2391,
+     "seasons": 2
+    },
+    "status": ""
+   },
+   "fplId": 115
   },
   {
    "no": 30,
    "name": "Michael Svoboda",
    "pos": "DF",
    "photo": "img/cut/michael-svoboda.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 3,
+     "starts": 1,
+     "minutes": 80,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 3,
+     "awayApps": 0
+    },
+    "plCareer": {
+     "goals": 0,
+     "assists": 0,
+     "minutes": 80,
+     "seasons": 1
+    },
+    "status": ""
+   },
+   "fplId": 120
   },
   {
    "no": 33,
    "name": "Matt O'Riley",
    "pos": "MF",
    "photo": "img/cut/matt-o-riley.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 2,
+     "starts": 0,
+     "minutes": 10,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 1,
+     "awayApps": 1
+    },
+    "plCareer": {
+     "goals": 3,
+     "assists": 3,
+     "minutes": 1141,
+     "seasons": 3
+    },
+    "status": "Ankle injury - 75% chance of playing"
+   },
+   "fplId": 126
   },
   {
    "no": 35,
    "name": "Malick Yalcouyé",
    "pos": "MF",
    "photo": "img/cut/malick-yalcouye.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 10,
+     "starts": 3,
+     "minutes": 322,
+     "goals": 2,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 5,
+     "awayApps": 5
+    },
+    "plCareer": {
+     "goals": 2,
+     "assists": 0,
+     "minutes": 322,
+     "seasons": 1
+    },
+    "status": "Unspecified injury - Unknown return date"
+   },
+   "fplId": 605
   },
   {
    "no": 36,
    "name": "Zadok Yohanna",
    "pos": "FW",
    "photo": null,
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 1,
+     "starts": 0,
+     "minutes": 12,
+     "goals": 0,
+     "assists": 0,
+     "yellow": 0,
+     "red": 0,
+     "homeApps": 1,
+     "awayApps": 0
+    },
+    "plCareer": {
+     "goals": 0,
+     "assists": 0,
+     "minutes": 12,
+     "seasons": 1
+    },
+    "status": "Unspecified injury - Unknown return date"
+   },
+   "fplId": 135
   },
   {
    "no": 44,
    "name": "Luka Vušković",
    "pos": "DF",
    "photo": "img/cut/luka-vuskovic.png",
-   "stats": null
+   "stats": {
+    "season": {
+     "apps": 12,
+     "starts": 12,
+     "minutes": 1020,
+     "goals": 1,
+     "assists": 2,
+     "yellow": 1,
+     "red": 0,
+     "homeApps": 6,
+     "awayApps": 6
+    },
+    "plCareer": {
+     "goals": 1,
+     "assists": 2,
+     "minutes": 1020,
+     "seasons": 1
+    },
+    "status": "Unspecified injury - 75% chance of playing"
+   },
+   "fplId": 504
   }
- ]
+ ],
+ "gw": 12,
+ "nextFixture": {
+  "gw": 13,
+  "home": "BOU",
+  "away": "BHA",
+  "kickoff": "2026-12-02T20:15:00Z"
+ }
 }
