@@ -56,19 +56,22 @@
     "hs": 4,
     "as": 0,
     "comp": "UECL",
-    "date": "26 พ.ย."
+    "date": "26 พ.ย.",
+    "id": "2594705"
+   },
+   {
+    "r": "L",
+    "home": "BHA",
+    "away": "NEW",
+    "hs": 0,
+    "as": 1,
+    "comp": "PL",
+    "date": "29 พ.ย.",
+    "id": "2494114",
+    "iso": "2026-11-29T14:05:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "BHA",
-    "away": "NEW",
-    "comp": "PL",
-    "date": "29 พ.ย.",
-    "kick": "21:05",
-    "note": "วันนี้",
-    "venue": "Amex"
-   },
    {
     "home": "BOU",
     "away": "BHA",
@@ -84,6 +87,14 @@
     "date": "6 ธ.ค.",
     "kick": "00:30",
     "venue": "City Ground"
+   },
+   {
+    "home": "BHA",
+    "away": "MON",
+    "comp": "UECL",
+    "date": "11 ธ.ค.",
+    "kick": "03:00",
+    "venue": "Amex"
    }
   ]
  },
@@ -810,6 +821,64 @@
   "predicted": {
    "source": "Sports Mole / The False 9 / The Hard Tackle",
    "note": "ก่อนประกาศ: สื่อส่วนใหญ่คาด 4-2-3-1 ถกกันว่า Wieffer หรือ Kadıoğlu จะเล่น right-back และ Rutter หรือ Kostoulas เป็นหน้าเป้า"
+  }
+ },
+ "results": {
+  "2494114": {
+   "home": "BHA",
+   "away": "NEW",
+   "hs": 0,
+   "as": 1,
+   "comp": "PL",
+   "iso": "2026-11-29T14:05:00Z",
+   "goals": [
+    {
+     "min": "8",
+     "side": "A",
+     "player": "Barnes",
+     "note": "P"
+    }
+   ],
+   "reds": [],
+   "source": "TheSportsDB + beIN Sports / ESPN"
+  },
+  "2594705": {
+   "home": "BHA",
+   "away": "CRA",
+   "hs": 4,
+   "as": 0,
+   "comp": "UECL",
+   "iso": "2026-11-26T17:45:00Z",
+   "goals": [
+    {
+     "min": "3",
+     "side": "H",
+     "player": "Osman"
+    },
+    {
+     "min": "33",
+     "side": "H",
+     "player": "De Cuyper"
+    },
+    {
+     "min": "61",
+     "side": "H",
+     "player": "Kostoulas"
+    },
+    {
+     "min": "63",
+     "side": "H",
+     "player": "Osman"
+    }
+   ],
+   "reds": [
+    {
+     "min": "39",
+     "side": "A",
+     "player": "Screciu"
+    }
+   ],
+   "source": "TheSportsDB + UEFA / ESPN"
   }
  }
 }

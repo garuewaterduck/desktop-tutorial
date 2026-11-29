@@ -290,6 +290,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 .ftbox{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
 .ftbox label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--sub)}
 .ftbox select,.ftbox input{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;font:inherit}
+.evg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.evg label{min-width:0}.evg textarea{width:100%;box-sizing:border-box;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;font:inherit;font-size:14px;resize:vertical}
 .ftsc{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:end}
 .ftsc input{text-align:center;font-size:20px;font-weight:700}
 [hidden]{display:none!important}
@@ -319,7 +320,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 </div></nav>
 
 <div class="menu" id="menu" hidden role="menu">
-  <button class="mi" id="miReload" type="button" role="menuitem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><div><b>โหลดข่าวล่าสุด</b><small>ดึงข่าวที่ระบบเก็บไว้ล่าสุดมาแสดงทันที ใครก็กดได้</small></div></button>
+  <button class="mi" id="miReload" type="button" role="menuitem"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><div><b>โหลดข้อมูลล่าสุด</b><small>ผลบอลและโปรแกรมแบบสด พร้อมข่าวล่าสุดที่ระบบเก็บไว้ ทุกคนกดได้</small></div></button>
   <button class="mi" id="miFire" type="button" role="menuitem" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><div><b>สั่งหาข่าวใหม่ตอนนี้</b><small>ให้ระบบออกไปค้นข่าวรอบใหม่บนคลาวด์ ใช้เวลา 5–10 นาที</small></div></button>
   <a class="mi" id="miCtl" href="https://claude.ai/artifact/Bu3HGFDCVC5hNnTL6BEScG" target="_blank" rel="noopener" role="menuitem" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><div><b>สั่งหาข่าวใหม่ (แอดมิน)</b><small>เปิดหน้าควบคุมบน claude.ai แล้วสั่งจากที่นั่น ใช้ได้ทุกเครื่องที่ล็อกอิน Claude</small></div></a>
 </div>
@@ -347,8 +348,8 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
     <div class="poster-grid">
       <canvas id="poster" class="poster-prev" width="1080" height="1440" aria-label="ตัวอย่างโปสเตอร์"></canvas>
       <div style="display:flex;flex-direction:column;gap:12px">
-        <div class="mode" role="group" aria-label="แบบโปสเตอร์"><button type="button" data-mode="xi" aria-pressed="true">ภาพตัวจริง 11 คน</button><button type="button" data-mode="pre" aria-pressed="false">ป้ายก่อนเกม</button><button type="button" data-mode="ft" aria-pressed="false">ผลจบเกม (FT)</button></div>
-        <div class="ftbox" id="ftBox" hidden><label>นัด<select id="ftSel"></select></label><div class="ftsc"><label><span id="ftHn">เหย้า</span><input id="ftH" type="number" min="0" max="20" inputmode="numeric"></label><b>-</b><label><span id="ftAn">เยือน</span><input id="ftA" type="number" min="0" max="20" inputmode="numeric"></label></div><p class="hint">สกอร์ดึงจากผลล่าสุดที่ระบบเก็บไว้ แก้เองได้ถ้ายังไม่อัปเดต</p></div>
+        <div class="mode" role="group" aria-label="แบบโปสเตอร์"><button type="button" data-mode="xi" aria-pressed="true">ตัวจริง 11 คน</button><button type="button" data-mode="pre" aria-pressed="false">ก่อนเกม</button><button type="button" data-mode="ft" aria-pressed="false">ผล FT</button></div>
+        <div class="ftbox" id="ftBox" hidden><label>นัด<select id="ftSel"></select></label><div class="ftsc"><label><span id="ftHn">เหย้า</span><input id="ftH" type="number" min="0" max="20" inputmode="numeric"></label><b>-</b><label><span id="ftAn">เยือน</span><input id="ftA" type="number" min="0" max="20" inputmode="numeric"></label></div><div class="evg"><label>ประตู <span id="gHn"></span><textarea id="gH" rows="3" placeholder="8 Barnes (P)"></textarea></label><label>ประตู <span id="gAn"></span><textarea id="gA" rows="3"></textarea></label><label>ใบแดง <span id="rHn"></span><textarea id="rH" rows="1" placeholder="39 Screciu"></textarea></label><label>ใบแดง <span id="rAn"></span><textarea id="rA" rows="1"></textarea></label></div><p class="hint">หนึ่งบรรทัดต่อหนึ่งเหตุการณ์ พิมพ์นาทีตามด้วยชื่อ ใส่ (P) ถ้าเป็นจุดโทษ หรือ (OG) ถ้าทำเข้าประตูตัวเอง · ข้อมูลดึงจากผลล่าสุดที่ระบบเก็บไว้ แก้เองได้</p></div>
         <p class="hint" id="modeHint"></p>
         <div class="edit"><div class="edit-h"><b id="selName">แตะที่ภาพเพื่อเลือกชิ้นที่จะย้าย</b><button class="linkbtn" id="resetLayout" type="button">รีเซ็ตตำแหน่ง</button></div>
           <label class="size"><span>ขนาด</span><input id="selSize" type="range" min="40" max="180" step="1" value="100" disabled><span id="selSizeVal"></span></label>
@@ -356,7 +357,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
         <details class="fonts"><summary>ฟอนต์ในภาพ</summary><p class="hint" id="fontStatus"></p>
           <p class="hint">ถ้าเครื่องนี้ติดตั้ง Zuume Rough หรือ Bangkok ไว้ ระบบจะใช้ให้เอง ถ้าไม่ได้ติดตั้ง อัปโหลดไฟล์ฟอนต์ไว้ที่นี่ได้ (เก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น)</p>
           <div class="fbtns"><label class="btn"><input id="fontHead" type="file" accept=".otf,.ttf,.woff,.woff2" hidden>อัปโหลดฟอนต์อังกฤษ</label><label class="btn"><input id="fontThai" type="file" accept=".otf,.ttf,.woff,.woff2" hidden>อัปโหลดฟอนต์ไทย</label></div></details>
-        <button class="btn primary" id="saveBtn" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>บันทึกรูป (PNG 1080×1440)</button>
+        <button class="btn primary" id="saveBtn" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span id="saveLbl">บันทึกรูป (PNG)</span></button>
         <p class="hint">ชื่อทีม ตราสโมสร และเหย้า/เยือน เปลี่ยนตามนัดถัดไปให้เอง โลโก้แฟนคลับนกขาวอยู่ทุกภาพ</p>
       </div>
     </div>
@@ -526,15 +527,49 @@ $("#stX").onclick=()=>{$("#status").hidden=true};
 const SRV="Claude Code Remote",TRIG="trig_01T42T2y3XErzMTTpYGokYCt",RUN_KEY="wb-run";
 let mcp=null,poll=null;const rb=$("#refreshBtn"),menu=$("#menu");
 const inViewer=!!(window.claude&&window.claude.use);
-if(!inViewer)$("#miCtl").hidden=false;
+
 function openMenu(on){menu.hidden=!on;rb.setAttribute("aria-expanded",on)}
 function busy(on){rb.disabled=on;rb.classList.toggle("spin",on);rb.querySelector(".lbl").textContent=on?"กำลังหาข่าว…":"รีเฟรช"}
 const getRun=()=>{try{return JSON.parse(store.get(RUN_KEY)||"null")}catch(e){return null}};
 const setRun=v=>store.set(RUN_KEY,v?JSON.stringify(v):null);
 const fmtTime=t=>{try{return new Date(t).toLocaleTimeString("th-TH",{hour:"2-digit",minute:"2-digit"})}catch(e){return ""}};
+
+/* ---- live results from TheSportsDB (public, no key; works for every visitor) ---- */
+const TSDB="https://www.thesportsdb.com/api/v1/json/123/",TSDB_TEAM={133619:"BHA",134777:"NEW",134355:"BRE",133617:"HUL",133731:"GET",138188:"CRA",133823:"MON",133746:"PAO",133602:"LIV",133604:"ARS",133714:"PSG",133739:"BAR",133738:"RMA",133664:"FCB",133616:"TOT",134299:"CAM",133654:"KOE",133667:"MIL",133729:"ATM",133615:"EVE",133650:"BVB",134301:"BOU",133720:"NFO"};
+const COMPCODE=l=>/Premier League/i.test(l)?"PL":/Conference/i.test(l)?"UECL":/FA Cup/i.test(l)?"FAC":/EFL|League Cup|Carabao/i.test(l)?"EFL":String(l||"").slice(0,4).toUpperCase();
+const tcode=(id,name)=>TSDB_TEAM[id]||String(name||"?").replace(/[^A-Za-z]/g,"").slice(0,3).toUpperCase();
+const bkk=iso=>{const d=new Date(Date.parse(iso)+7*3600e3);return{date:`${d.getUTCDate()} ${TH_M[d.getUTCMonth()]}`,kick:`${String(d.getUTCHours()).padStart(2,"0")}:${String(d.getUTCMinutes()).padStart(2,"0")}`}};
+async function tsdb(path){const r=await fetch(TSDB+path,{cache:"no-store"});if(!r.ok)throw new Error(r.status);return r.json()}
+async function liveSports(){
+  if(inViewer||!DATA)return 0;let changed=0;
+  const [last,next]=await Promise.all([tsdb("eventslast.php?id=133619").catch(()=>({})),tsdb("eventsnext.php?id=133619").catch(()=>({}))]);
+  const evs=[...(last.results||[]),...(next.events||[])];
+  DATA.fixtures=DATA.fixtures||{form:[],upcoming:[]};DATA.results=DATA.results||{};
+  for(const e of evs){
+    const iso=(e.strTimestamp||"").replace(/Z?$/,"Z");const home=tcode(e.idHomeTeam,e.strHomeTeam),away=tcode(e.idAwayTeam,e.strAwayTeam),comp=COMPCODE(e.strLeague);
+    const done=/^(FT|AET|PEN|Match Finished)$/i.test(e.strStatus||"")&&e.intHomeScore!=null;
+    if(done){
+      const hs=+e.intHomeScore,as=+e.intAwayScore,b=home==="BHA"?hs-as:as-hs,r=b>0?"W":b<0?"L":"D";
+      if(!DATA.fixtures.form.some(x=>x.id===e.idEvent||(x.home===home&&x.away===away&&x.date===bkk(iso).date))){DATA.fixtures.form.push({r,home,away,hs,as,comp,date:bkk(iso).date,id:e.idEvent,iso});DATA.fixtures.form=DATA.fixtures.form.slice(-5);changed++}
+      DATA.fixtures.upcoming=(DATA.fixtures.upcoming||[]).filter(x=>!(x.home===home&&x.away===away));
+      if(!DATA.results[e.idEvent]){try{const t=await tsdb("lookuptimeline.php?id="+e.idEvent);const tl=t.timeline||[];
+        DATA.results[e.idEvent]={home,away,hs,as,comp,iso,partial:true,
+          goals:tl.filter(x=>x.strTimeline==="Goal").map(x=>({min:x.intTime,side:x.strHome==="Yes"?"H":"A",player:(x.strPlayer||"").split(" ").slice(-1)[0],note:/pen/i.test(x.strTimelineDetail)?"P":/own/i.test(x.strTimelineDetail)?"OG":""})),
+          reds:tl.filter(x=>x.strTimeline==="Card"&&/red/i.test(x.strTimelineDetail)).map(x=>({min:x.intTime,side:x.strHome==="Yes"?"H":"A",player:(x.strPlayer||"").split(" ").slice(-1)[0]}))};changed++}catch(err){}}
+    }else if(iso&&Date.parse(iso)>Date.now()-3*3600e3){
+      const up=DATA.fixtures.upcoming||[];const i=up.findIndex(x=>x.home===home&&x.away===away);const t=bkk(iso);
+      const row={home,away,comp,date:t.date,kick:t.kick,venue:e.strVenue||""};
+      if(i<0){up.unshift(row);changed++}else if(up[i].kick!==row.kick||up[i].date!==row.date){up[i]={...up[i],...row};changed++}
+      DATA.fixtures.upcoming=up.slice(0,3);
+    }
+  }
+  if(changed){matchCentre();if(location.hash==="#lineup")renderLineup()}
+  return changed;
+}
 async function reloadNow(){
-  status("run","กำลังโหลดข่าวล่าสุด…","");
-  try{const n=await load(true);status("ok",n?`มีข่าวใหม่ ${n} ชิ้น`:"นี่คือข่าวล่าสุดแล้ว",`อัปเดตล่าสุด ${thShort(DATA.updated)} · ระบบหาข่าวใหม่เองทุก 07:13 และ 19:13 น.`)}
+  status("run","กำลังโหลดข้อมูลล่าสุด…","");
+  try{const n=await load(true);let m=0;try{m=await liveSports()}catch(e){}
+    status("ok",(n?`มีข่าวใหม่ ${n} ชิ้น`:"ข่าวล่าสุดแล้ว")+(m?` · อัปเดตผลบอล/โปรแกรม ${m} รายการ`:" · ผลบอลล่าสุดแล้ว"),`ข่าวอัปเดต ${thShort(DATA.updated)} · ผลบอลและโปรแกรมดึงสดจาก TheSportsDB · ระบบหาข่าวใหม่เองทุก 07:13 และ 19:13 น.`)}
   catch(e){status("err","โหลดข่าวไม่สำเร็จ","ตรวจสอบอินเทอร์เน็ตแล้วลองใหม่")}
 }
 function errMsg(e){switch(e&&e.code){
@@ -567,7 +602,7 @@ rb.addEventListener("click",e=>{e.stopPropagation();if(rb.disabled)return;$("#po
 $("#miReload").onclick=()=>{openMenu(false);reloadNow()};
 $("#miFire").onclick=()=>{openMenu(false);if(mcp)fire()};
 (async()=>{if(!inViewer)return;try{mcp=await window.claude.use("mcp")}catch(e){mcp=null}
-  if(!mcp){$("#miCtl").hidden=false;return}
+  if(!mcp)return;
   $("#miFire").hidden=false;if(getRun()){busy(true);startPoll()}})();
 
 /* events */
@@ -622,7 +657,7 @@ function renderLineup(){
     <span class="st ${st||"predicted"}">${stLabel}</span></div>
     <div class="lu-meta">${esc(COMP[m.comp]||m.comp)} · ${esc(thaiDateLine(m))}${m.venue?" · "+esc(m.venue):""}<br>
     ${L?`ที่มา: <a href="${esc(safeUrl(L.url))}" target="_blank" rel="noopener">${esc(L.source)}</a>${upd?" · อัปเดต "+esc(upd):""}${L.note?"<br>"+esc(L.note):""}`:"ระบบจะหาตัวจริงคาดการณ์ในรอบอัปเดตถัดไป และเช็กตัวจริงที่ประกาศอีกครั้งก่อนเตะ 90 นาที"}</div>
-    <div class="lu-actions"><button class="btn" type="button" id="luReload">อัปเดตตัวจริงตอนนี้</button>${mcp?'<button class="btn" type="button" id="luFire">สั่งหาตัวจริงใหม่</button>':(!inViewer?'<a class="btn" href="https://claude.ai/artifact/Bu3HGFDCVC5hNnTL6BEScG#lineup" target="_blank" rel="noopener">สั่งหาตัวจริงใหม่ (แอดมิน)</a>':"")}</div>`;
+    <div class="lu-actions"><button class="btn" type="button" id="luReload">อัปเดตตัวจริงตอนนี้</button>${mcp?'<button class="btn" type="button" id="luFire">สั่งหาตัวจริงใหม่</button>':""}</div>`;
   $("#luTitle").textContent=L?(st==="announced"?"ตัวจริง · ":"คาดการณ์ตัวจริง · ")+(L.formation||""):"ตัวจริง";
   const pitch=$("#pitch");
   if(L&&L.players&&L.players.length){
@@ -630,7 +665,7 @@ function renderLineup(){
   }else pitch.innerHTML=`<div class="prow" style="padding:40px 12px;color:#fff;text-align:center">ยังไม่มีรายชื่อตัวจริงสำหรับนัดนี้</div>`;
   $("#luOut").innerHTML=L&&L.out&&L.out.length?`<div class="h3" style="margin-top:16px">ไม่ได้ลงเล่น</div><div class="outs">${L.out.map(o=>`<span><b>${esc(o.name)}</b> · ${esc(o.reason||"")}</span>`).join("")}</div>`:"";
   const badge=$("#luBadge");badge.hidden=!(L&&st==="announced");badge.textContent="XI";
-  ftUI();$("#modeHint").textContent=mode==="ft"?"พื้นหลังสีน้ำเงิน ครึ่งล่างเว้นว่างไว้ใส่รูปเอง":mode==="xi"?(L&&L.players&&L.players.length?"ด้านล่างเป็นรูปตัวจริง 11 คนจัดตามแผนการเล่น":"ยังไม่มีรายชื่อตัวจริง ภาพจะเว้นช่องล่างไว้"):"ด้านล่างเว้นว่างครึ่งภาพไว้ใส่รูปเอง";
+  ftUI();$("#modeHint").textContent=mode==="ft"?"ภาพจัตุรัส 1080×1080 สกอร์อยู่ตรงกลาง คนยิงและใบแดงอยู่ฝั่งของแต่ละทีม":mode==="xi"?(L&&L.players&&L.players.length?"ด้านล่างเป็นรูปตัวจริง 11 คนจัดตามแผนการเล่น":"ยังไม่มีรายชื่อตัวจริง ภาพจะเว้นช่องล่างไว้"):"ด้านล่างเว้นว่างครึ่งภาพไว้ใส่รูปเอง";
   drawPoster();
 }
 /* --- fonts: installed on this computer, uploaded once, or free fallback --- */
@@ -666,7 +701,7 @@ function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return
 const paperCache={};let paperImg=null;
 async function paperReady(){if(!paperImg)paperImg=await loadImg("img/paper.jpg");return paperImg}
 function paper(W,H,blue){
-  const k=blue?"b":"w";if(paperCache[k])return paperCache[k];
+  const k=(blue?"b":"w")+H;if(paperCache[k])return paperCache[k];
   const c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
   if(paperImg){const s=Math.max(W/paperImg.width,H/paperImg.height);x.drawImage(paperImg,(W-paperImg.width*s)/2,(H-paperImg.height*s)/2,paperImg.width*s,paperImg.height*s)}else{x.fillStyle="#f4f4f2";x.fillRect(0,0,W,H)}
   if(blue){x.globalCompositeOperation="multiply";x.fillStyle="#0b4f9e";x.fillRect(0,0,W,H);x.globalCompositeOperation="source-over"}
@@ -692,8 +727,8 @@ function stack(parts,gap=0){const w=Math.max(...parts.map(p=>p.width)),h=parts.r
   const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d");let y=0;for(const p of parts){x.drawImage(p,(w-p.width)/2,y);y+=p.height+gap}return c}
 
 /* --- poster layers + IG-style editing --- */
-const PW=1080,PH=1440,BLUE="#0b4f8f",BLUE2="#1d5fae";
-const LABEL={logo:"โลโก้แฟนคลับ",title:"ชื่อทีม",crests:"ตราสโมสร",date:"วันเวลา",xi:"ตัวจริง 11 คน"};
+const PW=1080,BLUE="#0b4f8f",BLUE2="#1d5fae";let PH=1440;
+const LABEL={logo:"โลโก้แฟนคลับ",title:"ชื่อทีม",crests:"ตราสโมสร",date:"วันเวลา",xi:"ตัวจริง 11 คน",score:"สกอร์และตราสโมสร",events:"คนยิงและใบแดง",head:"FULL TIME"};
 let layers=[],sel=null;
 const layoutKey=()=>"wb-layout-"+mode;
 let layout={};try{layout=JSON.parse(store.get(layoutKey())||"{}")}catch(e){layout={}}
@@ -703,23 +738,32 @@ const saveLayout=()=>store.set(layoutKey(),JSON.stringify(layout));
 /* --- FT (full time) poster data --- */
 const TH_MS=TH_M,ftEdit={};
 function ftList(){const f=(DATA.fixtures&&DATA.fixtures.form)||[];return f.slice().reverse()}
+const evLines=(arr,side)=>(arr||[]).filter(g=>g.side===side).map(g=>`${g.min} ${g.player}${g.note?` (${g.note})`:""}`).join("\n");
+function parseEv(txt,side){return String(txt||"").split(/\n|,/).map(t=>t.trim()).filter(Boolean).map(t=>{const m=/^(\d+(?:\+\d+)?)['’]?\s*(.*)$/.exec(t);return m?{min:m[1],player:m[2].replace(/\s*\((P|OG|จุดโทษ|ทำเข้าประตูตัวเอง)\)\s*$/i,""),note:(/\((P|OG|จุดโทษ|ทำเข้าประตูตัวเอง)\)\s*$/i.exec(m[2])||[])[1]||"",side}:{min:"",player:t,note:"",side}})}
 function ftMatch(){
   const list=ftList();if(!list.length)return null;const i=+($("#ftSel").value||0);const x=list[i]||list[0];
-  const k=x.home+x.away+x.date;const e=ftEdit[k]||{};
+  const k=x.id||(x.home+x.away+x.date);const e=ftEdit[k]||{};const R=(DATA.results&&x.id&&DATA.results[x.id])||{};
   const mm=/^(\d{1,2})\s+(\S+)/.exec(x.date||"");const mi=mm?TH_MS.indexOf(mm[2]):-1;
-  const dateLine=mi>=0?`${mm[1]} ${TH_MF[mi]}`:(x.date||"");
-  return{home:x.home,away:x.away,comp:x.comp,hs:e.hs??x.hs,as:e.as??x.as,date:x.date,dateLine,key:k};
+  let dateLine=mi>=0?`${mm[1]} ${TH_MF[mi]}`:(x.date||"");
+  const iso=x.iso||R.iso;if(iso){const d=new Date(Date.parse(iso)+7*3600e3);dateLine=`${TH_WD[d.getUTCDay()]} ${d.getUTCDate()} ${TH_MF[d.getUTCMonth()]}`}
+  const goals=e.gH!=null||e.gA!=null?[...parseEv(e.gH??evLines(R.goals,"H"),"H"),...parseEv(e.gA??evLines(R.goals,"A"),"A")]:(R.goals||[]);
+  const reds=e.rH!=null||e.rA!=null?[...parseEv(e.rH??evLines(R.reds,"H"),"H"),...parseEv(e.rA??evLines(R.reds,"A"),"A")]:(R.reds||[]);
+  return{home:x.home,away:x.away,comp:x.comp,hs:e.hs??x.hs,as:e.as??x.as,date:x.date,dateLine,key:k,goals,reds,R};
 }
 function ftUI(){
   const box=$("#ftBox");box.hidden=mode!=="ft";if(mode!=="ft")return;
   const list=ftList();const sel=$("#ftSel");const cur=sel.value||"0";
   sel.innerHTML=list.map((x,i)=>`<option value="${i}">${esc(x.date)} · ${esc(TEAMS[x.home]||x.home)} ${esc(x.hs)}-${esc(x.as)} ${esc(TEAMS[x.away]||x.away)}</option>`).join("");sel.value=cur<list.length?cur:"0";
   const f=ftMatch();if(!f)return;$("#ftHn").textContent=TEAMS[f.home]||f.home;$("#ftAn").textContent=TEAMS[f.away]||f.away;$("#ftH").value=f.hs;$("#ftA").value=f.as;
+  $("#gHn").textContent=$("#rHn").textContent=TEAMS[f.home]||f.home;$("#gAn").textContent=$("#rAn").textContent=TEAMS[f.away]||f.away;
+  $("#gH").value=evLines(f.goals,"H");$("#gA").value=evLines(f.goals,"A");$("#rH").value=evLines(f.reds,"H");$("#rA").value=evLines(f.reds,"A");
 }
 $("#ftSel").onchange=()=>{ftUI();drawPoster()};
 const ftIn=()=>{const f=ftMatch();if(!f)return;ftEdit[f.key]={hs:$("#ftH").value===""?f.hs:+$("#ftH").value,as:$("#ftA").value===""?f.as:+$("#ftA").value};drawPoster()};
 $("#ftH").oninput=ftIn;$("#ftA").oninput=ftIn;
+for(const [id,k] of [["gH","gH"],["gA","gA"],["rH","rH"],["rA","rA"]])$("#"+id).oninput=e=>{const f=ftMatch();if(!f)return;const o=ftEdit[f.key]||(ftEdit[f.key]={});o[k]=e.target.value;drawPoster()};
 async function buildLayers(){
+  if(mode==="ft")return ftLayers();
   let {m,L}=luMatch();if(!m&&mode!=="ft")return [];
   const xi=mode==="xi",ft=mode==="ft";const roughH=!fontState.head.real,roughT=!fontState.thai.real;await paperReady();
   const C1=ft?"#ffffff":BLUE,C2=ft?"#ffffff":BLUE2;let fx=null;
@@ -763,6 +807,40 @@ async function buildLayers(){
   if(logo){const lc=document.createElement("canvas");lc.width=lc.height=150;const x=lc.getContext("2d");x.drawImage(logo,0,0,150,150);out.push({id:"logo",c:lc,x:30+75,y:30+75})}
   return out;
 }
+
+async function ftLayers(){
+  await paperReady();const fx=ftMatch();if(!fx)return [];const roughH=!fontState.head.real,roughT=!fontState.thai.real,W="#ffffff";
+  const [hc,ac,logo]=await Promise.all([loadImg(`crests/hd/${fx.home}.png`),loadImg(`crests/hd/${fx.away}.png`),loadImg("img/fanclub.png")]);
+  const out=[];
+  // head
+  const head=stack([textCanvas("FULL TIME",HEAD,64,W,21,8,"",roughH),textCanvas((COMP[fx.comp]||fx.comp).toUpperCase(),HEAD,34,"rgba(255,255,255,.82)",22,4,"",roughH)],2);
+  out.push({id:"head",c:head,x:PW/2,y:70+head.height/2});
+  // score row
+  const big=360,cs=190;const sc=document.createElement("canvas");sc.width=1040;sc.height=big+20;{const x=sc.getContext("2d");
+    const dig=t=>textCanvas(String(t),HEAD,big,W,23,0,"",roughH);const dh=dig(fx.hs),da=dig(fx.as);
+    x.drawImage(dh,sc.width/2-60-dh.width,(sc.height-dh.height)/2+18);x.drawImage(da,sc.width/2+60,(sc.height-da.height)/2+18);
+    const ring=(img,cx)=>{const cy=sc.height/2;x.save();x.beginPath();x.arc(cx,cy,cs/2,0,7);x.fillStyle="#fff";x.fill();x.restore();if(img)x.drawImage(img,cx-cs*.38,cy-cs*.38,cs*.76,cs*.76)};
+    ring(hc,cs/2+6);ring(ac,sc.width-cs/2-6)}
+  out.push({id:"score",c:sc,x:PW/2,y:250+sc.height/2});
+  // events: home under left, away under right
+  const ev=[...fx.goals.map(g=>({...g,t:"g"})),...fx.reds.map(r=>({...r,t:"r"}))].sort((a,b)=>parseInt(a.min||0)-parseInt(b.min||0));
+  if(ev.length){const lh=46,rowsH=Math.max(ev.filter(e=>e.side==="H").length,ev.filter(e=>e.side==="A").length);
+    const ec=document.createElement("canvas");ec.width=1000;ec.height=Math.max(lh,rowsH*lh)+10;const x=ec.getContext("2d");x.textBaseline="middle";
+    const col=(side,align)=>{let y=lh/2;for(const e of ev.filter(e=>e.side===side)){
+      const label=`${e.min?e.min+"'":""}  ${String(e.player).toUpperCase()}${e.note?` (${e.note.toUpperCase()==="P"?"PEN":e.note.toUpperCase()})`:""}`;
+      const tc=textCanvas(label,HEAD,40,W,30+y|0,1,"",false);const icon=e.t==="r"?26:30;
+      const tx=align==="l"?ec.width/2-30-tc.width:ec.width/2+30+icon+12;
+      if(e.t==="r"){x.fillStyle="#e11d2e";const ix=align==="l"?ec.width/2-30-tc.width-icon-6:ec.width/2+30;x.save();x.translate(ix+icon/2,y);x.rotate(.12);x.fillRect(-icon*.36,-icon*.5,icon*.72,icon);x.restore()}
+      else{const ix=align==="l"?ec.width/2-30-tc.width-icon-8:ec.width/2+30;x.fillStyle="#fff";x.beginPath();x.arc(ix+icon/2,y,icon/2-2,0,7);x.fill();x.fillStyle="#0b4f9e";x.beginPath();x.arc(ix+icon/2,y,icon/5,0,7);x.fill()}
+      x.drawImage(tc,align==="l"?tx:tx-10,y-tc.height/2+4);y+=lh}};
+    col("H","l");col("A","r");
+    x.strokeStyle="rgba(255,255,255,.35)";x.lineWidth=2;x.beginPath();x.moveTo(ec.width/2,4);x.lineTo(ec.width/2,ec.height-4);x.stroke();
+    out.push({id:"events",c:ec,x:PW/2,y:660+ec.height/2});}
+  // date
+  const date=textCanvas(fx.dateLine,THAI,40,"rgba(255,255,255,.9)",24,4,"800",roughT);out.push({id:"date",c:date,x:PW/2,y:PH-70-date.height/2});
+  if(logo){const lc=document.createElement("canvas");lc.width=lc.height=130;lc.getContext("2d").drawImage(logo,0,0,130,130);out.push({id:"logo",c:lc,x:28+65,y:28+65})}
+  return out;
+}
 function boxOf(l){const t=T(l.id),w=l.c.width*t.s,h=l.c.height*t.s;return{x:l.x+t.dx-w/2,y:l.y+t.dy-h/2,w,h}}
 function paint(forExport){
   const cv=$("#poster"),ctx=cv.getContext("2d");ctx.clearRect(0,0,PW,PH);ctx.drawImage(paper(PW,PH,mode==="ft"),0,0);
@@ -772,7 +850,7 @@ function paint(forExport){
 function syncEditUI(){const l=sel&&layers.find(x=>x.id===sel);
   $("#selName").textContent=l?LABEL[l.id]:"แตะที่ภาพเพื่อเลือกชิ้นที่จะย้าย";const r=$("#selSize");r.disabled=!l;r.value=l?Math.round(T(l.id).s*100):100;$("#selSizeVal").textContent=l?r.value+"%":""}
 let drawing=0;
-async function drawPoster(){const my=++drawing;const L2=await buildLayers();if(my!==drawing)return;layers=L2;if(sel&&!layers.find(l=>l.id===sel))sel=null;paint(false);syncEditUI()}
+async function drawPoster(){const my=++drawing;PH=mode==="ft"?1080:1440;{const cv=$("#poster");if(cv.height!==PH){cv.height=PH;cv.style.aspectRatio=mode==="ft"?"1/1":"3/4"}}const L2=await buildLayers();if(my!==drawing)return;layers=L2;if(sel&&!layers.find(l=>l.id===sel))sel=null;paint(false);syncEditUI()}
 (function editor(){
   const cv=$("#poster");let drag=null;
   const pt=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*PW/r.width,y:(e.clientY-r.top)*PH/r.height}};
@@ -872,7 +950,7 @@ function route(){
 window.addEventListener("hashchange",route);
 setupFonts().then(()=>{if(location.hash==="#lineup"&&DATA){textCache.clear();drawPoster()}});
 route();
-load(false).then(()=>{if(location.hash==="#players")loadPlayers().then(renderPlayers)}).catch(()=>{$("#feed").innerHTML=`<div class="empty">โหลดข่าวไม่สำเร็จ ลองกดรีเฟรช</div>`});
+load(false).then(()=>{liveSports().catch(()=>{});if(location.hash==="#players")loadPlayers().then(renderPlayers)}).catch(()=>{$("#feed").innerHTML=`<div class="empty">โหลดข่าวไม่สำเร็จ ลองกดรีเฟรช</div>`});
 
 </script>
 
