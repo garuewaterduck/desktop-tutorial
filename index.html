@@ -293,6 +293,21 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 .evg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.evg label{min-width:0}.evg textarea{width:100%;box-sizing:border-box;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;font:inherit;font-size:14px;resize:vertical}
 .ftsc{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:end}
 .ftsc input{text-align:center;font-size:20px;font-weight:700}
+
+/* polish pass */
+.lu-head{flex-wrap:wrap;row-gap:10px}
+.lu-head .teams{flex:1 1 260px;min-width:0;overflow:hidden}
+.lu-head .teams span{overflow:hidden;text-overflow:ellipsis}
+.mode button{font-size:13.5px;white-space:nowrap;padding:9px 4px}
+.edit-h b{font-size:13.5px;font-weight:600}
+.pnext{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;padding:12px 14px;border-radius:14px;background:var(--blue-soft)}
+.pnext .t{flex:1 1 200px;min-width:0;font-weight:600;font-size:14.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pnext .t small{color:var(--sub);font-weight:500;font-size:13px;width:100%}
+.plist{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.pr{padding:8px 12px 8px 8px;gap:10px}
+.pr .no{display:grid;place-items:center;width:38px;height:38px;min-width:38px;border-radius:12px;background:var(--blue-soft);color:var(--blue);font-size:16px;text-align:center}
+.pr .pos{font-size:11px;font-weight:700;color:var(--faint);letter-spacing:.04em}
+.pr .mschip{font-size:11.5px;font-weight:700;background:var(--yellow);color:#111;border-radius:999px;padding:1px 8px;white-space:nowrap}
 [hidden]{display:none!important}
 .ha{font-size:11px;font-weight:700;color:var(--faint);border:1px solid var(--line);border-radius:5px;padding:0 5px;flex:0 0 auto}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -348,7 +363,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
     <div class="poster-grid">
       <canvas id="poster" class="poster-prev" width="1080" height="1440" aria-label="ตัวอย่างโปสเตอร์"></canvas>
       <div style="display:flex;flex-direction:column;gap:12px">
-        <div class="mode" role="group" aria-label="แบบโปสเตอร์"><button type="button" data-mode="xi" aria-pressed="true">ตัวจริง 11 คน</button><button type="button" data-mode="pre" aria-pressed="false">ก่อนเกม</button><button type="button" data-mode="ft" aria-pressed="false">ผล FT</button></div>
+        <div class="mode" role="group" aria-label="แบบโปสเตอร์"><button type="button" data-mode="xi" aria-pressed="true">ตัวจริง</button><button type="button" data-mode="pre" aria-pressed="false">ก่อนเกม</button><button type="button" data-mode="ft" aria-pressed="false">ผล FT</button></div>
         <div class="ftbox" id="ftBox" hidden><label>นัด<select id="ftSel"></select></label><div class="ftsc"><label><span id="ftHn">เหย้า</span><input id="ftH" type="number" min="0" max="20" inputmode="numeric"></label><b>-</b><label><span id="ftAn">เยือน</span><input id="ftA" type="number" min="0" max="20" inputmode="numeric"></label></div><div class="evg"><label>ประตู <span id="gHn"></span><textarea id="gH" rows="3" placeholder="8 Barnes (P)"></textarea></label><label>ประตู <span id="gAn"></span><textarea id="gA" rows="3"></textarea></label><label>ใบแดง <span id="rHn"></span><textarea id="rH" rows="1" placeholder="39 Screciu"></textarea></label><label>ใบแดง <span id="rAn"></span><textarea id="rA" rows="1"></textarea></label></div><p class="hint">หนึ่งบรรทัดต่อหนึ่งเหตุการณ์ พิมพ์นาทีตามด้วยชื่อ ใส่ (P) ถ้าเป็นจุดโทษ หรือ (OG) ถ้าทำเข้าประตูตัวเอง · ข้อมูลดึงจากผลล่าสุดที่ระบบเก็บไว้ แก้เองได้</p></div>
         <p class="hint" id="modeHint"></p>
         <div class="edit"><div class="edit-h"><b id="selName">แตะที่ภาพเพื่อเลือกชิ้นที่จะย้าย</b><button class="linkbtn" id="resetLayout" type="button">รีเซ็ตตำแหน่ง</button></div>
@@ -364,7 +379,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
   </div>
 </div></div></div>
 <div id="viewPlayers" hidden><div class="gut"><div class="col" style="padding-block:18px 90px">
-  <div class="lu-card"><div class="h3">รายชื่อนักเตะ Brighton · เรียงตามเบอร์</div><div class="plist" id="plList"></div><p class="hint" id="plMeta" style="margin:12px 0 0"></p></div>
+  <div class="lu-card"><div class="h3">รายชื่อนักเตะ Brighton · เรียงตามเบอร์</div><div class="pnext" id="pNext"></div><div class="plist" id="plList"></div><p class="hint" id="plMeta" style="margin:12px 0 0"></p></div>
 </div></div></div>
 <button class="fab" id="msFab" type="button" hidden>ครบรอบนัดนี้ <span id="msCount" hidden></span></button>
 <div class="scrim" id="scrim" hidden></div>
@@ -902,7 +917,10 @@ function milestonesFor(p,m){
 function renderPlayers(){
   const box=$("#plList");if(!PLAYERS){box.innerHTML=`<div class="empty">โหลดรายชื่อไม่สำเร็จ</div>`;return}
   const list=PLAYERS.players.slice().sort((a,b)=>a.no-b.no);const m=nextMatchInfo();
-  box.innerHTML=list.map(p=>{const ms=milestonesFor(p,m).length;return `<button class="pr" type="button" data-pl="${p.no}"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span>${ms?'<span class="msdot" title="มีครบรอบนัดนี้"></span>':""}</button>`}).join("");
+  const PS={GK:"GK",DF:"DF",MF:"MF",FW:"FW"};
+  box.innerHTML=list.map(p=>{const ms=milestonesFor(p,m).length;return `<button class="pr" type="button" data-pl="${p.no}"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span>${ms?`<span class="mschip">ครบรอบ${ms>1?" "+ms:""}</span>`:`<span class="pos">${PS[p.pos]||""}</span>`}</button>`}).join("");
+  const all0=list.flatMap(p=>milestonesFor(p,m));
+  $("#pNext").innerHTML=m?`<div class="t">${crest(m.home,26)}${esc(TEAMS[m.home]||m.home)} <span style="color:var(--faint);font-weight:500">vs</span> ${crest(m.away,26)}${esc(TEAMS[m.away]||m.away)}<small>นัดถัดไป · ${esc(thaiDateLine(m))}</small></div><button class="btn primary" type="button" id="pNextBtn">ครบรอบนัดนี้ ${all0.length}</button>`:"";
   $("#plMeta").textContent=`${list.length} คน · ฤดูกาล ${PLAYERS.season} · สถิติจาก Fantasy Premier League อัปเดต ${PLAYERS.updated}`;
   const all=list.flatMap(p=>milestonesFor(p,m).map(x=>({p,x})));
   $("#msFab").hidden=false;$("#msCount").textContent=all.length||"";$("#msCount").hidden=!all.length;
@@ -930,7 +948,7 @@ function summaryDrawer(){
 }
 document.addEventListener("click",e=>{
   const pr=e.target.closest("[data-pl]");if(pr){playerDrawer(pr.dataset.pl);return}
-  if(e.target.closest("#msFab")){summaryDrawer();return}
+  if(e.target.closest("#msFab")||e.target.closest("#pNextBtn")){summaryDrawer();return}
   if(e.target.closest("#drawerX")||e.target.closest("#scrim")){closeDrawer();return}
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
