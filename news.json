@@ -689,5 +689,127 @@
    "image": "img/p_elmala.jpg",
    "imageKind": "player"
   }
- ]
+ ],
+ "lineup": {
+  "match": {
+   "home": "BHA",
+   "away": "NEW",
+   "comp": "PL",
+   "date": "29 พ.ย.",
+   "kick": "21:05",
+   "iso": "2026-11-29T14:05:00Z",
+   "venue": "Amex"
+  },
+  "status": "announced",
+  "formation": "4-2-3-1",
+  "rows": [
+   1,
+   4,
+   2,
+   3,
+   1
+  ],
+  "source": "Sky Sports live blog",
+  "url": "https://www.skysports.com/football/live-blog/13610992/brighton-vs-newcastle-live-premier-league-match-updates-free-highlights-news-and-score",
+  "note": "รายชื่อจาก Sky Sports แหล่งเดียว ยังไม่ได้เทียบกับ team sheet ทางการ",
+  "updatedAt": "2026-11-29T13:30:00Z",
+  "players": [
+   {
+    "name": "Bart Verbruggen",
+    "short": "Verbruggen",
+    "pos": "GK",
+    "photo": "img/cut/bart-verbruggen.png"
+   },
+   {
+    "name": "Ferdi Kadıoğlu",
+    "short": "Kadıoğlu",
+    "pos": "DF",
+    "photo": "img/cut/ferdi-kadoglu.png"
+   },
+   {
+    "name": "Luka Vušković",
+    "short": "Vušković",
+    "pos": "DF",
+    "photo": "img/cut/luka-vuskovic.png"
+   },
+   {
+    "name": "Michael Svoboda",
+    "short": "Svoboda",
+    "pos": "DF",
+    "photo": "img/cut/michael-svoboda.png"
+   },
+   {
+    "name": "Olivier Boscagli",
+    "short": "Boscagli",
+    "pos": "DF",
+    "photo": "img/cut/olivier-boscagli.png"
+   },
+   {
+    "name": "Pascal Groß",
+    "short": "Groß",
+    "pos": "MF",
+    "photo": "img/cut/pascal-gro.png"
+   },
+   {
+    "name": "Chema Andrés",
+    "short": "Chema",
+    "pos": "MF",
+    "photo": "img/cut/chema-andres.png"
+   },
+   {
+    "name": "Yasin Ayari",
+    "short": "Ayari",
+    "pos": "AM",
+    "photo": "img/cut/yasin-ayari.png"
+   },
+   {
+    "name": "Diego Gómez",
+    "short": "Gómez",
+    "pos": "AM",
+    "photo": "img/cut/diego-gomez.png"
+   },
+   {
+    "name": "Maxim De Cuyper",
+    "short": "De Cuyper",
+    "pos": "AM",
+    "photo": "img/cut/maxim-de-cuyper.png"
+   },
+   {
+    "name": "Georginio Rutter",
+    "short": "Rutter",
+    "pos": "FW",
+    "photo": "img/cut/georginio-rutter.png"
+   }
+  ],
+  "out": [
+   {
+    "name": "Kaoru Mitoma",
+    "reason": "เจ็บ"
+   },
+   {
+    "name": "Matt O'Riley",
+    "reason": "เจ็บ"
+   },
+   {
+    "name": "Malick Yalcouyé",
+    "reason": "เจ็บเข่า"
+   },
+   {
+    "name": "Stefanos Tzimas",
+    "reason": "เจ็บ"
+   },
+   {
+    "name": "Evan Ferguson",
+    "reason": "เจ็บ"
+   },
+   {
+    "name": "João Costinha",
+    "reason": "แบน"
+   }
+  ],
+  "predicted": {
+   "source": "Sports Mole / The False 9 / The Hard Tackle",
+   "note": "ก่อนประกาศ: สื่อส่วนใหญ่คาด 4-2-3-1 ถกกันว่า Wieffer หรือ Kadıoğlu จะเล่น right-back และ Rutter หรือ Kostoulas เป็นหน้าเป้า"
+  }
+ }
 }

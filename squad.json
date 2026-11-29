@@ -1,0 +1,154 @@
+{
+ "Bart Verbruggen": {
+  "photo": "img/cut/bart-verbruggen.png",
+  "number": null,
+  "pos": "Goalkeeper",
+  "kind": "cut"
+ },
+ "Ferdi Kadıoğlu": {
+  "photo": "img/cut/ferdi-kadoglu.png",
+  "number": null,
+  "pos": "Left-Back",
+  "kind": "cut"
+ },
+ "Luka Vušković": {
+  "photo": "img/cut/luka-vuskovic.png",
+  "number": null,
+  "pos": "Centre-Back",
+  "kind": "cut"
+ },
+ "Michael Svoboda": {
+  "photo": "img/cut/michael-svoboda.png",
+  "number": null,
+  "pos": "Centre-Back",
+  "kind": "cut"
+ },
+ "Olivier Boscagli": {
+  "photo": "img/cut/olivier-boscagli.png",
+  "number": null,
+  "pos": "Centre-Back",
+  "kind": "cut"
+ },
+ "Pascal Groß": {
+  "photo": "img/cut/pascal-gro.png",
+  "number": null,
+  "pos": "Central Midfield",
+  "kind": "cut"
+ },
+ "Chema Andrés": {
+  "photo": "img/cut/chema-andres.png",
+  "number": null,
+  "pos": "Central Midfield",
+  "kind": "cut"
+ },
+ "Diego Gómez": {
+  "photo": "img/cut/diego-gomez.png",
+  "number": null,
+  "pos": "Central Midfield",
+  "kind": "cut"
+ },
+ "Georginio Rutter": {
+  "photo": "img/cut/georginio-rutter.png",
+  "number": null,
+  "pos": "Centre-Forward",
+  "kind": "cut"
+ },
+ "Lewis Dunk": {
+  "photo": "img/cut/lewis-dunk.png",
+  "number": null,
+  "pos": "Centre-Back",
+  "kind": "cut"
+ },
+ "Mats Wieffer": {
+  "photo": "img/cut/mats-wieffer.png",
+  "number": null,
+  "pos": "Right-Back",
+  "kind": "cut"
+ },
+ "Charalampos Kostoulas": {
+  "photo": "img/cut/charalampos-kostoulas.png",
+  "number": null,
+  "pos": "Attacker",
+  "kind": "cut"
+ },
+ "Kaoru Mitoma": {
+  "photo": "img/cut/kaoru-mitoma.png",
+  "number": null,
+  "pos": "Left Wing",
+  "kind": "cut"
+ },
+ "Ibrahim Osman": {
+  "photo": "img/cut/ibrahim-osman.png",
+  "number": null,
+  "pos": "Winger",
+  "kind": "cut"
+ },
+ "Jason Steele": {
+  "photo": "img/cut/jason-steele.png",
+  "number": null,
+  "pos": "Goalkeeper",
+  "kind": "cut"
+ },
+ "Pascal Struijk": {
+  "photo": "img/cut/pascal-struijk.png",
+  "number": null,
+  "pos": "Centre-Back",
+  "kind": "cut"
+ },
+ "Jack Hinshelwood": {
+  "photo": "img/cut/jack-hinshelwood.png",
+  "number": null,
+  "pos": "Midfielder",
+  "kind": "cut"
+ },
+ "Yankuba Minteh": {
+  "photo": "img/cut/yankuba-minteh.png",
+  "number": null,
+  "pos": "Right Winger",
+  "kind": "cut"
+ },
+ "Matt O'Riley": {
+  "photo": "img/cut/matt-o-riley.png",
+  "number": null,
+  "pos": "Central Midfield",
+  "kind": "cut"
+ },
+ "Malick Yalcouyé": {
+  "photo": "img/cut/malick-yalcouye.png",
+  "number": null,
+  "pos": "Central Midfield",
+  "kind": "cut"
+ },
+ "Stefanos Tzimas": {
+  "photo": "img/cut/stefanos-tzimas.png",
+  "number": null,
+  "pos": "Attacker",
+  "kind": "cut"
+ },
+ "Evan Ferguson": {
+  "photo": "img/cut/evan-ferguson.png",
+  "number": null,
+  "pos": "Centre-Forward",
+  "kind": "cut"
+ },
+ "Costinha": {
+  "photo": "img/cut/costinha.png",
+  "number": null,
+  "pos": "Right-Back",
+  "kind": "cut"
+ },
+ "Jaouen Hadjam": {
+  "photo": "img/cut/jaouen-hadjam.png",
+  "number": null,
+  "pos": "Left-Back",
+  "kind": "cut"
+ },
+ "Yasin Ayari": {
+  "photo": "img/cut/yasin-ayari.png",
+  "kind": "cut"
+ },
+ "Maxim De Cuyper": {
+  "photo": "img/cut/maxim-de-cuyper.png",
+  "kind": "cut"
+ }
+}
