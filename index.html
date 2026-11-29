@@ -10,7 +10,7 @@
 <link rel="icon" href="crests/BHA.png">
 <meta name="description" content="ข่าว Brighton & Hove Albion แยกระดับข่าว หมวด และเทียร์แหล่งข่าว อัปเดตทุกวัน">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600;700&family=Bebas+Neue&family=Kanit:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600;700&family=Bebas+Neue&family=Kanit:wght@500;600;700&family=Noto+Sans+Thai:wdth,wght@62.5..100,500..900&display=swap">
 <style>
 /* Layout: sticky header → match-centre band (next match hero + form + fixtures) → sticky filter bar → one 720px reading column of posts → sources footer. */
 :root{
@@ -242,7 +242,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 .poster-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
 @media (max-width:760px){.poster-grid{grid-template-columns:minmax(0,1fr)}}
 .poster-prev{width:100%;max-width:100%;height:auto;aspect-ratio:3/4;border-radius:12px;box-shadow:var(--shadow-1);background:#eee;display:block}
-.mode{display:grid;grid-template-columns:1fr 1fr;background:var(--chip);border-radius:12px;padding:4px;gap:4px}
+.mode{display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--chip);border-radius:12px;padding:4px;gap:4px}
 .mode button{border:0;background:transparent;border-radius:9px;padding:9px 6px;font-weight:600;font-size:14px;cursor:pointer;color:var(--sub)}
 .mode button[aria-pressed="true"]{background:var(--card);color:var(--ink);box-shadow:var(--shadow-1)}
 .hint{font-size:13px;color:var(--sub);line-height:1.6}
@@ -286,6 +286,12 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 .api-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .api-row input{flex:1 1 220px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit}
 .lu-card+.lu-card{margin-top:14px}
+
+.ftbox{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.ftbox label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--sub)}
+.ftbox select,.ftbox input{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;font:inherit}
+.ftsc{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:end}
+.ftsc input{text-align:center;font-size:20px;font-weight:700}
 [hidden]{display:none!important}
 .ha{font-size:11px;font-weight:700;color:var(--faint);border:1px solid var(--line);border-radius:5px;padding:0 5px;flex:0 0 auto}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -341,7 +347,8 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
     <div class="poster-grid">
       <canvas id="poster" class="poster-prev" width="1080" height="1440" aria-label="ตัวอย่างโปสเตอร์"></canvas>
       <div style="display:flex;flex-direction:column;gap:12px">
-        <div class="mode" role="group" aria-label="แบบโปสเตอร์"><button type="button" data-mode="xi" aria-pressed="true">ภาพตัวจริง 11 คน</button><button type="button" data-mode="pre" aria-pressed="false">ป้ายก่อนเกม</button></div>
+        <div class="mode" role="group" aria-label="แบบโปสเตอร์"><button type="button" data-mode="xi" aria-pressed="true">ภาพตัวจริง 11 คน</button><button type="button" data-mode="pre" aria-pressed="false">ป้ายก่อนเกม</button><button type="button" data-mode="ft" aria-pressed="false">ผลจบเกม (FT)</button></div>
+        <div class="ftbox" id="ftBox" hidden><label>นัด<select id="ftSel"></select></label><div class="ftsc"><label><span id="ftHn">เหย้า</span><input id="ftH" type="number" min="0" max="20" inputmode="numeric"></label><b>-</b><label><span id="ftAn">เยือน</span><input id="ftA" type="number" min="0" max="20" inputmode="numeric"></label></div><p class="hint">สกอร์ดึงจากผลล่าสุดที่ระบบเก็บไว้ แก้เองได้ถ้ายังไม่อัปเดต</p></div>
         <p class="hint" id="modeHint"></p>
         <div class="edit"><div class="edit-h"><b id="selName">แตะที่ภาพเพื่อเลือกชิ้นที่จะย้าย</b><button class="linkbtn" id="resetLayout" type="button">รีเซ็ตตำแหน่ง</button></div>
           <label class="size"><span>ขนาด</span><input id="selSize" type="range" min="40" max="180" step="1" value="100" disabled><span id="selSizeVal"></span></label>
@@ -623,12 +630,12 @@ function renderLineup(){
   }else pitch.innerHTML=`<div class="prow" style="padding:40px 12px;color:#fff;text-align:center">ยังไม่มีรายชื่อตัวจริงสำหรับนัดนี้</div>`;
   $("#luOut").innerHTML=L&&L.out&&L.out.length?`<div class="h3" style="margin-top:16px">ไม่ได้ลงเล่น</div><div class="outs">${L.out.map(o=>`<span><b>${esc(o.name)}</b> · ${esc(o.reason||"")}</span>`).join("")}</div>`:"";
   const badge=$("#luBadge");badge.hidden=!(L&&st==="announced");badge.textContent="XI";
-  $("#modeHint").textContent=mode==="xi"?(L&&L.players&&L.players.length?"ด้านล่างเป็นรูปตัวจริง 11 คนจัดตามแผนการเล่น":"ยังไม่มีรายชื่อตัวจริง ภาพจะเว้นช่องล่างไว้"):"ด้านล่างเว้นว่างครึ่งภาพไว้ใส่รูปเอง";
+  ftUI();$("#modeHint").textContent=mode==="ft"?"พื้นหลังสีน้ำเงิน ครึ่งล่างเว้นว่างไว้ใส่รูปเอง":mode==="xi"?(L&&L.players&&L.players.length?"ด้านล่างเป็นรูปตัวจริง 11 คนจัดตามแผนการเล่น":"ยังไม่มีรายชื่อตัวจริง ภาพจะเว้นช่องล่างไว้"):"ด้านล่างเว้นว่างครึ่งภาพไว้ใส่รูปเอง";
   drawPoster();
 }
 /* --- fonts: installed on this computer, uploaded once, or free fallback --- */
-const HEAD='"WB Head","Bebas Neue",Impact,sans-serif',THAI='"WB Thai","Kanit",sans-serif';
-const fontState={head:{name:"Bebas Neue (สำรอง)",real:false},thai:{name:"Kanit (สำรอง)",real:false}};
+const HEAD='"WB Head","Bebas Neue",Impact,sans-serif',THAI='"WB Thai","Noto Sans Thai","Kanit",sans-serif';
+const fontState={head:{name:"Bebas Neue (สำรอง)",real:false},thai:{name:"Noto Sans Thai แบบตัวแคบ (สำรอง)",real:false}};
 const idb=(()=>{let p=null;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open("wb-fonts",1);r.onupgradeneeded=()=>r.result.createObjectStore("f");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
   return{async get(k){try{const db=await open();return await new Promise(r=>{const q=db.transaction("f").objectStore("f").get(k);q.onsuccess=()=>r(q.result||null);q.onerror=()=>r(null)})}catch(e){return null}},
     async set(k,v){try{const db=await open();await new Promise(r=>{const t=db.transaction("f","readwrite");t.objectStore("f").put(v,k);t.oncomplete=r;t.onerror=r})}catch(e){}}}})();
@@ -640,7 +647,7 @@ async function setupFonts(){
     if(up&&await tryFace(fam,up.data)){fontState[k]={name:up.name+" (อัปโหลดไว้)",real:true};continue}
     for(const n of names){if(await tryFace(fam,`local("${n}")`)){fontState[k]={name:n+" (จากเครื่อง)",real:true};break}}
   }
-  try{await Promise.all([document.fonts.load('120px "Bebas Neue"'),document.fonts.load('600 40px "Kanit"')])}catch(e){}
+  try{await Promise.all([document.fonts.load('120px "Bebas Neue"'),document.fonts.load('800 40px "Noto Sans Thai"'),document.fonts.load('600 40px "Kanit"')])}catch(e){}
   showFonts();
 }
 function showFonts(){const el=$("#fontStatus");if(!el)return;
@@ -656,15 +663,14 @@ async function uploadFont(file,k){
 const imgCache={},textCache=new Map();
 function loadImg(src){if(!imgCache[src])imgCache[src]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});return imgCache[src]}
 function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
-let paperCache=null;
-function paper(W,H){
-  if(paperCache)return paperCache;
+const paperCache={};let paperImg=null;
+async function paperReady(){if(!paperImg)paperImg=await loadImg("img/paper.jpg");return paperImg}
+function paper(W,H,blue){
+  const k=blue?"b":"w";if(paperCache[k])return paperCache[k];
   const c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
-  x.fillStyle="#f4f4f2";x.fillRect(0,0,W,H);const r=rng(7);
-  for(let i=0;i<220;i++){const px=r()*W,py=r()*H,rad=30+r()*150,a=.02+r()*.03;const g=x.createRadialGradient(px,py,0,px,py,rad);g.addColorStop(0,r()<.5?`rgba(255,255,255,${a*2})`:`rgba(150,150,145,${a})`);g.addColorStop(1,"rgba(0,0,0,0)");x.fillStyle=g;x.fillRect(px-rad,py-rad,rad*2,rad*2)}
-  const id=x.getImageData(0,0,W,H),d=id.data;for(let i=0;i<d.length;i+=4){const n=(r()-.5)*15;d[i]+=n;d[i+1]+=n;d[i+2]+=n}x.putImageData(id,0,0);
-  x.strokeStyle="rgba(120,120,115,.08)";x.lineWidth=1;for(let i=0;i<500;i++){const px=r()*W,py=r()*H,l=8+r()*30,a=r()*Math.PI;x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(px+Math.cos(a)*l*.5+r()*6,py+Math.sin(a)*l*.5,px+Math.cos(a)*l,py+Math.sin(a)*l);x.stroke()}
-  return paperCache=c;
+  if(paperImg){const s=Math.max(W/paperImg.width,H/paperImg.height);x.drawImage(paperImg,(W-paperImg.width*s)/2,(H-paperImg.height*s)/2,paperImg.width*s,paperImg.height*s)}else{x.fillStyle="#f4f4f2";x.fillRect(0,0,W,H)}
+  if(blue){x.globalCompositeOperation="multiply";x.fillStyle="#0b4f9e";x.fillRect(0,0,W,H);x.globalCompositeOperation="source-over"}
+  return paperCache[k]=c;
 }
 function grunge(src,seed){
   const x=src.getContext("2d"),r=rng(seed);x.globalCompositeOperation="destination-out";
@@ -672,13 +678,14 @@ function grunge(src,seed){
   for(let i=0;i<N/40;i++){x.globalAlpha=.25+r()*.4;x.fillRect(r()*src.width,r()*src.height,r()*10+2,r()*1.4+.4)}
   x.globalAlpha=1;x.globalCompositeOperation="source-over";return src;
 }
-function fitText(ctx,text,family,maxW,maxSize,weight="",sp=0){let s=maxSize;const f=()=>{ctx.font=`${weight} ${s}px ${family}`.trim();return ctx.measureText(text).width+sp*text.length};while(f()>maxW&&s>16)s-=2;return s}
+const STRETCH=f=>f===THAI&&!fontState.thai.real?"extra-condensed":"normal";
+function fitText(ctx,text,family,maxW,maxSize,weight="",sp=0){let s=maxSize;const f=()=>{ctx.font=`${weight} ${s}px ${family}`.trim();if("fontStretch"in ctx)ctx.fontStretch=STRETCH(family);return ctx.measureText(text).width+sp*text.length};while(f()>maxW&&s>16)s-=2;return s}
 const graphemes=t=>window.Intl&&Intl.Segmenter?[...new Intl.Segmenter("th",{granularity:"grapheme"}).segment(t)].map(g=>g.segment):[...t];
 function textCanvas(text,family,size,color,seed,spacing=0,weight="",rough=true){
   const key=[text,family,size,color,spacing,weight,rough].join("|");if(textCache.has(key))return textCache.get(key);
-  const F=`${weight} ${size}px ${family}`.trim();const c=document.createElement("canvas"),x=c.getContext("2d");x.font=F;
+  const F=`${weight} ${size}px ${family}`.trim();const c=document.createElement("canvas"),x=c.getContext("2d");const fs=()=>{x.font=F;if("fontStretch"in x)x.fontStretch=STRETCH(family)};fs();
   const parts=spacing?graphemes(text):[text];const w=Math.ceil(parts.reduce((a,p)=>a+x.measureText(p).width+spacing,0))+20,h=Math.ceil(size*1.3);c.width=w;c.height=h;
-  x.font=F;x.fillStyle=color;let px=10;for(const p of parts){x.fillText(p,px,size*1.02);px+=x.measureText(p).width+spacing}
+  fs();x.fillStyle=color;let px=10;for(const p of parts){x.fillText(p,px,size*1.02);px+=x.measureText(p).width+spacing}
   if(rough)grunge(c,seed);textCache.set(key,c);return c;
 }
 function stack(parts,gap=0){const w=Math.max(...parts.map(p=>p.width)),h=parts.reduce((a,p)=>a+p.height,0)+gap*(parts.length-1);
@@ -692,27 +699,51 @@ const layoutKey=()=>"wb-layout-"+mode;
 let layout={};try{layout=JSON.parse(store.get(layoutKey())||"{}")}catch(e){layout={}}
 const T=id=>layout[id]||(layout[id]={dx:0,dy:0,s:1});
 const saveLayout=()=>store.set(layoutKey(),JSON.stringify(layout));
+
+/* --- FT (full time) poster data --- */
+const TH_MS=TH_M,ftEdit={};
+function ftList(){const f=(DATA.fixtures&&DATA.fixtures.form)||[];return f.slice().reverse()}
+function ftMatch(){
+  const list=ftList();if(!list.length)return null;const i=+($("#ftSel").value||0);const x=list[i]||list[0];
+  const k=x.home+x.away+x.date;const e=ftEdit[k]||{};
+  const mm=/^(\d{1,2})\s+(\S+)/.exec(x.date||"");const mi=mm?TH_MS.indexOf(mm[2]):-1;
+  const dateLine=mi>=0?`${mm[1]} ${TH_MF[mi]}`:(x.date||"");
+  return{home:x.home,away:x.away,comp:x.comp,hs:e.hs??x.hs,as:e.as??x.as,date:x.date,dateLine,key:k};
+}
+function ftUI(){
+  const box=$("#ftBox");box.hidden=mode!=="ft";if(mode!=="ft")return;
+  const list=ftList();const sel=$("#ftSel");const cur=sel.value||"0";
+  sel.innerHTML=list.map((x,i)=>`<option value="${i}">${esc(x.date)} · ${esc(TEAMS[x.home]||x.home)} ${esc(x.hs)}-${esc(x.as)} ${esc(TEAMS[x.away]||x.away)}</option>`).join("");sel.value=cur<list.length?cur:"0";
+  const f=ftMatch();if(!f)return;$("#ftHn").textContent=TEAMS[f.home]||f.home;$("#ftAn").textContent=TEAMS[f.away]||f.away;$("#ftH").value=f.hs;$("#ftA").value=f.as;
+}
+$("#ftSel").onchange=()=>{ftUI();drawPoster()};
+const ftIn=()=>{const f=ftMatch();if(!f)return;ftEdit[f.key]={hs:$("#ftH").value===""?f.hs:+$("#ftH").value,as:$("#ftA").value===""?f.as:+$("#ftA").value};drawPoster()};
+$("#ftH").oninput=ftIn;$("#ftA").oninput=ftIn;
 async function buildLayers(){
-  const {m,L}=luMatch();if(!m)return [];
-  const xi=mode==="xi";const roughH=!fontState.head.real,roughT=!fontState.thai.real;
+  let {m,L}=luMatch();if(!m&&mode!=="ft")return [];
+  const xi=mode==="xi",ft=mode==="ft";const roughH=!fontState.head.real,roughT=!fontState.thai.real;await paperReady();
+  const C1=ft?"#ffffff":BLUE,C2=ft?"#ffffff":BLUE2;let fx=null;
+  if(ft){fx=ftMatch();if(!fx)return [];m={home:fx.home,away:fx.away,comp:fx.comp,iso:fx.iso,date:fx.date,kick:""}}
   const [hc,ac,logo]=await Promise.all([loadImg(`crests/hd/${m.home}.png`),loadImg(`crests/hd/${m.away}.png`),loadImg("img/fanclub.png")]);
   const players=(xi&&L&&L.players)?await Promise.all(L.players.map(p=>p.photo?loadImg(p.photo):null)):[];
   const mx=document.createElement("canvas").getContext("2d");
   const home=(FULLNAME[m.home]||m.home).toUpperCase(),away=(FULLNAME[m.away]||m.away).toUpperCase();
   const MX=xi?118:160;const s=Math.min(fitText(mx,home,HEAD,800,MX),fitText(mx,away,HEAD,860,MX),MX);
-  const title=stack([textCanvas(home,HEAD,s,BLUE,11,0,"",roughH),textCanvas("VERSUS",HEAD,xi?46:62,BLUE,12,0,"",roughH),textCanvas(away,HEAD,s,BLUE,13,0,"",roughH)],xi?0:6);
+  const mid=ft?textCanvas(`${fx.hs} - ${fx.as}`,HEAD,Math.round(s*1.05),C1,16,0,"",roughH):textCanvas("VERSUS",HEAD,xi?46:62,C1,12,0,"",roughH);
+  const tparts=[textCanvas(home,HEAD,s,C1,11,0,"",roughH),mid,textCanvas(away,HEAD,s,C1,13,0,"",roughH)];if(ft)tparts.unshift(textCanvas("FULL TIME",HEAD,58,C1,17,6,"",roughH));
+  const title=stack(tparts,xi?0:6);
   const cs=xi?96:132,gapX=xi?150:180;const cc=document.createElement("canvas");cc.width=gapX*2+cs+20;cc.height=cs+10;{const x=cc.getContext("2d"),cx=cc.width/2,cy=cc.height/2;
     if(hc)x.drawImage(hc,cx-gapX-cs/2,cy-cs/2,cs,cs);if(ac)x.drawImage(ac,cx+gapX-cs/2,cy-cs/2,cs,cs);
-    x.strokeStyle=BLUE2;x.lineWidth=3;x.beginPath();x.moveTo(cx+cs*.24,cy-cs/2);x.lineTo(cx-cs*.24,cy+cs/2);x.stroke();
-    x.save();x.translate(cx,cy);x.transform(1,0,-.18,1,0,0);x.font=`${Math.round(cs*.46)}px ${HEAD}`;x.textAlign="center";x.textBaseline="middle";x.lineWidth=6;x.strokeStyle="#f4f4f2";x.fillStyle=BLUE2;x.strokeText("VS",0,3);x.fillText("VS",0,3);x.restore()}
-  const dl=thaiDateLine(m);const ds=fitText(mx,dl,THAI,860,xi?34:42,"600",5);const date=textCanvas(dl,THAI,ds,BLUE2,14,5,"600",roughT);
+    x.strokeStyle=C2;x.lineWidth=3;x.beginPath();x.moveTo(cx+cs*.24,cy-cs/2);x.lineTo(cx-cs*.24,cy+cs/2);x.stroke();
+    x.save();x.translate(cx,cy);x.transform(1,0,-.18,1,0,0);x.font=`${Math.round(cs*.46)}px ${HEAD}`;x.textAlign="center";x.textBaseline="middle";x.lineWidth=6;x.strokeStyle=ft?"#0b4f9e":"#f4f4f2";x.fillStyle=C2;x.strokeText(ft?"FT":"VS",0,3);x.fillText(ft?"FT":"VS",0,3);x.restore()}
+  const dl=ft?fx.dateLine:thaiDateLine(m);const ds=fitText(mx,dl,THAI,860,xi?38:46,"800",4);const date=textCanvas(dl,THAI,ds,C2,14,4,"800",roughT);
   const out=[];let y=xi?34:54;
   const add=(id,c,cy)=>out.push({id,c,x:PW/2,y:cy});
   add("title",title,y+title.height/2);y+=title.height+(xi?14:34);
   add("crests",cc,y+cc.height/2);y+=cc.height+(xi?12:26);
   add("date",date,y+date.height/2);y+=date.height+(xi?16:20);
   if(xi&&L&&L.players&&L.players.length){
-    const lab=(L.status==="announced"?"STARTING XI":"PREDICTED XI")+(L.formation?"  ·  "+L.formation:"");
+    const lab=L.status==="announced"?"STARTING XI":"PREDICTED XI";
     const tl=textCanvas(lab,HEAD,38,BLUE,15,3,"",roughH);
     const rows=rowsOf(L).slice().reverse();let idx=[],k=0;for(const r of rowsOf(L))idx.push(r.map(()=>k++));idx=idx.reverse();
     const avail=PH-y-tl.height-30,rh=Math.min(150,avail/rows.length),dia=Math.min(92,rh-40),bw=980,bh=tl.height+8+rh*rows.length;
@@ -734,9 +765,9 @@ async function buildLayers(){
 }
 function boxOf(l){const t=T(l.id),w=l.c.width*t.s,h=l.c.height*t.s;return{x:l.x+t.dx-w/2,y:l.y+t.dy-h/2,w,h}}
 function paint(forExport){
-  const cv=$("#poster"),ctx=cv.getContext("2d");ctx.clearRect(0,0,PW,PH);ctx.drawImage(paper(PW,PH),0,0);
+  const cv=$("#poster"),ctx=cv.getContext("2d");ctx.clearRect(0,0,PW,PH);ctx.drawImage(paper(PW,PH,mode==="ft"),0,0);
   for(const l of layers){const b=boxOf(l);if(l.id==="logo"){ctx.save();ctx.shadowColor="rgba(0,0,0,.18)";ctx.shadowBlur=10}ctx.drawImage(l.c,b.x,b.y,b.w,b.h);if(l.id==="logo")ctx.restore()}
-  if(!forExport&&sel){const l=layers.find(x=>x.id===sel);if(l){const b=boxOf(l);ctx.save();ctx.setLineDash([12,8]);ctx.lineWidth=3;ctx.strokeStyle="#ff3b6b";ctx.strokeRect(b.x-6,b.y-6,b.w+12,b.h+12);ctx.restore()}}
+  if(!forExport&&sel){const l=layers.find(x=>x.id===sel);if(l){const b=boxOf(l);ctx.save();ctx.setLineDash([12,8]);ctx.lineWidth=3;ctx.strokeStyle=mode==="ft"?"#ffcd00":"#ff3b6b";ctx.strokeRect(b.x-6,b.y-6,b.w+12,b.h+12);ctx.restore()}}
 }
 function syncEditUI(){const l=sel&&layers.find(x=>x.id===sel);
   $("#selName").textContent=l?LABEL[l.id]:"แตะที่ภาพเพื่อเลือกชิ้นที่จะย้าย";const r=$("#selSize");r.disabled=!l;r.value=l?Math.round(T(l.id).s*100):100;$("#selSizeVal").textContent=l?r.value+"%":""}
@@ -758,7 +789,7 @@ async function drawPoster(){const my=++drawing;const L2=await buildLayers();if(m
 })();
 async function savePoster(){
   paint(true);const cv=$("#poster");const {m}=luMatch();
-  const name=`whitebird-${m?m.home+"-"+m.away:"poster"}-${mode==="xi"?"lineup":"matchday"}.png`;
+  const fm=mode==="ft"?ftMatch():null;const name=`whitebird-${fm?fm.home+"-"+fm.away:m?m.home+"-"+m.away:"poster"}-${mode==="xi"?"lineup":mode==="ft"?"fulltime":"matchday"}.png`;
   const blob=await new Promise(r=>cv.toBlob(r,"image/png"));paint(false);
   try{const dl=inViewer?await window.claude.use("downloads"):null;
     if(dl){await dl.save({filename:name,data:blob});toast("บันทึกรูปแล้ว");return}}catch(e){if(e&&e.code&&e.code!=="unavailable"){toast("ยกเลิกการบันทึก");return}}
