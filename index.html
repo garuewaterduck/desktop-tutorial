@@ -280,6 +280,12 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 .ms{font-size:14px;padding:8px 12px;border-radius:10px;background:var(--blue-soft);color:var(--ink);margin-top:6px}
 .ms.card{background:var(--rumour-soft)}.ms.goal{background:#dcfce7;color:#14532d}
 .msi{display:flex;gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;padding:12px 0;cursor:pointer;color:var(--ink)}
+
+.api-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.api details{margin-top:10px}.api summary{cursor:pointer;font-weight:600;font-size:14px}
+.api-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.api-row input{flex:1 1 220px;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 12px;font:inherit}
+.lu-card+.lu-card{margin-top:14px}
 [hidden]{display:none!important}
 .ha{font-size:11px;font-weight:700;color:var(--faint);border:1px solid var(--line);border-radius:5px;padding:0 5px;flex:0 0 auto}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -350,6 +356,11 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
   </div>
 </div></div></div>
 <div id="viewPlayers" hidden><div class="gut"><div class="col" style="padding-block:18px 90px">
+  <div class="lu-card api" id="apiCard"><div class="api-h"><div><div class="h3" style="margin:0">สถิติจาก API-Football</div><p class="hint" id="apiStatus" style="margin:4px 0 0">ยังไม่ได้เชื่อม</p></div><button class="btn primary" id="apiFetch" type="button" hidden>ดึงสถิติ</button></div>
+    <details id="apiSet"><summary>ตั้งค่า API key</summary>
+      <div class="api-row"><input id="apiKey" type="password" autocomplete="off" placeholder="วาง key จาก dashboard.api-football.com" aria-label="API key"><button class="btn" id="apiSave" type="button">บันทึก</button><button class="btn" id="apiClear" type="button">ลบ</button></div>
+      <p class="hint">key เก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น ไม่ขึ้นไปบนเว็บ ใช้ได้เฉพาะหน้าเว็บสาธารณะ (GitHub) · แผนฟรี 100 ครั้ง/วัน ระบบจำผลไว้ ฤดูกาลที่จบแล้วดึงครั้งเดียว</p></details>
+  </div>
   <div class="lu-card"><div class="h3">รายชื่อนักเตะ Brighton · เรียงตามเบอร์</div><div class="plist" id="plList"></div><p class="hint" id="plMeta" style="margin:12px 0 0"></p></div>
 </div></div></div>
 <button class="fab" id="msFab" type="button" hidden>ครบรอบนัดนี้ <span id="msCount" hidden></span></button>
@@ -773,12 +784,12 @@ async function loadPlayers(bust){try{const r=await fetch("players.json"+(bust?"?
 function nextMatchInfo(){const {m}=luMatch();return m}
 function milestonesFor(p,m){
   const s=p.stats;if(!s)return [];const out=[];const home=m&&m.home==="BHA";
-  const c=s.club||{},pl=s.pl||{},se=s.season||{};
+  const c=s.club&&!s.club.partial?s.club:{},pl=s.club&&s.club.partial?{}:(s.pl||{}),se=s.season||{};
   if(c.apps!=null&&MS_APPS.includes(c.apps+1))out.push({k:"apps",t:`ลงสนามนัดนี้จะครบ ${c.apps+1} นัดให้ Brighton`});
   if(home&&c.homeApps!=null&&MS_APPS.includes(c.homeApps+1))out.push({k:"home",t:`ลงสนามนัดนี้จะครบ ${c.homeApps+1} นัดที่ Amex`});
-  if(pl.apps!=null&&m&&m.comp==="PL"&&MS_APPS.includes(pl.apps+1))out.push({k:"pl",t:`ลงสนามนัดนี้จะครบ ${pl.apps+1} นัดใน Premier League`});
+  if(pl.apps!=null&&m&&m.comp==="PL"&&MS_APPS.includes(pl.apps+1))out.push({k:"pl",t:`ลงสนามนัดนี้จะครบ ${pl.apps+1} นัด Premier League กับ Brighton`});
   if(c.goals!=null&&MS_GOALS.includes(c.goals+1))out.push({k:"goal",t:`ยิงอีก 1 ลูกจะครบ ${c.goals+1} ประตูให้ Brighton`});
-  if(pl.goals!=null&&MS_GOALS.includes(pl.goals+1))out.push({k:"goal",t:`ยิงอีก 1 ลูกจะครบ ${pl.goals+1} ประตูใน Premier League`});
+  if(pl.goals!=null&&MS_GOALS.includes(pl.goals+1))out.push({k:"goal",t:`ยิงอีก 1 ลูกจะครบ ${pl.goals+1} ประตู Premier League กับ Brighton`});
   if(m&&m.comp==="PL"&&se.plYellow!=null&&[4,9,14].includes(se.plYellow))out.push({k:"card",t:`มี ${se.plYellow} ใบเหลืองใน Premier League ถ้าโดนอีกใบจะติดโทษแบน (เกณฑ์ ${se.plYellow+1} ใบ)`});
   return out;
 }
@@ -799,8 +810,8 @@ function playerDrawer(no){
   openDrawer(`<div class="dh">${p.photo?`<div class="dph"><img src="${esc(p.photo)}" alt=""></div>`:""}<div><div class="dno">#${p.no}</div><h3>${esc(p.name)}</h3><small>${POS[p.pos]||""}</small></div></div>
    ${m&&s?`<div class="dsec"><div class="h3">นัดถัดไป · ${esc(TEAMS[m.home]||m.home)} vs ${esc(TEAMS[m.away]||m.away)}</div>${ms.length?ms.map(x=>`<div class="ms ${x.k}">${esc(x.t)}</div>`).join(""):`<div class="hint">ไม่มีตัวเลขครบรอบในนัดนี้</div>`}</div>`:""}
    ${s?`<div class="dsec"><div class="h3">ฤดูกาล ${esc(PLAYERS.season)} (ทุกรายการ)</div>${statRow("ลงสนาม",se.apps)}${statRow("ตัวจริง",se.starts)}${statRow("นาที",se.minutes)}${statRow("ประตู",se.goals)}${statRow("แอสซิสต์",se.assists)}${statRow("ใบเหลือง",se.yellow)}${statRow("ใบเหลือง (Premier League)",se.plYellow)}${statRow("ใบแดง",se.red)}</div>
-   <div class="dsec"><div class="h3">กับ Brighton ทั้งหมด</div>${statRow("ลงสนาม",c.apps)}${statRow("ลงสนามในบ้าน",c.homeApps)}${statRow("ประตู",c.goals)}${statRow("แอสซิสต์",c.assists)}${statRow("ใบเหลืองสะสม",c.yellow)}${statRow("นัดแรก",c.debut)}</div>
-   <div class="dsec"><div class="h3">Premier League ตลอดอาชีพ</div>${statRow("ลงสนาม",pl.apps)}${statRow("ประตู",pl.goals)}</div>
+   <div class="dsec"><div class="h3">กับ Brighton ทั้งหมด${c.partial?" (ข้อมูลไม่ครบทุกฤดูกาล)":""}</div>${statRow("ลงสนาม",c.apps)}${c.homeApps!=null?statRow("ลงสนามในบ้าน",c.homeApps):""}${statRow("ประตู",c.goals)}${statRow("แอสซิสต์",c.assists)}${statRow("ใบเหลืองสะสม",c.yellow)}${statRow("ฤดูกาลแรกกับทีม",c.debut)}</div>
+   <div class="dsec"><div class="h3">Premier League กับ Brighton</div>${statRow("ลงสนาม",pl.apps)}${statRow("ประตู",pl.goals)}</div>
    <p class="hint">ที่มา: ${esc(PLAYERS.statsSource||"")} · อัปเดต ${esc(PLAYERS.updated)}</p>`
    :`<div class="dsec"><div class="hint">ยังไม่มีสถิติของนักเตะคนนี้ ระบบจะเติมให้เมื่อเชื่อมฐานข้อมูลสถิติแล้ว</div></div>`}`);
 }
@@ -818,6 +829,71 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
 
+
+/* ---- API-Football from the browser (key stays on this device) ---- */
+const AF="https://v3.football.api-sports.io/",AF_KEY="wb-apifb",TEAM_ID=51,PL_ID=39,FIRST_SEASON=2017;
+const curSeason=()=>{const d=new Date();return d.getUTCMonth()>=6?d.getUTCFullYear():d.getUTCFullYear()-1};
+const norm=t=>String(t||"").normalize("NFKD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss").replace(/ı/g,"i").toLowerCase().replace(/[^a-z ]/g," ").replace(/\s+/g," ").trim();
+let afRemain=null;
+async function af(path){
+  const key=store.get(AF_KEY);const r=await fetch(AF+path,{headers:{"x-apisports-key":key}});
+  const rem=r.headers.get("x-ratelimit-requests-remaining");if(rem!=null)afRemain=+rem;
+  const j=await r.json();const errs=j.errors&&(Array.isArray(j.errors)?j.errors:Object.values(j.errors));
+  if(errs&&errs.length)throw new Error(errs.join(" "));return j;
+}
+async function afSeason(y){ // -> {apiId:{name,first,last,apps,starts,min,goals,assists,yellow,red,plApps,plGoals,plYellow}}
+  const ck="wb-af-s"+y;const cached=(()=>{try{return JSON.parse(store.get(ck)||"null")}catch(e){return null}})();
+  const isCur=y===curSeason();
+  if(cached&&(!isCur||Date.now()-cached.at<6*3600e3))return cached;
+  const out={};let page=1,total=1;
+  do{const j=await af(`players?team=${TEAM_ID}&season=${y}&page=${page}`);total=j.paging?j.paging.total:1;
+    for(const x of j.response||[]){const P=x.player,o=out[P.id]||(out[P.id]={name:P.name,first:P.firstname,last:P.lastname,apps:0,starts:0,min:0,goals:0,assists:0,yellow:0,red:0,plApps:0,plGoals:0,plYellow:0});
+      for(const st of x.statistics||[]){if(!st.team||st.team.id!==TEAM_ID)continue;const g=st.games||{},gl=st.goals||{},cd=st.cards||{};
+        o.apps+=g.appearences||0;o.starts+=g.lineups||0;o.min+=g.minutes||0;o.goals+=gl.total||0;o.assists+=gl.assists||0;o.yellow+=cd.yellow||0;o.red+=(cd.red||0)+(cd.yellowred||0);
+        if(st.league&&st.league.id===PL_ID){o.plApps+=g.appearences||0;o.plGoals+=gl.total||0;o.plYellow+=cd.yellow||0}}}
+    page++;}while(page<=total&&page<=6);
+  const rec={at:Date.now(),players:out};store.set(ck,JSON.stringify(rec));return rec;
+}
+function matchApi(p,pool){
+  const n=norm(p.name),toks=n.split(" "),last=toks[toks.length-1];
+  let best=null,score=0;
+  for(const [id,o] of Object.entries(pool)){const cand=[norm(o.name),norm((o.first||"")+" "+(o.last||"")),norm(o.last)];
+    let sc=0;if(cand.includes(n))sc=3;else if(cand.some(c=>c&&c.split(" ").includes(last)))sc=2;else if(cand.some(c=>c&&last.length>3&&c.includes(last)))sc=1;
+    if(sc>score){score=sc;best=id}}
+  return score>=2?best:null;
+}
+async function apiStats(){
+  if(!store.get(AF_KEY)||!PLAYERS)return;
+  const st=$("#apiStatus"),btn=$("#apiFetch");btn.disabled=true;
+  const cur=curSeason(),seasons=[];for(let y=FIRST_SEASON;y<=cur;y++)seasons.push(y);
+  const got={},missing=[];
+  for(const y of seasons){st.textContent=`กำลังดึงฤดูกาล ${y}/${String(y+1).slice(2)}…`;
+    try{got[y]=(await afSeason(y)).players}catch(e){missing.push({y,msg:e.message});if(/key|token|account|suspend/i.test(e.message)){break}}}
+  const done=Object.keys(got).map(Number);
+  if(!done.length){st.textContent="ดึงไม่ได้: "+(missing[0]?missing[0].msg:"ไม่ทราบสาเหตุ");btn.disabled=false;return}
+  const partial=missing.length>0;
+  for(const p of PLAYERS.players){
+    let club={apps:0,goals:0,assists:0,yellow:0,debut:null,partial},pl={apps:0,goals:0},season=null,found=false;
+    for(const y of done){const id=matchApi(p,got[y]);if(!id)continue;found=true;const o=got[y][id];
+      club.apps+=o.apps;club.goals+=o.goals;club.assists+=o.assists;club.yellow+=o.yellow;if(o.apps&&!club.debut)club.debut=`${y}/${String(y+1).slice(2)}`;
+      pl.apps+=o.plApps;pl.goals+=o.plGoals;
+      if(y===cur)season={apps:o.apps,starts:o.starts,minutes:o.min,goals:o.goals,assists:o.assists,yellow:o.yellow,plYellow:o.plYellow,red:o.red}}
+    p.stats=found?{season:season||{},club,pl}:p.stats;
+  }
+  PLAYERS.statsSource="API-Football (ดึงจากเบราว์เซอร์นี้)";PLAYERS.updated=new Date().toLocaleString("th-TH",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+  const miss=missing.map(m=>`${m.y}/${String(m.y+1).slice(2)}`);
+  st.textContent=`อัปเดตแล้ว ${PLAYERS.updated}`+(afRemain!=null?` · เหลือ ${afRemain} ครั้งวันนี้`:"")+(miss.length?` · ดึงไม่ได้ ${miss.length} ฤดูกาล (${miss.slice(0,3).join(", ")}${miss.length>3?"…":""}) ยอดรวมกับทีมจึงไม่ครบ และจะไม่ใช้คำนวณครบรอบ`:"");
+  if(missing.length&&missing[0].msg)st.title=missing[0].msg;
+  btn.disabled=false;renderPlayers();
+}
+function apiUI(){
+  const has=!!store.get(AF_KEY);$("#apiFetch").hidden=!has;$("#apiStatus").textContent=has?"เชื่อมแล้ว กด ดึงสถิติ เพื่ออัปเดต":"ยังไม่ได้เชื่อม ใส่ API key ด้านล่างเพื่อดูสถิติ";
+  if(inViewer){$("#apiStatus").textContent="ใช้ได้เฉพาะหน้าเว็บสาธารณะ (GitHub) หน้านี้ดึงข้อมูลจากเว็บนอกไม่ได้";$("#apiFetch").hidden=true;$("#apiSet").hidden=true}
+}
+$("#apiSave").onclick=()=>{const v=$("#apiKey").value.trim();if(!v){toast("วาง key ก่อน");return}store.set(AF_KEY,v);$("#apiKey").value="";apiUI();toast("บันทึก key แล้ว");apiStats()};
+$("#apiClear").onclick=()=>{store.set(AF_KEY,null);apiUI();toast("ลบ key แล้ว")};
+$("#apiFetch").onclick=()=>apiStats();
+apiUI();
 /* routing */
 function route(){
   const h=location.hash,lu=h==="#lineup",pl=h==="#players";
@@ -825,7 +901,7 @@ function route(){
   $("#tabNews").setAttribute("aria-selected",!(lu||pl));$("#tabLineup").setAttribute("aria-selected",lu);$("#tabPlayers").setAttribute("aria-selected",pl);
   $("#msFab").hidden=!pl;closeDrawer();
   if(lu&&DATA)renderLineup();
-  if(pl){if(PLAYERS&&DATA)renderPlayers();else loadPlayers().then(()=>{if(DATA)renderPlayers()})}
+  if(pl){if(PLAYERS&&DATA)renderPlayers();else loadPlayers().then(()=>{if(DATA)renderPlayers();if(store.get(AF_KEY)&&!inViewer)apiStats()})}
   clearInterval(luTimer);
   if(lu)luTimer=setInterval(()=>{const {m}=DATA?luMatch():{};if(m&&m.iso&&Math.abs(Date.parse(m.iso)-Date.now())<3*3600e3)load(true).then(renderLineup).catch(()=>{})},120000);
 }
