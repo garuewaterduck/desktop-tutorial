@@ -1,0 +1,205 @@
+{
+ "updated": "2026-11-29",
+ "season": "2026/27",
+ "source": "เบอร์เสื้อจาก Premier League / ESPN (ตรวจ 29 พ.ย. 2026)",
+ "note": "Mitoma: บางเว็บระบุเบอร์ 22 แต่หน้า Premier League ระบุ 7",
+ "statsSource": null,
+ "players": [
+  {
+   "no": 1,
+   "name": "Bart Verbruggen",
+   "pos": "GK",
+   "photo": "img/cut/bart-verbruggen.png",
+   "stats": null
+  },
+  {
+   "no": 3,
+   "name": "Jaouen Hadjam",
+   "pos": "DF",
+   "photo": "img/cut/jaouen-hadjam.png",
+   "stats": null
+  },
+  {
+   "no": 4,
+   "name": "Pascal Struijk",
+   "pos": "DF",
+   "photo": "img/cut/pascal-struijk.png",
+   "stats": null
+  },
+  {
+   "no": 5,
+   "name": "Lewis Dunk",
+   "pos": "DF",
+   "photo": "img/cut/lewis-dunk.png",
+   "stats": null
+  },
+  {
+   "no": 7,
+   "name": "Kaoru Mitoma",
+   "pos": "MF",
+   "photo": "img/cut/kaoru-mitoma.png",
+   "stats": null
+  },
+  {
+   "no": 8,
+   "name": "Jack Hinshelwood",
+   "pos": "MF",
+   "photo": "img/cut/jack-hinshelwood.png",
+   "stats": null
+  },
+  {
+   "no": 9,
+   "name": "Stefanos Tzimas",
+   "pos": "FW",
+   "photo": "img/cut/stefanos-tzimas.png",
+   "stats": null
+  },
+  {
+   "no": 10,
+   "name": "Georginio Rutter",
+   "pos": "FW",
+   "photo": "img/cut/georginio-rutter.png",
+   "stats": null
+  },
+  {
+   "no": 11,
+   "name": "Yankuba Minteh",
+   "pos": "FW",
+   "photo": "img/cut/yankuba-minteh.png",
+   "stats": null
+  },
+  {
+   "no": 12,
+   "name": "Promise David",
+   "pos": "FW",
+   "photo": null,
+   "stats": null
+  },
+  {
+   "no": 13,
+   "name": "Pascal Groß",
+   "pos": "MF",
+   "photo": "img/cut/pascal-gro.png",
+   "stats": null
+  },
+  {
+   "no": 14,
+   "name": "Chema Andrés",
+   "pos": "MF",
+   "photo": "img/cut/chema-andres.png",
+   "stats": null
+  },
+  {
+   "no": 15,
+   "name": "Ibrahim Osman",
+   "pos": "FW",
+   "photo": "img/cut/ibrahim-osman.png",
+   "stats": null
+  },
+  {
+   "no": 19,
+   "name": "Charalampos Kostoulas",
+   "pos": "FW",
+   "photo": "img/cut/charalampos-kostoulas.png",
+   "stats": null
+  },
+  {
+   "no": 20,
+   "name": "João Costinha",
+   "pos": "DF",
+   "photo": "img/cut/costinha.png",
+   "stats": null
+  },
+  {
+   "no": 21,
+   "name": "Olivier Boscagli",
+   "pos": "DF",
+   "photo": "img/cut/olivier-boscagli.png",
+   "stats": null
+  },
+  {
+   "no": 23,
+   "name": "Jason Steele",
+   "pos": "GK",
+   "photo": "img/cut/jason-steele.png",
+   "stats": null
+  },
+  {
+   "no": 24,
+   "name": "Ferdi Kadıoğlu",
+   "pos": "DF",
+   "photo": "img/cut/ferdi-kadoglu.png",
+   "stats": null
+  },
+  {
+   "no": 25,
+   "name": "Diego Gómez",
+   "pos": "MF",
+   "photo": "img/cut/diego-gomez.png",
+   "stats": null
+  },
+  {
+   "no": 26,
+   "name": "Yasin Ayari",
+   "pos": "MF",
+   "photo": "img/cut/yasin-ayari.png",
+   "stats": null
+  },
+  {
+   "no": 27,
+   "name": "Mats Wieffer",
+   "pos": "MF",
+   "photo": "img/cut/mats-wieffer.png",
+   "stats": null
+  },
+  {
+   "no": 28,
+   "name": "Evan Ferguson",
+   "pos": "FW",
+   "photo": "img/cut/evan-ferguson.png",
+   "stats": null
+  },
+  {
+   "no": 29,
+   "name": "Maxim De Cuyper",
+   "pos": "DF",
+   "photo": "img/cut/maxim-de-cuyper.png",
+   "stats": null
+  },
+  {
+   "no": 30,
+   "name": "Michael Svoboda",
+   "pos": "DF",
+   "photo": "img/cut/michael-svoboda.png",
+   "stats": null
+  },
+  {
+   "no": 33,
+   "name": "Matt O'Riley",
+   "pos": "MF",
+   "photo": "img/cut/matt-o-riley.png",
+   "stats": null
+  },
+  {
+   "no": 35,
+   "name": "Malick Yalcouyé",
+   "pos": "MF",
+   "photo": "img/cut/malick-yalcouye.png",
+   "stats": null
+  },
+  {
+   "no": 36,
+   "name": "Zadok Yohanna",
+   "pos": "FW",
+   "photo": null,
+   "stats": null
+  },
+  {
+   "no": 44,
+   "name": "Luka Vušković",
+   "pos": "DF",
+   "photo": "img/cut/luka-vuskovic.png",
+   "stats": null
+  }
+ ]
+}

@@ -246,6 +246,40 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 .mode button{border:0;background:transparent;border-radius:9px;padding:9px 6px;font-weight:600;font-size:14px;cursor:pointer;color:var(--sub)}
 .mode button[aria-pressed="true"]{background:var(--card);color:var(--ink);box-shadow:var(--shadow-1)}
 .hint{font-size:13px;color:var(--sub);line-height:1.6}
+
+.edit{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.edit-h{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px}
+.linkbtn{border:0;background:transparent;color:var(--link);font-weight:600;cursor:pointer;font-size:13px;padding:0}
+.size{display:grid;grid-template-columns:auto 1fr 44px;gap:10px;align-items:center;font-size:13px;color:var(--sub)}
+.size input{width:100%;accent-color:var(--blue)}
+#poster{touch-action:none;cursor:grab}
+.fonts summary{cursor:pointer;font-weight:600;font-size:14px}
+.fonts .hint b{color:var(--ink)}
+.fbtns{display:flex;flex-wrap:wrap;gap:8px}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}
+.pr{display:flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;cursor:pointer;text-align:left;color:var(--ink);font-size:15px}
+.pr:hover{border-color:var(--blue)}
+.pr .no,.msi .no{font-weight:800;font-variant-numeric:tabular-nums;color:var(--blue);min-width:28px;text-align:right;font-size:17px}
+.pr .nm{flex:1;min-width:0;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.msdot{width:8px;height:8px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 2px var(--card),0 0 0 3px var(--yellow)}
+.fab{position:fixed;z-index:15;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));border:0;border-radius:999px;background:var(--blue);color:var(--on-blue);font-weight:700;font-size:15px;padding:12px 18px;box-shadow:var(--shadow-2);cursor:pointer;display:flex;align-items:center;gap:8px}
+.fab span{background:var(--yellow);color:#111;border-radius:999px;padding:0 8px;font-size:13px}
+.scrim{position:fixed;inset:0;z-index:24;background:rgba(5,10,20,.35)}
+.drawer{position:fixed;z-index:25;top:0;right:0;bottom:0;width:min(420px,100vw);background:var(--raise);box-shadow:var(--shadow-2);overflow-y:auto;padding:calc(20px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px)) 20px;outline:none}
+@media (prefers-reduced-motion:no-preference){.drawer:not([hidden]){animation:slidein .22s ease-out}@keyframes slidein{from{transform:translateX(40px);opacity:.4}}}
+.dx{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:12px;font-size:26px;border:0;background:transparent;color:var(--faint);cursor:pointer}
+.dh{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.dph{width:84px;height:84px;border-radius:50%;overflow:hidden;background:linear-gradient(180deg,#e8f1fb,#bcd6f3);flex:0 0 auto}
+.dph img{width:100%;transform:scale(1.5) translateY(14%)}
+.dno{font-weight:800;color:var(--blue);font-size:15px}
+.dh h3{margin:0;font-size:21px;line-height:1.25}
+.dh small{color:var(--sub)}
+.dsec{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.sr{display:flex;justify-content:space-between;padding:5px 0;font-size:14.5px;color:var(--sub)}
+.sr b{color:var(--ink);font-variant-numeric:tabular-nums}
+.ms{font-size:14px;padding:8px 12px;border-radius:10px;background:var(--blue-soft);color:var(--ink);margin-top:6px}
+.ms.card{background:var(--rumour-soft)}.ms.goal{background:#dcfce7;color:#14532d}
+.msi{display:flex;gap:12px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;padding:12px 0;cursor:pointer;color:var(--ink)}
 [hidden]{display:none!important}
 .ha{font-size:11px;font-weight:700;color:var(--faint);border:1px solid var(--line);border-radius:5px;padding:0 5px;flex:0 0 auto}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -269,6 +303,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 <nav class="tabbar gut" aria-label="เมนู"><div class="tabs wide" role="tablist">
   <a class="tab" role="tab" href="#news" id="tabNews" aria-selected="true">ข่าว</a>
   <a class="tab" role="tab" href="#lineup" id="tabLineup" aria-selected="false">ตัวจริง &amp; โปสเตอร์ <span class="live" id="luBadge" hidden></span></a>
+  <a class="tab" role="tab" href="#players" id="tabPlayers" aria-selected="false">รายชื่อนักเตะ</a>
 </div></nav>
 
 <div class="menu" id="menu" hidden role="menu">
@@ -302,12 +337,24 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
       <div style="display:flex;flex-direction:column;gap:12px">
         <div class="mode" role="group" aria-label="แบบโปสเตอร์"><button type="button" data-mode="xi" aria-pressed="true">ภาพตัวจริง 11 คน</button><button type="button" data-mode="pre" aria-pressed="false">ป้ายก่อนเกม</button></div>
         <p class="hint" id="modeHint"></p>
+        <div class="edit"><div class="edit-h"><b id="selName">แตะที่ภาพเพื่อเลือกชิ้นที่จะย้าย</b><button class="linkbtn" id="resetLayout" type="button">รีเซ็ตตำแหน่ง</button></div>
+          <label class="size"><span>ขนาด</span><input id="selSize" type="range" min="40" max="180" step="1" value="100" disabled><span id="selSizeVal"></span></label>
+          <p class="hint">ลากชิ้นในภาพเพื่อย้าย แตะพื้นว่างเพื่อเลิกเลือก ตำแหน่งที่จัดไว้จะถูกจำไว้แยกแต่ละแบบ</p></div>
+        <details class="fonts"><summary>ฟอนต์ในภาพ</summary><p class="hint" id="fontStatus"></p>
+          <p class="hint">ถ้าเครื่องนี้ติดตั้ง Zuume Rough หรือ Bangkok ไว้ ระบบจะใช้ให้เอง ถ้าไม่ได้ติดตั้ง อัปโหลดไฟล์ฟอนต์ไว้ที่นี่ได้ (เก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น)</p>
+          <div class="fbtns"><label class="btn"><input id="fontHead" type="file" accept=".otf,.ttf,.woff,.woff2" hidden>อัปโหลดฟอนต์อังกฤษ</label><label class="btn"><input id="fontThai" type="file" accept=".otf,.ttf,.woff,.woff2" hidden>อัปโหลดฟอนต์ไทย</label></div></details>
         <button class="btn primary" id="saveBtn" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>บันทึกรูป (PNG 1080×1440)</button>
-        <p class="hint">ชื่อทีม ตราสโมสร และเหย้า/เยือน เปลี่ยนตามนัดถัดไปให้เอง โลโก้แฟนคลับนกขาวอยู่มุมซ้ายบนทุกภาพ</p>
+        <p class="hint">ชื่อทีม ตราสโมสร และเหย้า/เยือน เปลี่ยนตามนัดถัดไปให้เอง โลโก้แฟนคลับนกขาวอยู่ทุกภาพ</p>
       </div>
     </div>
   </div>
 </div></div></div>
+<div id="viewPlayers" hidden><div class="gut"><div class="col" style="padding-block:18px 90px">
+  <div class="lu-card"><div class="h3">รายชื่อนักเตะ Brighton · เรียงตามเบอร์</div><div class="plist" id="plList"></div><p class="hint" id="plMeta" style="margin:12px 0 0"></p></div>
+</div></div></div>
+<button class="fab" id="msFab" type="button" hidden>ครบรอบนัดนี้ <span id="msCount" hidden></span></button>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden tabindex="-1" aria-label="รายละเอียด"><button class="x dx" id="drawerX" type="button" aria-label="ปิด">×</button><div id="drawerBody"></div></aside>
 <footer class="gut">
   <div class="col sources">
     <h3>ช่องทางต้นทาง</h3>
@@ -573,8 +620,34 @@ function renderLineup(){
   $("#modeHint").textContent=mode==="xi"?(L&&L.players&&L.players.length?"ด้านล่างเป็นรูปตัวจริง 11 คนจัดตามแผนการเล่น":"ยังไม่มีรายชื่อตัวจริง ภาพจะเว้นช่องล่างไว้"):"ด้านล่างเว้นว่างครึ่งภาพไว้ใส่รูปเอง";
   drawPoster();
 }
-/* --- poster drawing --- */
-const imgCache={};
+/* --- fonts: installed on this computer, uploaded once, or free fallback --- */
+const HEAD='"WB Head","Bebas Neue",Impact,sans-serif',THAI='"WB Thai","Kanit",sans-serif';
+const fontState={head:{name:"Bebas Neue (สำรอง)",real:false},thai:{name:"Kanit (สำรอง)",real:false}};
+const idb=(()=>{let p=null;const open=()=>p||(p=new Promise((res,rej)=>{try{const r=indexedDB.open("wb-fonts",1);r.onupgradeneeded=()=>r.result.createObjectStore("f");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
+  return{async get(k){try{const db=await open();return await new Promise(r=>{const q=db.transaction("f").objectStore("f").get(k);q.onsuccess=()=>r(q.result||null);q.onerror=()=>r(null)})}catch(e){return null}},
+    async set(k,v){try{const db=await open();await new Promise(r=>{const t=db.transaction("f","readwrite");t.objectStore("f").put(v,k);t.oncomplete=r;t.onerror=r})}catch(e){}}}})();
+async function tryFace(fam,src){try{const f=new FontFace(fam,src);await f.load();document.fonts.add(f);return true}catch(e){return false}}
+async function setupFonts(){
+  const plan=[["head","WB Head",["Zuume Rough Bold","ZuumeRough-Bold","Zuume Rough","ZuumeRough-Regular","Zuume Rough Black"]],["thai","WB Thai",["Bangkok","บางกอก","DB Bangkok","DB Bangkok X","Bangkok Bold"]]];
+  for(const [k,fam,names] of plan){
+    const up=await idb.get(fam);
+    if(up&&await tryFace(fam,up.data)){fontState[k]={name:up.name+" (อัปโหลดไว้)",real:true};continue}
+    for(const n of names){if(await tryFace(fam,`local("${n}")`)){fontState[k]={name:n+" (จากเครื่อง)",real:true};break}}
+  }
+  try{await Promise.all([document.fonts.load('120px "Bebas Neue"'),document.fonts.load('600 40px "Kanit"')])}catch(e){}
+  showFonts();
+}
+function showFonts(){const el=$("#fontStatus");if(!el)return;
+  el.innerHTML=`อังกฤษ: <b>${esc(fontState.head.name)}</b><br>ไทย: <b>${esc(fontState.thai.name)}</b>`}
+async function uploadFont(file,k){
+  const fam=k==="head"?"WB Head":"WB Thai";const data=await file.arrayBuffer();
+  if(!await tryFace(fam,data)){toast("ไฟล์ฟอนต์นี้ใช้ไม่ได้ ลองไฟล์ .otf หรือ .ttf");return}
+  await idb.set(fam,{name:file.name.replace(/\.(otf|ttf|woff2?)$/i,""),data});fontState[k]={name:file.name.replace(/\.(otf|ttf|woff2?)$/i,"")+" (อัปโหลดไว้)",real:true};
+  textCache.clear();showFonts();drawPoster();toast("ใช้ฟอนต์ใหม่แล้ว");
+}
+
+/* --- drawing helpers --- */
+const imgCache={},textCache=new Map();
 function loadImg(src){if(!imgCache[src])imgCache[src]=new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=src});return imgCache[src]}
 function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
 let paperCache=null;
@@ -583,96 +656,184 @@ function paper(W,H){
   const c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
   x.fillStyle="#f4f4f2";x.fillRect(0,0,W,H);const r=rng(7);
   for(let i=0;i<220;i++){const px=r()*W,py=r()*H,rad=30+r()*150,a=.02+r()*.03;const g=x.createRadialGradient(px,py,0,px,py,rad);g.addColorStop(0,r()<.5?`rgba(255,255,255,${a*2})`:`rgba(150,150,145,${a})`);g.addColorStop(1,"rgba(0,0,0,0)");x.fillStyle=g;x.fillRect(px-rad,py-rad,rad*2,rad*2)}
-  const id=x.getImageData(0,0,W,H),d=id.data;for(let i=0;i<d.length;i+=4){const n=(r()-.5)*22;d[i]+=n*.7;d[i+1]+=n*.7;d[i+2]+=n*.7}x.putImageData(id,0,0);
+  const id=x.getImageData(0,0,W,H),d=id.data;for(let i=0;i<d.length;i+=4){const n=(r()-.5)*15;d[i]+=n;d[i+1]+=n;d[i+2]+=n}x.putImageData(id,0,0);
   x.strokeStyle="rgba(120,120,115,.08)";x.lineWidth=1;for(let i=0;i<500;i++){const px=r()*W,py=r()*H,l=8+r()*30,a=r()*Math.PI;x.beginPath();x.moveTo(px,py);x.quadraticCurveTo(px+Math.cos(a)*l*.5+r()*6,py+Math.sin(a)*l*.5,px+Math.cos(a)*l,py+Math.sin(a)*l);x.stroke()}
   return paperCache=c;
 }
-function grunge(src,seed){ // eat away specks like worn print
+function grunge(src,seed){
   const x=src.getContext("2d"),r=rng(seed);x.globalCompositeOperation="destination-out";
   const N=Math.round(src.width*src.height/260);for(let i=0;i<N;i++){x.globalAlpha=.15+r()*.55;x.beginPath();x.arc(r()*src.width,r()*src.height,r()*1.3+.25,0,7);x.fill()}
   for(let i=0;i<N/40;i++){x.globalAlpha=.25+r()*.4;x.fillRect(r()*src.width,r()*src.height,r()*10+2,r()*1.4+.4)}
   x.globalAlpha=1;x.globalCompositeOperation="source-over";return src;
 }
-function fitText(ctx,text,family,maxW,maxSize,weight="",sp=0){let s=maxSize;const f=()=>{ctx.font=`${weight} ${s}px ${family}`.trim();return ctx.measureText(text).width+sp*text.length};while(f()>maxW&&s>20)s-=2;return s}
-function blockText(text,family,size,color,W,seed,spacing=0,weight=""){
+function fitText(ctx,text,family,maxW,maxSize,weight="",sp=0){let s=maxSize;const f=()=>{ctx.font=`${weight} ${s}px ${family}`.trim();return ctx.measureText(text).width+sp*text.length};while(f()>maxW&&s>16)s-=2;return s}
+const graphemes=t=>window.Intl&&Intl.Segmenter?[...new Intl.Segmenter("th",{granularity:"grapheme"}).segment(t)].map(g=>g.segment):[...t];
+function textCanvas(text,family,size,color,seed,spacing=0,weight="",rough=true){
+  const key=[text,family,size,color,spacing,weight,rough].join("|");if(textCache.has(key))return textCache.get(key);
   const F=`${weight} ${size}px ${family}`.trim();const c=document.createElement("canvas"),x=c.getContext("2d");x.font=F;
-  const w=Math.ceil(x.measureText(text).width+spacing*text.length)+20,h=Math.ceil(size*1.25);c.width=w;c.height=h;
-  x.font=F;x.fillStyle=color;x.textBaseline="alphabetic";
-  if(spacing){let px=10;const seg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter("th",{granularity:"grapheme"}).segment(text)].map(g=>g.segment):[...text];for(const ch of seg){x.fillText(ch,px,size*1.0);px+=x.measureText(ch).width+spacing}}else x.fillText(text,10,size*1.0);
-  return grunge(c,seed);
+  const parts=spacing?graphemes(text):[text];const w=Math.ceil(parts.reduce((a,p)=>a+x.measureText(p).width+spacing,0))+20,h=Math.ceil(size*1.3);c.width=w;c.height=h;
+  x.font=F;x.fillStyle=color;let px=10;for(const p of parts){x.fillText(p,px,size*1.02);px+=x.measureText(p).width+spacing}
+  if(rough)grunge(c,seed);textCache.set(key,c);return c;
 }
-let drawing=0;
-async function drawPoster(){
-  const my=++drawing;const cv=$("#poster"),W=1080,H=1440,ctx=cv.getContext("2d");
-  try{await Promise.all([document.fonts.load('160px "Bebas Neue"'),document.fonts.load('600 46px "Kanit"')])}catch(e){}
-  const {m,L}=luMatch();if(!m)return;
-  const BLUE="#0b4f8f",BLUE2="#1d5fae";
+function stack(parts,gap=0){const w=Math.max(...parts.map(p=>p.width)),h=parts.reduce((a,p)=>a+p.height,0)+gap*(parts.length-1);
+  const c=document.createElement("canvas");c.width=w;c.height=h;const x=c.getContext("2d");let y=0;for(const p of parts){x.drawImage(p,(w-p.width)/2,y);y+=p.height+gap}return c}
+
+/* --- poster layers + IG-style editing --- */
+const PW=1080,PH=1440,BLUE="#0b4f8f",BLUE2="#1d5fae";
+const LABEL={logo:"โลโก้แฟนคลับ",title:"ชื่อทีม",crests:"ตราสโมสร",date:"วันเวลา",xi:"ตัวจริง 11 คน"};
+let layers=[],sel=null;
+const layoutKey=()=>"wb-layout-"+mode;
+let layout={};try{layout=JSON.parse(store.get(layoutKey())||"{}")}catch(e){layout={}}
+const T=id=>layout[id]||(layout[id]={dx:0,dy:0,s:1});
+const saveLayout=()=>store.set(layoutKey(),JSON.stringify(layout));
+async function buildLayers(){
+  const {m,L}=luMatch();if(!m)return [];
+  const xi=mode==="xi";const roughH=!fontState.head.real,roughT=!fontState.thai.real;
   const [hc,ac,logo]=await Promise.all([loadImg(`crests/hd/${m.home}.png`),loadImg(`crests/hd/${m.away}.png`),loadImg("img/fanclub.png")]);
-  const players=(mode==="xi"&&L&&L.players)?await Promise.all(L.players.map(p=>p.photo?loadImg(p.photo):null)):[];
-  if(my!==drawing)return;
-  ctx.clearRect(0,0,W,H);ctx.drawImage(paper(W,H),0,0);
-  const BB='"Bebas Neue", Impact, sans-serif';
+  const players=(xi&&L&&L.players)?await Promise.all(L.players.map(p=>p.photo?loadImg(p.photo):null)):[];
+  const mx=document.createElement("canvas").getContext("2d");
   const home=(FULLNAME[m.home]||m.home).toUpperCase(),away=(FULLNAME[m.away]||m.away).toUpperCase();
-  const xi=mode==="xi";const MX=xi?150:190;let s1=fitText(ctx,home,BB,880,MX),s3=fitText(ctx,away,BB,940,MX);const s=Math.min(s1,s3,MX);
-  const t1=blockText(home,BB,s,BLUE,W,11),t2=blockText("VERSUS",BB,xi?60:78,BLUE,W,12),t3=blockText(away,BB,s,BLUE,W,13);
-  let y=xi?40:60;ctx.drawImage(t1,(W-t1.width)/2,y);y+=t1.height+4;ctx.drawImage(t2,(W-t2.width)/2,y);y+=t2.height+10;ctx.drawImage(t3,(W-t3.width)/2,y);y+=t3.height+(xi?18:46);
-  // crests row
-  const cs=xi?118:150;const cy=y+cs/2;
-  if(hc)ctx.drawImage(hc,W/2-190-cs/2,cy-cs/2,cs,cs);if(ac)ctx.drawImage(ac,W/2+190-cs/2,cy-cs/2,cs,cs);
-  ctx.strokeStyle=BLUE2;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(W/2+34,cy-cs/2);ctx.lineTo(W/2-34,cy+cs/2);ctx.stroke();
-  ctx.save();ctx.translate(W/2,cy);ctx.transform(1,0,-.18,1,0,0);ctx.fillStyle=BLUE2;ctx.font=`${xi?56:70}px ${BB}`;ctx.textAlign="center";ctx.textBaseline="middle";
-  ctx.lineWidth=6;ctx.strokeStyle="#f4f4f2";ctx.strokeText("VS",0,4);ctx.fillText("VS",0,4);ctx.restore();
-  // Thai date
-  const KN='"Kanit", sans-serif';const dl=thaiDateLine(m);
-  const dsz=fitText(ctx,dl,KN,880,xi?44:52,"600",6);const tdate=blockText(dl,KN,dsz,BLUE2,W,14,6,"600");
-  const dy=cy+cs/2+(xi?18:34);ctx.drawImage(tdate,(W-tdate.width)/2,dy);
-  const top=dy+tdate.height+(xi?14:26);
-  // lower half
-  if(mode==="xi"&&L&&L.players&&L.players.length){
+  const MX=xi?118:160;const s=Math.min(fitText(mx,home,HEAD,800,MX),fitText(mx,away,HEAD,860,MX),MX);
+  const title=stack([textCanvas(home,HEAD,s,BLUE,11,0,"",roughH),textCanvas("VERSUS",HEAD,xi?46:62,BLUE,12,0,"",roughH),textCanvas(away,HEAD,s,BLUE,13,0,"",roughH)],xi?0:6);
+  const cs=xi?96:132,gapX=xi?150:180;const cc=document.createElement("canvas");cc.width=gapX*2+cs+20;cc.height=cs+10;{const x=cc.getContext("2d"),cx=cc.width/2,cy=cc.height/2;
+    if(hc)x.drawImage(hc,cx-gapX-cs/2,cy-cs/2,cs,cs);if(ac)x.drawImage(ac,cx+gapX-cs/2,cy-cs/2,cs,cs);
+    x.strokeStyle=BLUE2;x.lineWidth=3;x.beginPath();x.moveTo(cx+cs*.24,cy-cs/2);x.lineTo(cx-cs*.24,cy+cs/2);x.stroke();
+    x.save();x.translate(cx,cy);x.transform(1,0,-.18,1,0,0);x.font=`${Math.round(cs*.46)}px ${HEAD}`;x.textAlign="center";x.textBaseline="middle";x.lineWidth=6;x.strokeStyle="#f4f4f2";x.fillStyle=BLUE2;x.strokeText("VS",0,3);x.fillText("VS",0,3);x.restore()}
+  const dl=thaiDateLine(m);const ds=fitText(mx,dl,THAI,860,xi?34:42,"600",5);const date=textCanvas(dl,THAI,ds,BLUE2,14,5,"600",roughT);
+  const out=[];let y=xi?34:54;
+  const add=(id,c,cy)=>out.push({id,c,x:PW/2,y:cy});
+  add("title",title,y+title.height/2);y+=title.height+(xi?14:34);
+  add("crests",cc,y+cc.height/2);y+=cc.height+(xi?12:26);
+  add("date",date,y+date.height/2);y+=date.height+(xi?16:20);
+  if(xi&&L&&L.players&&L.players.length){
     const lab=(L.status==="announced"?"STARTING XI":"PREDICTED XI")+(L.formation?"  ·  "+L.formation:"");
-    const tl=blockText(lab,BB,48,BLUE,W,15,3);ctx.drawImage(tl,(W-tl.width)/2,top);
-    const rows=rowsOf(L).slice().reverse();let idx=[];let k=0;for(const r of rowsOf(L)){idx.push(r.map(()=>k++))}idx=idx.reverse();
-    const y0=top+tl.height+6,avail=H-y0-18,rh=avail/rows.length,dia=Math.min(124,rh-40);
+    const tl=textCanvas(lab,HEAD,38,BLUE,15,3,"",roughH);
+    const rows=rowsOf(L).slice().reverse();let idx=[],k=0;for(const r of rowsOf(L))idx.push(r.map(()=>k++));idx=idx.reverse();
+    const avail=PH-y-tl.height-30,rh=Math.min(150,avail/rows.length),dia=Math.min(92,rh-40),bw=980,bh=tl.height+8+rh*rows.length;
+    const b=document.createElement("canvas");b.width=bw;b.height=bh;const x=b.getContext("2d");x.drawImage(tl,(bw-tl.width)/2,0);
+    const y0=tl.height+8;
     rows.forEach((row,ri)=>{const n=row.length;row.forEach((p,pi)=>{
-      const cx=W*(pi+1)/(n+1),cyy=y0+ri*rh+dia/2+4;const im=players[idx[ri][pi]];
-      ctx.save();ctx.beginPath();ctx.arc(cx,cyy,dia/2,0,7);ctx.closePath();
-      const g=ctx.createLinearGradient(0,cyy-dia/2,0,cyy+dia/2);g.addColorStop(0,"#dbe8f7");g.addColorStop(1,"#9fc0e8");ctx.fillStyle=g;ctx.fill();ctx.clip();
-      if(im){const sw=dia*1.6,sh=sw*im.height/im.width;ctx.drawImage(im,cx-sw/2,cyy-dia/2-dia*.06,sw,sh)}
-      ctx.restore();ctx.beginPath();ctx.arc(cx,cyy,dia/2,0,7);ctx.lineWidth=5;ctx.strokeStyle="#ffffff";ctx.stroke();ctx.lineWidth=2;ctx.strokeStyle=BLUE;ctx.beginPath();ctx.arc(cx,cyy,dia/2+3,0,7);ctx.stroke();
-      const nm=(p.short||p.name).toUpperCase();ctx.font=`32px ${BB}`;const tw=ctx.measureText(nm).width+24;
-      ctx.fillStyle=BLUE;const ly=cyy+dia/2+5;ctx.beginPath();ctx.roundRect(cx-tw/2,ly,tw,34,8);ctx.fill();
-      ctx.fillStyle="#fff";ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText(nm,cx,ly+18);ctx.textAlign="left";ctx.textBaseline="alphabetic";
+      const cx=bw*(pi+1)/(n+1),cyy=y0+ri*rh+dia/2+2;const im=players[idx[ri][pi]];
+      x.save();x.beginPath();x.arc(cx,cyy,dia/2,0,7);const g=x.createLinearGradient(0,cyy-dia/2,0,cyy+dia/2);g.addColorStop(0,"#dbe8f7");g.addColorStop(1,"#9fc0e8");x.fillStyle=g;x.fill();x.clip();
+      if(im){const sw=dia*1.6,sh=sw*im.height/im.width;x.drawImage(im,cx-sw/2,cyy-dia/2-dia*.06,sw,sh)}
+      x.restore();x.beginPath();x.arc(cx,cyy,dia/2,0,7);x.lineWidth=4;x.strokeStyle="#fff";x.stroke();x.lineWidth=2;x.strokeStyle=BLUE;x.beginPath();x.arc(cx,cyy,dia/2+2.5,0,7);x.stroke();
+      const nm=(p.short||p.name).toUpperCase();x.font=`26px ${HEAD}`;const tw=x.measureText(nm).width+20;
+      x.fillStyle=BLUE;const ly=cyy+dia/2+4;x.beginPath();x.roundRect(cx-tw/2,ly,tw,29,7);x.fill();
+      x.fillStyle="#fff";x.textAlign="center";x.textBaseline="middle";x.fillText(nm,cx,ly+15.5);x.textAlign="left";x.textBaseline="alphabetic";
     })});
+    out.push({id:"xi",c:b,x:PW/2,y:y+bh/2});
   }
-  // fan-club logo, always
-  if(logo){const ls=150;ctx.save();ctx.shadowColor="rgba(0,0,0,.18)";ctx.shadowBlur=10;ctx.drawImage(logo,30,30,ls,ls);ctx.restore()}
+  if(logo){const lc=document.createElement("canvas");lc.width=lc.height=150;const x=lc.getContext("2d");x.drawImage(logo,0,0,150,150);out.push({id:"logo",c:lc,x:30+75,y:30+75})}
+  return out;
 }
+function boxOf(l){const t=T(l.id),w=l.c.width*t.s,h=l.c.height*t.s;return{x:l.x+t.dx-w/2,y:l.y+t.dy-h/2,w,h}}
+function paint(forExport){
+  const cv=$("#poster"),ctx=cv.getContext("2d");ctx.clearRect(0,0,PW,PH);ctx.drawImage(paper(PW,PH),0,0);
+  for(const l of layers){const b=boxOf(l);if(l.id==="logo"){ctx.save();ctx.shadowColor="rgba(0,0,0,.18)";ctx.shadowBlur=10}ctx.drawImage(l.c,b.x,b.y,b.w,b.h);if(l.id==="logo")ctx.restore()}
+  if(!forExport&&sel){const l=layers.find(x=>x.id===sel);if(l){const b=boxOf(l);ctx.save();ctx.setLineDash([12,8]);ctx.lineWidth=3;ctx.strokeStyle="#ff3b6b";ctx.strokeRect(b.x-6,b.y-6,b.w+12,b.h+12);ctx.restore()}}
+}
+function syncEditUI(){const l=sel&&layers.find(x=>x.id===sel);
+  $("#selName").textContent=l?LABEL[l.id]:"แตะที่ภาพเพื่อเลือกชิ้นที่จะย้าย";const r=$("#selSize");r.disabled=!l;r.value=l?Math.round(T(l.id).s*100):100;$("#selSizeVal").textContent=l?r.value+"%":""}
+let drawing=0;
+async function drawPoster(){const my=++drawing;const L2=await buildLayers();if(my!==drawing)return;layers=L2;if(sel&&!layers.find(l=>l.id===sel))sel=null;paint(false);syncEditUI()}
+(function editor(){
+  const cv=$("#poster");let drag=null;
+  const pt=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*PW/r.width,y:(e.clientY-r.top)*PH/r.height}};
+  cv.addEventListener("pointerdown",e=>{const p=pt(e);let hit=null;for(let i=layers.length-1;i>=0;i--){const b=boxOf(layers[i]);if(p.x>=b.x&&p.x<=b.x+b.w&&p.y>=b.y&&p.y<=b.y+b.h){hit=layers[i];break}}
+    sel=hit?hit.id:null;if(hit){const t=T(hit.id);drag={id:hit.id,sx:p.x,sy:p.y,dx:t.dx,dy:t.dy};cv.setPointerCapture(e.pointerId)}paint(false);syncEditUI()});
+  cv.addEventListener("pointermove",e=>{if(!drag)return;const p=pt(e),t=T(drag.id);t.dx=Math.round(drag.dx+p.x-drag.sx);t.dy=Math.round(drag.dy+p.y-drag.sy);
+    if(Math.abs(layers.find(l=>l.id===drag.id).x+t.dx-PW/2)<10)t.dx=layers.find(l=>l.id===drag.id).x===PW/2?0:t.dx;paint(false)});
+  const end=()=>{if(drag){drag=null;saveLayout()}};cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);
+  $("#selSize").addEventListener("input",e=>{if(!sel)return;T(sel).s=e.target.value/100;$("#selSizeVal").textContent=e.target.value+"%";paint(false)});
+  $("#selSize").addEventListener("change",saveLayout);
+  $("#resetLayout").onclick=()=>{layout={};saveLayout();sel=null;paint(false);syncEditUI();toast("รีเซ็ตตำแหน่งแล้ว")};
+  $("#fontHead").onchange=e=>{const f=e.target.files[0];if(f)uploadFont(f,"head");e.target.value=""};
+  $("#fontThai").onchange=e=>{const f=e.target.files[0];if(f)uploadFont(f,"thai");e.target.value=""};
+})();
 async function savePoster(){
-  const cv=$("#poster");const {m}=luMatch();
+  paint(true);const cv=$("#poster");const {m}=luMatch();
   const name=`whitebird-${m?m.home+"-"+m.away:"poster"}-${mode==="xi"?"lineup":"matchday"}.png`;
-  const blob=await new Promise(r=>cv.toBlob(r,"image/png"));
+  const blob=await new Promise(r=>cv.toBlob(r,"image/png"));paint(false);
   try{const dl=inViewer?await window.claude.use("downloads"):null;
     if(dl){await dl.save({filename:name,data:blob});toast("บันทึกรูปแล้ว");return}}catch(e){if(e&&e.code&&e.code!=="unavailable"){toast("ยกเลิกการบันทึก");return}}
   const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000);toast("บันทึกรูปแล้ว");
 }
 $("#saveBtn").onclick=savePoster;
 document.addEventListener("click",e=>{
-  const md=e.target.closest("[data-mode]");if(md){mode=md.dataset.mode;document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b===md));renderLineup();return}
+  const md=e.target.closest("[data-mode]");if(md){mode=md.dataset.mode;try{layout=JSON.parse(store.get(layoutKey())||"{}")}catch(x){layout={}}sel=null;document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b===md));renderLineup();return}
   if(e.target.closest("#luReload")){reloadNow().then(renderLineup);return}
   if(e.target.closest("#luFire")){if(mcp)fire();return}
 });
+
+/* ================= PLAYERS ================= */
+let PLAYERS=null;
+const POS={GK:"ผู้รักษาประตู",DF:"กองหลัง",MF:"กองกลาง",FW:"กองหน้า"};
+const MS_APPS=[25,50,100,150,200,250,300,350,400],MS_GOALS=[10,25,50,75,100];
+async function loadPlayers(bust){try{const r=await fetch("players.json"+(bust?"?t="+Date.now():""));PLAYERS=await r.json()}catch(e){PLAYERS=null}}
+function nextMatchInfo(){const {m}=luMatch();return m}
+function milestonesFor(p,m){
+  const s=p.stats;if(!s)return [];const out=[];const home=m&&m.home==="BHA";
+  const c=s.club||{},pl=s.pl||{},se=s.season||{};
+  if(c.apps!=null&&MS_APPS.includes(c.apps+1))out.push({k:"apps",t:`ลงสนามนัดนี้จะครบ ${c.apps+1} นัดให้ Brighton`});
+  if(home&&c.homeApps!=null&&MS_APPS.includes(c.homeApps+1))out.push({k:"home",t:`ลงสนามนัดนี้จะครบ ${c.homeApps+1} นัดที่ Amex`});
+  if(pl.apps!=null&&m&&m.comp==="PL"&&MS_APPS.includes(pl.apps+1))out.push({k:"pl",t:`ลงสนามนัดนี้จะครบ ${pl.apps+1} นัดใน Premier League`});
+  if(c.goals!=null&&MS_GOALS.includes(c.goals+1))out.push({k:"goal",t:`ยิงอีก 1 ลูกจะครบ ${c.goals+1} ประตูให้ Brighton`});
+  if(pl.goals!=null&&MS_GOALS.includes(pl.goals+1))out.push({k:"goal",t:`ยิงอีก 1 ลูกจะครบ ${pl.goals+1} ประตูใน Premier League`});
+  if(m&&m.comp==="PL"&&se.plYellow!=null&&[4,9,14].includes(se.plYellow))out.push({k:"card",t:`มี ${se.plYellow} ใบเหลืองใน Premier League ถ้าโดนอีกใบจะติดโทษแบน (เกณฑ์ ${se.plYellow+1} ใบ)`});
+  return out;
+}
+function renderPlayers(){
+  const box=$("#plList");if(!PLAYERS){box.innerHTML=`<div class="empty">โหลดรายชื่อไม่สำเร็จ</div>`;return}
+  const list=PLAYERS.players.slice().sort((a,b)=>a.no-b.no);const m=nextMatchInfo();
+  box.innerHTML=list.map(p=>{const ms=milestonesFor(p,m).length;return `<button class="pr" type="button" data-pl="${p.no}"><span class="no">${p.no}</span><span class="nm">${esc(p.name)}</span>${ms?'<span class="msdot" title="มีครบรอบนัดนี้"></span>':""}</button>`}).join("");
+  $("#plMeta").textContent=`${list.length} คน · ฤดูกาล ${PLAYERS.season} · ${PLAYERS.source}`;
+  const all=list.flatMap(p=>milestonesFor(p,m).map(x=>({p,x})));
+  $("#msFab").hidden=false;$("#msCount").textContent=all.length||"";$("#msCount").hidden=!all.length;
+}
+const statRow=(l,v)=>`<div class="sr"><span>${l}</span><b>${v==null?"–":esc(v)}</b></div>`;
+function openDrawer(html){$("#drawerBody").innerHTML=html;$("#drawer").hidden=false;$("#scrim").hidden=false;$("#drawer").focus()}
+function closeDrawer(){$("#drawer").hidden=true;$("#scrim").hidden=true}
+function playerDrawer(no){
+  const p=PLAYERS.players.find(x=>x.no==no);if(!p)return;const m=nextMatchInfo();const s=p.stats;const ms=milestonesFor(p,m);
+  const se=s&&s.season||{},c=s&&s.club||{},pl=s&&s.pl||{};
+  openDrawer(`<div class="dh">${p.photo?`<div class="dph"><img src="${esc(p.photo)}" alt=""></div>`:""}<div><div class="dno">#${p.no}</div><h3>${esc(p.name)}</h3><small>${POS[p.pos]||""}</small></div></div>
+   ${m&&s?`<div class="dsec"><div class="h3">นัดถัดไป · ${esc(TEAMS[m.home]||m.home)} vs ${esc(TEAMS[m.away]||m.away)}</div>${ms.length?ms.map(x=>`<div class="ms ${x.k}">${esc(x.t)}</div>`).join(""):`<div class="hint">ไม่มีตัวเลขครบรอบในนัดนี้</div>`}</div>`:""}
+   ${s?`<div class="dsec"><div class="h3">ฤดูกาล ${esc(PLAYERS.season)} (ทุกรายการ)</div>${statRow("ลงสนาม",se.apps)}${statRow("ตัวจริง",se.starts)}${statRow("นาที",se.minutes)}${statRow("ประตู",se.goals)}${statRow("แอสซิสต์",se.assists)}${statRow("ใบเหลือง",se.yellow)}${statRow("ใบเหลือง (Premier League)",se.plYellow)}${statRow("ใบแดง",se.red)}</div>
+   <div class="dsec"><div class="h3">กับ Brighton ทั้งหมด</div>${statRow("ลงสนาม",c.apps)}${statRow("ลงสนามในบ้าน",c.homeApps)}${statRow("ประตู",c.goals)}${statRow("แอสซิสต์",c.assists)}${statRow("ใบเหลืองสะสม",c.yellow)}${statRow("นัดแรก",c.debut)}</div>
+   <div class="dsec"><div class="h3">Premier League ตลอดอาชีพ</div>${statRow("ลงสนาม",pl.apps)}${statRow("ประตู",pl.goals)}</div>
+   <p class="hint">ที่มา: ${esc(PLAYERS.statsSource||"")} · อัปเดต ${esc(PLAYERS.updated)}</p>`
+   :`<div class="dsec"><div class="hint">ยังไม่มีสถิติของนักเตะคนนี้ ระบบจะเติมให้เมื่อเชื่อมฐานข้อมูลสถิติแล้ว</div></div>`}`);
+}
+function summaryDrawer(){
+  const m=nextMatchInfo();const list=PLAYERS?PLAYERS.players.slice().sort((a,b)=>a.no-b.no):[];
+  const all=list.flatMap(p=>milestonesFor(p,m).map(x=>({p,x})));
+  openDrawer(`<h3 style="margin:0 0 4px">ครบรอบนัดนี้</h3><div class="hint" style="margin-bottom:12px">${m?`${esc(TEAMS[m.home]||m.home)} vs ${esc(TEAMS[m.away]||m.away)} · ${esc(thaiDateLine(m))}`:""}</div>
+   ${all.length?all.map(({p,x})=>`<button class="msi" type="button" data-pl="${p.no}"><span class="no">${p.no}</span><div><b>${esc(p.name)}</b><div class="ms ${x.k}">${esc(x.t)}</div></div></button>`).join("")
+   :`<div class="hint">${PLAYERS&&PLAYERS.players.some(p=>p.stats)?"นัดนี้ยังไม่มีใครครบรอบตัวเลขสำคัญ":"ยังไม่มีสถิติให้คำนวณ ระบบจะสรุปให้เมื่อเชื่อมฐานข้อมูลสถิติแล้ว"}</div>`}`);
+}
+document.addEventListener("click",e=>{
+  const pr=e.target.closest("[data-pl]");if(pr){playerDrawer(pr.dataset.pl);return}
+  if(e.target.closest("#msFab")){summaryDrawer();return}
+  if(e.target.closest("#drawerX")||e.target.closest("#scrim")){closeDrawer();return}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
+
 /* routing */
 function route(){
-  const lu=location.hash==="#lineup";$("#viewNews").hidden=lu;$("#viewLineup").hidden=!lu;
-  $("#tabNews").setAttribute("aria-selected",!lu);$("#tabLineup").setAttribute("aria-selected",lu);
+  const h=location.hash,lu=h==="#lineup",pl=h==="#players";
+  $("#viewNews").hidden=lu||pl;$("#viewLineup").hidden=!lu;$("#viewPlayers").hidden=!pl;
+  $("#tabNews").setAttribute("aria-selected",!(lu||pl));$("#tabLineup").setAttribute("aria-selected",lu);$("#tabPlayers").setAttribute("aria-selected",pl);
+  $("#msFab").hidden=!pl;closeDrawer();
   if(lu&&DATA)renderLineup();
+  if(pl){if(PLAYERS&&DATA)renderPlayers();else loadPlayers().then(()=>{if(DATA)renderPlayers()})}
   clearInterval(luTimer);
   if(lu)luTimer=setInterval(()=>{const {m}=DATA?luMatch():{};if(m&&m.iso&&Math.abs(Date.parse(m.iso)-Date.now())<3*3600e3)load(true).then(renderLineup).catch(()=>{})},120000);
 }
 window.addEventListener("hashchange",route);
-
+setupFonts().then(()=>{if(location.hash==="#lineup"&&DATA){textCache.clear();drawPoster()}});
 route();
-load(false).catch(()=>{$("#feed").innerHTML=`<div class="empty">โหลดข่าวไม่สำเร็จ ลองกดรีเฟรช</div>`});
+load(false).then(()=>{if(location.hash==="#players")loadPlayers().then(renderPlayers)}).catch(()=>{$("#feed").innerHTML=`<div class="empty">โหลดข่าวไม่สำเร็จ ลองกดรีเฟรช</div>`});
+
 </script>
 
 </body>
