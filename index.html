@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WhiteBird Data</title>
+<meta name="description" content="ข่าว Brighton & Hove Albion แยกระดับข่าว หมวด และเทียร์แหล่งข่าว อัปเดตทุกวัน">
+<meta property="og:title" content="WhiteBird Data">
+<meta property="og:description" content="โต๊ะข่าว Brighton & Hove Albion สำหรับแอดมินเพจ">
+<meta property="og:image" content="img/t_BHA_1.jpg">
+<link rel="icon" href="crests/BHA.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: social-feed shell. Sticky white top bar; left rail = filters, centre = fixture "stories" row + posts (680px), right rail = sources. Rails collapse on smaller screens: filters become a chip row, sources drop under the feed. */
+:root{
+  --bg:#f0f2f5; --card:#ffffff; --ink:#050505; --sub:#65676b; --line:#e4e6eb; --hover:#f2f3f5;
+  --blue:#0057b8; --blue-soft:#e7f0fb; --link:#0057b8;
+  --major:#e41e3f; --major-soft:#fde7eb; --medium:#0057b8; --medium-soft:#e7f0fb; --rumour:#9a6b00; --rumour-soft:#fff4cf;
+  --win1:#1f9d55; --win2:#137a3f; --loss1:#e5484d; --loss2:#b8262b; --draw1:#7b8794; --draw2:#5c6670;
+  --yellow:#ffcd00;
+  --shadow:0 1px 2px rgba(0,0,0,.12);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","Helvetica Neue","Sukhumvit Set","Thonburi","Noto Sans Thai","Leelawadee UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#18191a; --card:#242526; --ink:#e4e6eb; --sub:#b0b3b8; --line:#3a3b3c; --hover:#3a3b3c;
+  --blue:#4d9bff; --blue-soft:#1c2b40; --link:#79b4ff;
+  --major:#ff6b81; --major-soft:#3d1d24; --medium:#79b4ff; --medium-soft:#1c2b40; --rumour:#f5c542; --rumour-soft:#3a3115;
+  --shadow:0 1px 2px rgba(0,0,0,.4); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#18191a; --card:#242526; --ink:#e4e6eb; --sub:#b0b3b8; --line:#3a3b3c; --hover:#3a3b3c;
+  --blue:#4d9bff; --blue-soft:#1c2b40; --link:#79b4ff;
+  --major:#ff6b81; --major-soft:#3d1d24; --medium:#79b4ff; --medium-soft:#1c2b40; --rumour:#f5c542; --rumour-soft:#3a3115;
+  --shadow:0 1px 2px rgba(0,0,0,.4); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--link)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+
+/* top bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);box-shadow:var(--shadow);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top-in{max-width:1280px;margin:0 auto;height:56px;display:flex;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:0 0 auto}
+.logo b{font-size:21px;font-weight:800;letter-spacing:-.02em;color:var(--blue)}
+.logo b span{color:var(--ink);font-weight:700}
+.search{flex:1;max-width:420px;display:flex;align-items:center;gap:8px;background:var(--bg);border-radius:999px;padding:0 14px;height:40px;margin-left:8px}
+.search svg{flex:0 0 auto;color:var(--sub)}
+.search input{flex:1;min-width:0;border:0;background:transparent;font:inherit;color:var(--ink);outline:none}
+.top .sp{flex:1}
+.iconbtn{width:40px;height:40px;border-radius:50%;border:0;background:var(--bg);display:grid;place-items:center;cursor:pointer;flex:0 0 auto}
+.iconbtn:hover{background:var(--line)}
+.upd{font-size:12px;color:var(--sub);white-space:nowrap}
+@media (max-width:640px){.logo b{font-size:18px}.upd{display:none}.search{margin-left:0}}
+
+/* shell */
+.shell{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:280px minmax(0,680px) 300px;justify-content:space-between;gap:24px;
+  padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (max-width:1180px){.shell{grid-template-columns:minmax(0,680px) 300px;justify-content:center}.left{display:none}}
+@media (max-width:960px){.shell{grid-template-columns:minmax(0,680px)}.right{order:2}}
+.left,.right,main{min-width:0}
+.search{min-width:0}
+.sticky{position:sticky;top:calc(env(safe-area-inset-top,0px) + 72px);display:flex;flex-direction:column;gap:4px}
+.navh{font-size:17px;font-weight:600;color:var(--sub);margin:14px 8px 4px}
+.navh:first-child{margin-top:0}
+.nav{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;padding:8px;border-radius:8px;cursor:pointer;text-align:left;font-size:15px;font-weight:500}
+.nav:hover{background:var(--hover)}
+.nav[aria-pressed="true"]{background:var(--blue-soft);color:var(--blue)}
+.nav .dot{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;flex:0 0 auto}
+.nav .n{margin-left:auto;font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums}
+.chips{display:none;gap:8px;overflow-x:auto;padding-bottom:2px;margin-bottom:12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+@media (max-width:1180px){.chips{display:flex}}
+.chip{flex:0 0 auto;border:0;background:var(--card);box-shadow:var(--shadow);padding:7px 14px;border-radius:999px;font-size:14px;font-weight:500;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--blue);color:#fff}
+
+/* fixture stories */
+.stories{display:flex;gap:8px;overflow-x:auto;margin-bottom:16px;padding-bottom:2px;scrollbar-width:none}
+.stories::-webkit-scrollbar{display:none}
+.story{flex:0 0 auto;width:132px;height:188px;border-radius:12px;padding:10px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.story.W{background:linear-gradient(160deg,var(--win1),var(--win2))}
+.story.L{background:linear-gradient(160deg,var(--loss1),var(--loss2))}
+.story.D{background:linear-gradient(160deg,var(--draw1),var(--draw2))}
+.story.up{background:var(--card);color:var(--ink);border:2px solid var(--blue)}
+.story.up.today{background:linear-gradient(160deg,#0a63c9,#003f8a);color:#fff;border:0}
+.story .comp{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.9}
+.story .pair{display:flex;align-items:center;justify-content:center;gap:6px}
+.story .pair .vs{font-size:12px;font-weight:600;opacity:.8}
+.story .bigscore{font-size:30px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:.02em;line-height:1}
+.story .kick{font-size:26px;font-weight:800;text-align:center;font-variant-numeric:tabular-nums;line-height:1}
+.story .kick small{display:block;font-size:11px;font-weight:600;opacity:.75;margin-top:4px}
+.story .when{font-size:12px;font-weight:600;opacity:.9;text-align:center}
+.story .badge{position:absolute;top:8px;right:8px;background:var(--yellow);color:#111;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px}
+.crest{display:inline-block;flex:0 0 auto;vertical-align:middle}
+img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:4px}
+.story img.crest{box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.story.up:not(.today) img.crest{box-shadow:0 0 0 1px var(--line)}
+
+/* posts */
+.post{background:var(--card);border-radius:10px;box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}
+.ph{display:flex;align-items:center;gap:10px;padding:12px 16px 0}
+.ph .who{flex:1;min-width:0}
+.ph .who b{display:block;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ph .who small{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:13px;color:var(--sub)}
+.tier{font-size:11px;font-weight:700;padding:0 6px;border-radius:4px;border:1px solid currentColor;line-height:1.5}
+.tier.t1{color:var(--win1)}.tier.t2{color:var(--link)}.tier.t3{color:var(--rumour)}
+.pill{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;flex:0 0 auto}
+.pill.major{background:var(--major-soft);color:var(--major)}
+.pill.medium{background:var(--medium-soft);color:var(--medium)}
+.pill.rumour{background:var(--rumour-soft);color:var(--rumour)}
+.pb{padding:10px 16px 12px;display:flex;flex-direction:column;gap:6px}
+.pb h2{font-size:18px;font-weight:700;line-height:1.4;margin:0;text-wrap:pretty}
+.pb p{margin:0;font-size:15px}
+.angle{background:var(--bg);border-radius:8px;padding:8px 12px;font-size:14px;color:var(--sub)}
+.angle b{color:var(--ink);font-weight:600}
+.media{display:block;position:relative;background:var(--bg);text-decoration:none;color:inherit}
+.media img.cover{display:block;width:100%;aspect-ratio:1.91/1;object-fit:cover;max-width:100%}
+.media.player img.cover{object-position:50% 28%}
+.media .tc{position:absolute;left:12px;bottom:12px;display:flex}
+.media .tc .crest+.crest{margin-left:-8px}
+.media .tc img.crest{box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.lp{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--bg);text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+.lp:hover{background:var(--hover)}
+.lp .d{flex:1;min-width:0}
+.lp .d small{display:block;font-size:12px;color:var(--sub);text-transform:uppercase;letter-spacing:.02em}
+.lp .d span{display:block;font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lp .go{flex:0 0 auto;background:var(--line);border-radius:6px;padding:6px 12px;font-size:14px;font-weight:600}
+.more{padding:8px 16px 0;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}
+.more a{text-decoration:none;font-weight:500}
+.more a:hover{text-decoration:underline}
+.bar{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:8px 12px 0;padding:4px 0;border-top:1px solid var(--line)}
+.act{display:flex;align-items:center;justify-content:center;gap:8px;height:38px;border:0;background:transparent;border-radius:6px;cursor:pointer;color:var(--sub);font-weight:600;font-size:14px;text-decoration:none}
+.act:hover{background:var(--hover)}
+.act svg{flex:0 0 auto}
+.day{font-size:13px;font-weight:600;color:var(--sub);margin:4px 4px 10px}
+.empty{background:var(--card);border-radius:10px;box-shadow:var(--shadow);padding:32px;text-align:center;color:var(--sub)}
+
+/* right rail */
+.box{background:var(--card);border-radius:10px;box-shadow:var(--shadow);padding:12px 8px}
+.box h3{font-size:17px;font-weight:600;color:var(--sub);margin:0 8px 6px}
+.src{display:flex;align-items:center;gap:12px;padding:8px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.src:hover{background:var(--hover)}
+.src .av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;flex:0 0 auto;color:#fff}
+.src span{display:block;font-weight:500;font-size:15px}
+.src small{display:block;font-size:12px;color:var(--sub)}
+.credit{font-size:12px;color:var(--sub);margin:12px 8px 0;line-height:1.6}
+
+/* help popover */
+.pop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));top:calc(env(safe-area-inset-top,0px) + 64px);z-index:20;width:min(340px,calc(100vw - 32px));background:var(--card);border-radius:10px;padding:14px 16px;box-shadow:0 12px 28px rgba(0,0,0,.2),0 2px 4px rgba(0,0,0,.1)}
+.pop h4{margin:0 0 10px;font-size:17px}
+.pop dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 10px;font-size:13px;align-items:start}
+.pop dd{margin:0;color:var(--sub)}
+.refresh{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border:0;border-radius:999px;background:var(--blue);color:#fff;font-weight:600;font-size:14px;cursor:pointer;flex:0 0 auto}
+.refresh:hover{filter:brightness(1.08)}
+.refresh[disabled]{opacity:.7;cursor:default}
+.refresh.spin svg{animation:spin 1.1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.refresh.spin svg{animation:none}}
+@media (max-width:640px){.refresh .lbl{display:none}.refresh{width:40px;padding:0;justify-content:center}}
+.status{max-width:680px;margin:12px auto 0;display:flex;gap:10px;align-items:flex-start;background:var(--card);border-radius:10px;box-shadow:var(--shadow);padding:12px 16px;font-size:14px}
+.status .ic{width:10px;height:10px;border-radius:50%;margin-top:6px;flex:0 0 auto;background:var(--blue)}
+.status.ok .ic{background:var(--win1)} .status.err .ic{background:var(--major)}
+.status b{display:block;font-size:15px}
+.status small{color:var(--sub)}
+.status .x{margin-left:auto;border:0;background:transparent;color:var(--sub);cursor:pointer;font-size:18px;line-height:1}
+.statuswrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#323436;color:#fff;padding:10px 18px;border-radius:8px;font-size:14px;z-index:30;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+@media (prefers-reduced-motion:no-preference){.media img.cover{transition:opacity .2s}.act,.nav,.chip{transition:background .15s}}
+</style>
+<style>html{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#" aria-label="WhiteBird Data"><span id="logoCrest"></span><b>WhiteBird <span>Data</span></b></a>
+    <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="ค้นหาใน WhiteBird Data" aria-label="ค้นหาข่าว"></label>
+    <span class="sp"></span>
+    <span class="upd" id="upd"></span>
+    <button class="refresh" id="refreshBtn" type="button" hidden title="สั่งให้ระบบหาข่าวใหม่ตอนนี้"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg><span class="lbl">รีเฟรชข่าว</span></button>
+    <button class="iconbtn" id="helpBtn" type="button" aria-expanded="false" aria-controls="pop" title="วิธีอ่านป้าย">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .9-1 1.6v.4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="statuswrap"><div class="status" id="status" hidden role="status"><span class="ic"></span><div><b id="stT"></b><small id="stS"></small></div><button class="x" id="stX" type="button" aria-label="ปิด">×</button></div></div>
+<div class="shell">
+  <nav class="left" aria-label="ตัวกรองข่าว"><div class="sticky" id="leftnav"></div></nav>
+
+  <main>
+    <div class="stories" id="stories" aria-label="ผลบอลและโปรแกรม"></div>
+    <div class="chips" id="chips" aria-label="ตัวกรองข่าว"></div>
+    <div id="feed"><div class="empty">กำลังโหลดข่าว…</div></div>
+  </main>
+
+  <aside class="right">
+    <div class="sticky">
+      <div class="box">
+        <h3>ช่องทางต้นทาง</h3>
+        <a class="src" href="https://www.brightonandhovealbion.com/news" target="_blank" rel="noopener"><span class="av" style="background:#0057b8">BHA</span><div><span>Brighton &amp; Hove Albion</span><small>เว็บทางการ · T1</small></div></a>
+        <a class="src" href="https://www.facebook.com/officialbhafc" target="_blank" rel="noopener"><span class="av" style="background:#1877f2">f</span><div><span>Facebook สโมสร</span><small>officialbhafc · T1</small></div></a>
+        <a class="src" href="https://x.com/OfficialBHAFC" target="_blank" rel="noopener"><span class="av" style="background:#111">X</span><div><span>X @OfficialBHAFC</span><small>ทางการ · T1</small></div></a>
+        <a class="src" href="https://www.instagram.com/officialbhafc/" target="_blank" rel="noopener"><span class="av" style="background:linear-gradient(45deg,#f58529,#dd2a7b,#8134af)">IG</span><div><span>Instagram สโมสร</span><small>ทางการ · T1</small></div></a>
+        <a class="src" href="https://muckrack.com/andy-naylor" target="_blank" rel="noopener"><span class="av" style="background:#222">AN</span><div><span>Andy Naylor</span><small>The Athletic · T1</small></div></a>
+        <a class="src" href="https://x.com/FabrizioRomano" target="_blank" rel="noopener"><span class="av" style="background:#c8102e">FR</span><div><span>Fabrizio Romano</span><small>Transfer · T1</small></div></a>
+        <a class="src" href="https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion" target="_blank" rel="noopener"><span class="av" style="background:#00646e">SW</span><div><span>Sussex World</span><small>Local · T2</small></div></a>
+        <a class="src" href="https://www.bbc.co.uk/sport/football/teams/brighton-and-hove-albion" target="_blank" rel="noopener"><span class="av" style="background:#000">BBC</span><div><span>BBC Sport</span><small>T2</small></div></a>
+        <a class="src" href="https://www.brightonandhovenews.org/" target="_blank" rel="noopener"><span class="av" style="background:#4a5a6a">B&amp;H</span><div><span>Brighton &amp; Hove News</span><small>Local · T2</small></div></a>
+        <a class="src" href="https://news.google.com/search?q=%22Brighton%20%26%20Hove%20Albion%22&hl=en-GB&gl=GB&ceid=GB:en" target="_blank" rel="noopener"><span class="av" style="background:#4285f4">G</span><div><span>Google News</span><small>ข่าวสดทั้งหมด</small></div></a>
+        <p class="credit">ตราสโมสร รูปนักเตะ และโปรแกรมจาก TheSportsDB · อัปเดตอัตโนมัติ 07:13 และ 19:13 น. · เวลาแข่งเป็นเวลาไทย</p>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<div class="pop" id="pop" hidden role="dialog" aria-label="วิธีอ่านป้าย">
+  <h4>วิธีอ่านป้าย</h4>
+  <dl>
+    <dt><span class="pill major">สำคัญมาก</span></dt><dd>ผลบอล อาการเจ็บที่กระทบทีม ข่าวที่สโมสรยืนยัน</dd>
+    <dt><span class="pill medium">กลางๆ</span></dt><dd>คำพูดโค้ช บทวิเคราะห์ ข่าวสโมสรทั่วไป</dd>
+    <dt><span class="pill rumour">ข่าวลือ</span></dt><dd>ข่าวซื้อขายที่ยังไม่มีใครยืนยัน</dd>
+    <dt><span class="tier t1">T1</span></dt><dd>ทางการ หรือ Romano / Ornstein / Andy Naylor</dd>
+    <dt><span class="tier t2">T2</span></dt><dd>สื่อหลัก และสื่อท้องถิ่นที่ตามทีมจริง</dd>
+    <dt><span class="tier t3">T3</span></dt><dd>เว็บรวบรวมข่าว แท็บลอยด์ ควรเช็กซ้ำ</dd>
+  </dl>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const TEAMS={BHA:"Brighton",NEW:"Newcastle",BRE:"Brentford",HUL:"Hull City",GET:"Getafe",CRA:"Univ. Craiova",MON:"Monaco",PAO:"Panathinaikos",LIV:"Liverpool",ARS:"Arsenal",PSG:"PSG",BAR:"Barcelona",RMA:"Real Madrid",FCB:"Bayern Munich",TOT:"Tottenham",CAM:"Atlético Mineiro",KOE:"1. FC Köln",MIL:"AC Milan",ATM:"Atlético Madrid",EVE:"Everton",BVB:"Borussia Dortmund"};
+const fallback=(c,s)=>`<span class="crest" style="width:${s}px;height:${s}px;border-radius:50%;background:#0057b8;color:#fff;display:inline-grid;place-items:center;font-size:${Math.round(s/3.2)}px;font-weight:700">${c}</span>`;
+window.crestFallback=fallback;
+const crest=(c,s=32)=>TEAMS[c]?`<img class="crest" src="crests/${c}.png" width="${s}" height="${s}" alt="${TEAMS[c]}" title="${TEAMS[c]}" loading="lazy" data-c="${c}" onerror="this.outerHTML=crestFallback(this.dataset.c,${s})">`:fallback(c,s);
+
+const LEVEL={major:"สำคัญมาก",medium:"กลางๆ",rumour:"ข่าวลือ"};
+const CAT={result:"ผลการแข่งขัน",injury:"Injury / Team news",europe:"Conference League",transfer:"Transfer",contract:"สัญญา",club:"สโมสร / โค้ช",fans:"แฟนบอล"};
+const TIER={1:"T1 ทางการ / ท็อป",2:"T2 สื่อหลัก",3:"T3 รวบรวม / ลือ"};
+const LV_STYLE={major:"background:var(--major-soft);color:var(--major)",medium:"background:var(--medium-soft);color:var(--medium)",rumour:"background:var(--rumour-soft);color:var(--rumour)"};
+const TH_M=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
+const state={level:new Set(),cat:new Set(),tier:new Set(),q:""};
+let DATA=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const thShort=iso=>{const d=new Date(iso+"T12:00:00");return `${d.getDate()} ${TH_M[d.getMonth()]}`};
+const domain=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return ""}};
+try{const s=JSON.parse(localStorage.getItem("bha-filters")||"null");if(s)["level","cat","tier"].forEach(k=>state[k]=new Set(s[k]||[]))}catch(e){}
+const save=()=>{try{localStorage.setItem("bha-filters",JSON.stringify({level:[...state.level],cat:[...state.cat],tier:[...state.tier]}))}catch(e){}};
+const toggle=(k,v)=>{state[k].has(v)?state[k].delete(v):state[k].add(v);save();nav();render()};
+
+const I={
+  open:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+  copy:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>',
+  find:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'
+};
+
+function nav(){
+  const items=DATA.items;const cnt=k=>items.reduce((a,i)=>(a[i[k]]=(a[i[k]]||0)+1,a),{});
+  const groups=[["level","ระดับข่าว",LEVEL,k=>LV_STYLE[k],k=>({major:"!",medium:"•",rumour:"?"}[k])],
+    ["cat","หมวดข่าว",CAT,k=>"background:"+({result:"#1f9d55",injury:"#e5484d",europe:"#2f6fdb",transfer:"#f59f0b",contract:"#8b5cf6",club:"#0057b8",fans:"#14b8a6"}[k])+";transform:scale(.4)",k=>""],
+    ["tier","เทียร์แหล่งข่าว",TIER,k=>({1:"background:#e3f5ea;color:#137a3f",2:"background:var(--blue-soft);color:var(--link)",3:"background:var(--rumour-soft);color:var(--rumour)"}[k]),k=>"T"+k]];
+  let L="",C="";
+  groups.forEach(([key,title,map,sty,ic])=>{
+    const c=cnt(key);L+=`<div class="navh">${title}</div>`;
+    Object.entries(map).forEach(([k,label])=>{
+      const on=state[key].has(k);
+      L+=`<button class="nav" type="button" aria-pressed="${on}" data-k="${key}" data-v="${k}"><span class="dot" style="${sty(k)}">${esc(ic(k))}</span>${esc(label)}<span class="n">${c[k]||0}</span></button>`;
+      C+=`<button class="chip" type="button" aria-pressed="${on}" data-k="${key}" data-v="${k}">${esc(key==="tier"?"T"+k:label)}</button>`;
+    });
+  });
+  $("#leftnav").innerHTML=L;$("#chips").innerHTML=C;
+}
+function match(it){
+  if(state.level.size&&!state.level.has(it.level))return false;
+  if(state.cat.size&&!state.cat.has(it.cat))return false;
+  if(state.tier.size&&!state.tier.has(String(it.tier)))return false;
+  if(state.q){const names=(it.teams||[]).map(c=>TEAMS[c]||"").join(" ");
+    if(!(it.headline+" "+it.summary+" "+it.source+" "+it.angle+" "+names).toLowerCase().includes(state.q))return false}
+  return true;
+}
+function post(it){
+  const gq=encodeURIComponent("Brighton "+(it.searchTerm||""));
+  const lead=(it.teams&&it.teams[0])||"BHA";
+  const more=(it.more||[]).map(m=>`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.label)} ↗</a>`).join("");
+  const img=it.image?`<a class="media ${it.imageKind==="player"?"player":""}" href="${esc(it.url)}" target="_blank" rel="noopener" aria-label="อ่านต้นฉบับ: ${esc(it.headline)}">
+      <img class="cover" src="${esc(it.image)}" alt="" loading="lazy">
+      <span class="tc">${(it.teams||[]).slice(0,5).map(c=>crest(c,30)).join("")}</span></a>`:"";
+  return `<article class="post">
+    <div class="ph">${crest(lead,40)}
+      <div class="who"><b>${esc(it.source)}</b><small>${thShort(it.date)} · ${esc(CAT[it.cat])} · <span class="tier t${it.tier}">T${it.tier}</span></small></div>
+      <span class="pill ${it.level}">${LEVEL[it.level]}</span></div>
+    <div class="pb"><h2>${esc(it.headline)}</h2><p>${esc(it.summary)}</p>
+      <div class="angle"><b>มุมเขียนเพจ:</b> ${esc(it.angle)}</div></div>
+    ${img}
+    <a class="lp" href="${esc(it.url)}" target="_blank" rel="noopener"><div class="d"><small>${esc(domain(it.url))}</small><span>${esc(it.author)}</span></div><span class="go">อ่านต้นฉบับ</span></a>
+    ${more?`<div class="more">${more}</div>`:""}
+    <div class="bar">
+      <a class="act" href="${esc(it.url)}" target="_blank" rel="noopener">${I.open}ต้นฉบับ</a>
+      <button class="act" type="button" data-copy="${esc(it.id)}">${I.copy}คัดลอก</button>
+      <a class="act" href="https://news.google.com/search?q=${gq}&hl=en-GB&gl=GB&ceid=GB:en" target="_blank" rel="noopener">${I.find}หาเพิ่ม</a>
+    </div>
+  </article>`;
+}
+function render(){
+  const ord={major:0,medium:1,rumour:2};
+  const list=DATA.items.filter(match).sort((a,b)=>b.date.localeCompare(a.date)||ord[a.level]-ord[b.level]);
+  $("#feed").innerHTML=list.length?list.map(post).join(""):`<div class="empty">ไม่มีข่าวที่ตรงกับตัวกรองนี้ ลองเอาตัวกรองบางอันออก</div>`;
+}
+function stories(){
+  const f=DATA.fixtures;
+  const up=x=>`<div class="story up ${x.note?"today":""}">${x.note?`<span class="badge">${esc(x.note)}</span>`:""}
+    <div class="comp">${esc(x.comp)}</div>
+    <div class="pair">${crest(x.home,40)}<span class="vs">vs</span>${crest(x.away,40)}</div>
+    <div class="kick">${esc(x.kick||"TBC")}<small>${esc(x.date)} · เวลาไทย</small></div></div>`;
+  const res=x=>`<div class="story ${x.r}" title="${esc(TEAMS[x.home])} ${x.hs}-${x.as} ${esc(TEAMS[x.away])}">
+    <div class="comp">${esc(x.comp)}</div>
+    <div class="pair">${crest(x.home,40)}${crest(x.away,40)}</div>
+    <div class="bigscore">${x.hs} – ${x.as}</div>
+    <div class="when">${esc(x.date)}</div></div>`;
+  const now=f.upcoming.filter(x=>x.note),later=f.upcoming.filter(x=>!x.note);
+  $("#stories").innerHTML=now.map(up).join("")+f.form.slice().reverse().map(res).join("")+later.map(up).join("");
+  $("#logoCrest").innerHTML=crest("BHA",36);
+  $("#upd").textContent="อัปเดต "+thShort(DATA.updated);
+}
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,1800)}
+document.addEventListener("click",e=>{
+  const f=e.target.closest("[data-k]");if(f){toggle(f.dataset.k,f.dataset.v);return}
+  const b=e.target.closest("[data-copy]");
+  if(b){const it=DATA.items.find(i=>i.id===b.dataset.copy);
+    const txt=`${it.headline}\n\n${it.summary}\n\nที่มา: ${it.source}\n${it.url}`;
+    navigator.clipboard.writeText(txt).then(()=>toast("คัดลอกแล้ว วางในโพสต์ได้เลย")).catch(()=>{
+      const r=document.createRange();r.selectNodeContents(b.closest(".post").querySelector(".pb p"));const s=getSelection();s.removeAllRanges();s.addRange(r);toast("คัดลอกอัตโนมัติไม่ได้ ข้อความถูกเลือกไว้แล้ว กด Ctrl+C")});
+    return}
+  const pop=$("#pop"),btn=$("#helpBtn");
+  if(e.target.closest("#helpBtn")){pop.hidden=!pop.hidden;btn.setAttribute("aria-expanded",!pop.hidden);return}
+  if(!pop.hidden&&!e.target.closest(".pop")){pop.hidden=true;btn.setAttribute("aria-expanded","false")}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#pop").hidden=true;$("#helpBtn").setAttribute("aria-expanded","false")}});
+$("#q").addEventListener("input",e=>{state.q=e.target.value.trim().toLowerCase();render()});
+
+// ---- Force refresh: fires the cloud scheduled task through the owner's Claude Code Remote connector ----
+const SRV="Claude Code Remote",TRIG="trig_01T42T2y3XErzMTTpYGokYCt",RUN_KEY="bha-run";
+let mcp=null,poll=null;
+const rb=$("#refreshBtn");
+function status(kind,t,sub){const b=$("#status");b.className="status "+(kind||"");$("#stT").textContent=t;$("#stS").textContent=sub||"";b.hidden=false}
+$("#stX").onclick=()=>{$("#status").hidden=true};
+function busy(on){rb.disabled=on;rb.classList.toggle("spin",on);rb.querySelector(".lbl").textContent=on?"กำลังหาข่าว…":"รีเฟรชข่าว"}
+const getRun=()=>{try{return JSON.parse(localStorage.getItem(RUN_KEY)||"null")}catch(e){return null}};
+const setRun=v=>{try{v?localStorage.setItem(RUN_KEY,JSON.stringify(v)):localStorage.removeItem(RUN_KEY)}catch(e){}};
+function errMsg(e){
+  switch(e&&e.code){
+    case "not_in_manifest":case "approval_required":case "consent_required":return ["ยังไม่ได้อนุญาต","กด รีเฟรชข่าว อีกครั้ง แล้วเลือก Allow ให้หน้านี้ใช้ Claude Code Remote"];
+    case "server_not_connected":return ["ยังไม่ได้เชื่อม Claude Code Remote","เพิ่มได้ที่ claude.ai → Settings → Connectors"];
+    case "needs_reauth":return ["ต้องเชื่อมต่อใหม่","Reconnect Claude Code Remote ที่ claude.ai → Settings → Connectors"];
+    case "blocked_by_policy":return ["บัญชีนี้สั่งงานจากหน้าเว็บไม่ได้","องค์กรปิดสิทธิ์นี้ไว้ ระบบยังอัปเดตเองตามเวลา 07:13 และ 19:13 น."];
+    case "tool_error":return ["สั่งงานไม่สำเร็จ",e.message||""];
+    case "server_unavailable":case "upstream_error":return ["ไม่แน่ใจว่าสั่งงานสำเร็จไหม","รอ 1–2 นาทีแล้วดูว่าหน้าอัปเดตหรือยัง ถ้ายังไม่อัปเดตค่อยกดอีกครั้ง"];
+    default:return ["สั่งงานไม่สำเร็จ",(e&&e.message)||""];
+  }
+}
+function fmtTime(iso){try{return new Date(iso).toLocaleTimeString("th-TH",{hour:"2-digit",minute:"2-digit"})}catch(e){return ""}}
+async function check(){
+  const run=getRun();if(!run)return stop();
+  if(Date.now()-run.at>25*60*1000){setRun(null);busy(false);status("err","ยังไม่มีผลจากรอบที่สั่งไว้","ลองกดรีเฟรชข่าวอีกครั้ง");return stop()}
+  try{
+    const r=await mcp.callTool(SRV,"get_trigger",{trigger_id:TRIG},{cache:false});
+    const lr=r.payload&&r.payload.trigger&&r.payload.trigger.last_run;
+    if(lr&&new Date(lr.fired_at).getTime()>=run.at-60000){
+      if(lr.finished_at||/SUCC|FAIL|ERROR|CANCEL/i.test(lr.status||"")){
+        setRun(null);busy(false);stop();
+        if(/FAIL|ERROR|CANCEL/i.test(lr.status||""))status("err","รอบนี้หาข่าวไม่สำเร็จ","สถานะ: "+lr.status+" · ลองกดใหม่ได้");
+        else status("ok","อัปเดตข่าวเสร็จแล้ว "+fmtTime(lr.finished_at||Date.now()),"หน้านี้จะโหลดข่าวใหม่ให้เอง ถ้ายังไม่เห็นให้รีโหลดหน้า");
+        return;
+      }
+    }
+    status("","กำลังหาข่าวใหม่…","เริ่มเมื่อ "+fmtTime(run.at)+" · ใช้เวลาประมาณ 5–10 นาที ปิดหน้านี้ได้ ระบบทำงานบนคลาวด์ต่อเอง");
+  }catch(e){/* status check is best-effort; keep waiting */}
+}
+function stop(){if(poll){clearInterval(poll);poll=null}}
+function startPoll(){stop();check();poll=setInterval(check,45000)}
+rb.addEventListener("click",async()=>{
+  if(!mcp||rb.disabled)return;
+  busy(true);status("","กำลังสั่งงาน…","");
+  try{
+    await mcp.callTool(SRV,"fire_trigger",{trigger_id:TRIG,text:"Manual refresh from the page button. Run the full update now."});
+    setRun({at:Date.now()});startPoll();
+  }catch(e){
+    const [t,sub]=errMsg(e);busy(false);status("err",t,sub);
+    if(e&&(e.code==="server_unavailable"||e.code==="upstream_error")){setRun({at:Date.now()});busy(true);startPoll()}
+  }
+});
+(async()=>{
+  try{mcp=await window.claude?.use?.("mcp")}catch(e){mcp=null}
+  if(!mcp)return;            // public / signed-out viewers: no button
+  rb.hidden=false;
+  if(getRun()){busy(true);startPoll()}
+})();
+
+fetch("news.json").then(r=>r.json()).then(d=>{DATA=d;stories();nav();render()}).catch(()=>{$("#feed").innerHTML=`<div class="empty">โหลดข่าวไม่สำเร็จ ลองรีเฟรชหน้า</div>`});
+</script>
+
+</body>
+</html>
