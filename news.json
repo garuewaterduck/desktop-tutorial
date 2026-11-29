@@ -2,23 +2,23 @@
  "updated": "2026-11-29",
  "fixtures": {
   "next": {
-   "date": "29 พ.ย.",
+   "date": "3 ธ.ค.",
    "comp": "พรีเมียร์ลีก",
-   "opp": "นิวคาสเซิล",
-   "venue": "เหย้า · อเม็กซ์"
+   "opp": "บอร์นมัธ",
+   "venue": "เยือน · Vitality Stadium"
   },
   "later": [
    {
-    "date": "10 ธ.ค.",
+    "date": "6 ธ.ค.",
+    "comp": "พรีเมียร์ลีก",
+    "opp": "น็อตติงแฮม ฟอเรสต์",
+    "venue": "เยือน"
+   },
+   {
+    "date": "11 ธ.ค.",
     "comp": "คอนเฟอเรนซ์ลีก",
     "opp": "โมนาโก",
     "venue": "เหย้า"
-   },
-   {
-    "date": "17 ธ.ค.",
-    "comp": "คอนเฟอเรนซ์ลีก",
-    "opp": "พานาธิไนกอส",
-    "venue": "เยือน"
    }
   ],
   "form": [
@@ -56,8 +56,9 @@
     "hs": 4,
     "as": 0,
     "comp": "UECL",
-    "date": "26 พ.ย.",
-    "id": "2594705"
+    "date": "27 พ.ย.",
+    "id": "2594705",
+    "iso": "2026-11-26T17:45:00Z"
    },
    {
     "r": "L",
@@ -99,6 +100,61 @@
   ]
  },
  "items": [
+  {
+   "id": "newcastle-0-1",
+   "date": "2026-11-29",
+   "level": "major",
+   "cat": "result",
+   "headline": "Brighton 0-1 Newcastle: จุดโทษ Harvey Barnes นาที 8 ทำ Brighton แพ้ติดกัน 2 นัดในลีก",
+   "summary": "Harvey Barnes ยิงจุดโทษนาทีที่ 8 หลัง Luka Vušković ทำฟาวล์ Joe Willock ในกรอบเขตโทษ และ Newcastle ป้องกันได้ถึงจบเกมที่ Amex Brighton เสียแต้มในบ้านครั้งแรกของซีซั่นในลีก ต่อจากที่แพ้ Hull City 2-0 สัปดาห์ก่อน ส่วน Newcastle ได้ 16 แต้ม ตามหลัง Brighton 6 แต้ม",
+   "angle": "แพ้ 2 นัดติดในลีก — ปัญหาคือ final third หรือแค่ดวง? ชวนแฟนโหวตว่าอะไรต้องแก้ก่อนเกม Bournemouth",
+   "source": "Sky Sports / Irish Examiner",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.skysports.com/football/news/13613240/brighton-0-1-newcastle-harvey-barnes-penalty-inflicts-back-to-back-premier-league-defeats-on-seagulls",
+   "more": [
+    {
+     "label": "Irish Examiner",
+     "url": "https://www.irishexaminer.com/sport/soccer/arid-41943966.html"
+    },
+    {
+     "label": "Newcastle United match report",
+     "url": "https://www.newcastleunited.com/en/news/brighton-and-hove-albion-a-report-26-27"
+    }
+   ],
+   "searchTerm": "Brighton 0-1 Newcastle Barnes penalty",
+   "teams": [
+    "BHA",
+    "NEW"
+   ],
+   "image": "img/t_NEW_1.jpg",
+   "imageKind": "team"
+  },
+  {
+   "id": "vuskovic-ankle",
+   "date": "2026-11-29",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Luka Vušković ออกจากสนามก่อนหมดครึ่งแรก เจ็บข้อเท้า/เท้า ลุ้นเกม Bournemouth",
+   "summary": "Luka Vušković ต้องออกจากเกมราวนาที 41–44 หลังปะทะกับ Malick Thiaw โดยมี Pascal Struijk ลงแทน รายงานยังไม่ตรงกันว่าเจ็บข้อเท้าขวา (Rotowire) หรือเท้า (Sky Sports) และยังไม่มีการยืนยันความรุนแรงจากสโมสร",
+   "angle": "ถ้า Vušković ไม่ทัน Bournemouth ใครควรคู่ center-back กับ Svoboda/Boscagli: Dunk หรือ Struijk?",
+   "source": "Sky Sports / Rotowire",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/559555",
+   "more": [
+    {
+     "label": "Rotowire",
+     "url": "https://www.rotowire.com/soccer/headlines/luka-vuskovic-injury-forced-off-with-ankle-problem-549767"
+    }
+   ],
+   "searchTerm": "Vuskovic injury Brighton Newcastle",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/p_vuskovic.jpg",
+   "imageKind": "player"
+  },
   {
    "id": "seven-out-newcastle",
    "date": "2026-11-29",
