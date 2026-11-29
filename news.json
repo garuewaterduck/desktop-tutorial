@@ -70,24 +70,110 @@
     "venue": "Amex"
    },
    {
-    "home": "BHA",
-    "away": "MON",
-    "comp": "UECL",
-    "date": "11 ธ.ค.",
-    "kick": "03:00",
-    "venue": "Amex"
+    "home": "BOU",
+    "away": "BHA",
+    "comp": "PL",
+    "date": "3 ธ.ค.",
+    "kick": "03:15",
+    "venue": "Vitality Stadium"
    },
    {
-    "home": "PAO",
+    "home": "NFO",
     "away": "BHA",
-    "comp": "UECL",
-    "date": "18 ธ.ค.",
-    "kick": "03:00",
-    "venue": "Athens"
+    "comp": "PL",
+    "date": "6 ธ.ค.",
+    "kick": "00:30",
+    "venue": "City Ground"
    }
   ]
  },
  "items": [
+  {
+   "id": "seven-out-newcastle",
+   "date": "2026-11-29",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Brighton ขาดอย่างน้อย 7 คนเกม Newcastle — Wieffer อาจลง right-back",
+   "summary": "รายงานจาก Yahoo Sports (และ The Mag นำไปเผยแพร่ต่อ) ระบุว่า Brighton อาจขาดผู้เล่นอย่างน้อย 7 คน ได้แก่ Malick Yalcouyé, Kaoru Mitoma, Stefanos Tzimas, Evan Ferguson, Zadok Yohanna, Matt O'Riley ที่เจ็บข้อเท้าจากเกม Craiova และ João Costinha ที่ติดแบนจาก red card เกม Hull. Sports Mole คาดว่า Mats Wieffer อาจถูกใช้เป็น right-back แทน และ Charalampos Kostoulas อาจได้กลับมาเป็นตัวจริงแทน Georginio Rutter. ตัวเลขนี้ยังไม่ได้รับการยืนยันจากสโมสร รอดูรายชื่อตัวจริงก่อนเกม",
+   "angle": "โพสต์ภาพ 'ห้องพยาบาล' 7 คน แล้วถามแฟนว่า Hürzeler ควรจัด back four ยังไงเจอ Newcastle",
+   "source": "Yahoo Sports / Sports Mole",
+   "author": "",
+   "tier": 3,
+   "url": "https://sports.yahoo.com/soccer/articles/now-least-7-brighton-players-075904389.html",
+   "more": [
+    {
+     "label": "Sports Mole preview",
+     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html"
+    },
+    {
+     "label": "The Mag",
+     "url": "https://www.themag.co.uk/2026/11/now-at-least-7-brighton-players-set-to-miss-newcastle-united-match-after-latest-blow/"
+    }
+   ],
+   "searchTerm": "Brighton injuries Newcastle",
+   "teams": [
+    "BHA",
+    "NEW"
+   ],
+   "image": "img/p_wieffer.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "minteh-liverpool-dream",
+   "date": "2026-11-28",
+   "level": "rumour",
+   "cat": "transfer",
+   "headline": "Minteh: ไป Liverpool คือ 'ความฝัน' แต่ตอนนี้โฟกัสที่ Brighton",
+   "summary": "Yankuba Minteh ให้สัมภาษณ์ว่าการได้เล่นให้ Liverpool จะเป็น 'dream come true' และไม่ปิดประตูอนาคต แต่ยืนยันว่าตอนนี้โฟกัสอยู่กับ Brighton (รายงานโดย The Argus ผ่าน LiveScore). ช่วงซัมเมอร์ Brighton ปฏิเสธข้อเสนอจาก Liverpool มาแล้ว 2 ครั้ง (ราว £50m และ £60m) และ Hürzeler เคยพูดว่าเขา 'อาจได้ทำตามความฝันในตลาดรอบหน้า' ยังไม่มีรายงานข้อเสนอใหม่สำหรับเดือนมกราคม",
+   "angle": "ถามแฟน: ถ้า Liverpool กลับมาพร้อม £60m+ ในเดือนมกราคม Brighton ควรขาย Minteh ไหม?",
+   "source": "The Argus (via LiveScore)",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.livescore.com/en/news/football/team/brighton/daily/saturday-brighton-daily-news-20261128/",
+   "more": [
+    {
+     "label": "This Is Anfield (ก.ย.)",
+     "url": "https://www.thisisanfield.com/2026/09/yankuba-minteh-liverpool-january-transfer-hurzeler/"
+    }
+   ],
+   "searchTerm": "Yankuba Minteh Liverpool",
+   "teams": [
+    "BHA",
+    "LIV"
+   ],
+   "image": "img/p_minteh.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "newcastle-preview",
+   "date": "2026-11-29",
+   "level": "medium",
+   "cat": "injury",
+   "headline": "ก่อนเกม Newcastle: Costinha ติดแบน Brighton ต้องหา right-back ใหม่",
+   "summary": "Preview ของ Sports Mole และ The False 9 ระบุว่า João Costinha ติดแบนจาก red card ที่ Hull ส่วน Stefanos Tzimas, Evan Ferguson, Kaoru Mitoma, Malick Yalcouyé และ Zadok Yohanna ยังเจ็บ และ Matt O'Riley เป็นตัวน่าสงสัยจากอาการข้อเท้า สถานะของ Jaouen Hadjam รายงานไม่ตรงกัน แต่ก่อนหน้านี้ Fabian Hürzeler บอกว่า \"ค่อนข้างมั่นใจ\" ว่าเขาจะพร้อม ตาม preview ทีมอยู่อันดับ 2 ของ Premier League ยิง 26 ประตูมากที่สุดในลีก เสียแค่ 9 ส่วน Newcastle อยู่อันดับ 13",
+   "angle": "ใครจะเล่น right-back แทน Costinha? ให้แฟนเดาตัวจริงก่อนเกมคืนนี้ 21:05",
+   "source": "Sports Mole / The False 9",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html",
+   "more": [
+    {
+     "label": "The False 9",
+     "url": "https://thefalse9.com/2026/11/brighton-vs-newcastle-predicted-lineup-team-news-29-november.html"
+    },
+    {
+     "label": "We Are Brighton",
+     "url": "https://www.wearebrighton.com/matchday/match-preview-brighton-look-to-bounce-back-from-hull-assassination-against-newcastle/"
+    }
+   ],
+   "searchTerm": "Brighton Newcastle team news",
+   "teams": [
+    "BHA",
+    "NEW"
+   ],
+   "image": "img/ev_new.jpg",
+   "imageKind": "wide"
+  },
   {
    "id": "mitoma-newcastle",
    "date": "2026-11-27",
