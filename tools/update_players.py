@@ -93,3 +93,12 @@ def main():
 
 if __name__ == "__main__":
     main()
+    # also refresh replay.json for the Replay tab (same FPL source)
+    try:
+        import importlib.util, os
+        spec = importlib.util.spec_from_file_location("build_replay", os.path.join(os.path.dirname(__file__), "build_replay.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        mod.main()
+    except Exception as e:
+        print("replay.json not updated:", e)

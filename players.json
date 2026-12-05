@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 23:01",
+ "updated": "2026-12-06 00:58",
  "season": "2026/27",
  "source": "เบอร์เสื้อจาก Premier League / ESPN (ตรวจ 29 พ.ย. 2026)",
  "note": "Mitoma: บางเว็บระบุเบอร์ 22 แต่หน้า Premier League ระบุ 7",
@@ -12,20 +12,20 @@
    "photo": "img/cut/bart-verbruggen.png",
    "stats": {
     "season": {
-     "apps": 13,
-     "starts": 13,
-     "minutes": 1170,
+     "apps": 14,
+     "starts": 14,
+     "minutes": 1194,
      "goals": 0,
      "assists": 0,
      "yellow": 0,
      "red": 0,
      "homeApps": 6,
-     "awayApps": 7
+     "awayApps": 8
     },
     "plCareer": {
      "goals": 0,
      "assists": 1,
-     "minutes": 9720,
+     "minutes": 9744,
      "seasons": 4
     },
     "status": ""
@@ -66,20 +66,20 @@
    "photo": "img/cut/pascal-struijk.png",
    "stats": {
     "season": {
-     "apps": 6,
-     "starts": 3,
-     "minutes": 290,
+     "apps": 7,
+     "starts": 4,
+     "minutes": 314,
      "goals": 0,
      "assists": 0,
      "yellow": 2,
      "red": 1,
      "homeApps": 3,
-     "awayApps": 3
+     "awayApps": 4
     },
     "plCareer": {
      "goals": 4,
      "assists": 4,
-     "minutes": 9545,
+     "minutes": 9569,
      "seasons": 5
     },
     "status": ""
@@ -201,20 +201,20 @@
    "photo": "img/cut/georginio-rutter.png",
    "stats": {
     "season": {
-     "apps": 10,
-     "starts": 3,
-     "minutes": 337,
+     "apps": 11,
+     "starts": 4,
+     "minutes": 361,
      "goals": 0,
      "assists": 2,
      "yellow": 0,
      "red": 0,
      "homeApps": 5,
-     "awayApps": 5
+     "awayApps": 6
     },
     "plCareer": {
      "goals": 8,
      "assists": 14,
-     "minutes": 4027,
+     "minutes": 4051,
      "seasons": 4
     },
     "status": ""
@@ -282,20 +282,20 @@
    "photo": "img/cut/pascal-gro.png",
    "stats": {
     "season": {
-     "apps": 13,
-     "starts": 13,
-     "minutes": 1150,
+     "apps": 14,
+     "starts": 14,
+     "minutes": 1174,
      "goals": 4,
      "assists": 6,
      "yellow": 4,
      "red": 0,
      "homeApps": 6,
-     "awayApps": 7
+     "awayApps": 8
     },
     "plCareer": {
      "goals": 35,
      "assists": 60,
-     "minutes": 20233,
+     "minutes": 20257,
      "seasons": 9
     },
     "status": ""
@@ -309,20 +309,20 @@
    "photo": "img/cut/chema-andres.png",
    "stats": {
     "season": {
-     "apps": 10,
-     "starts": 9,
-     "minutes": 720,
+     "apps": 11,
+     "starts": 10,
+     "minutes": 744,
      "goals": 1,
      "assists": 1,
      "yellow": 4,
      "red": 0,
      "homeApps": 4,
-     "awayApps": 6
+     "awayApps": 7
     },
     "plCareer": {
      "goals": 1,
      "assists": 1,
-     "minutes": 720,
+     "minutes": 744,
      "seasons": 1
     },
     "status": ""
@@ -390,20 +390,20 @@
    "photo": "img/cut/costinha.png",
    "stats": {
     "season": {
-     "apps": 11,
-     "starts": 4,
-     "minutes": 532,
+     "apps": 12,
+     "starts": 5,
+     "minutes": 556,
      "goals": 0,
      "assists": 0,
      "yellow": 2,
      "red": 1,
      "homeApps": 4,
-     "awayApps": 7
+     "awayApps": 8
     },
     "plCareer": {
      "goals": 0,
      "assists": 0,
-     "minutes": 532,
+     "minutes": 556,
      "seasons": 1
     },
     "status": ""
@@ -471,20 +471,20 @@
    "photo": "img/cut/ferdi-kadoglu.png",
    "stats": {
     "season": {
-     "apps": 10,
-     "starts": 9,
-     "minutes": 683,
+     "apps": 11,
+     "starts": 10,
+     "minutes": 707,
      "goals": 0,
      "assists": 0,
      "yellow": 1,
      "red": 0,
      "homeApps": 4,
-     "awayApps": 6
+     "awayApps": 7
     },
     "plCareer": {
      "goals": 2,
      "assists": 2,
-     "minutes": 4198,
+     "minutes": 4222,
      "seasons": 3
     },
     "status": ""
@@ -498,20 +498,20 @@
    "photo": "img/cut/diego-gomez.png",
    "stats": {
     "season": {
-     "apps": 13,
-     "starts": 13,
-     "minutes": 1097,
+     "apps": 14,
+     "starts": 14,
+     "minutes": 1121,
      "goals": 2,
      "assists": 3,
      "yellow": 0,
      "red": 0,
      "homeApps": 6,
-     "awayApps": 7
+     "awayApps": 8
     },
     "plCareer": {
      "goals": 8,
      "assists": 5,
-     "minutes": 3721,
+     "minutes": 3745,
      "seasons": 3
     },
     "status": ""
@@ -525,20 +525,20 @@
    "photo": "img/cut/yasin-ayari.png",
    "stats": {
     "season": {
-     "apps": 12,
-     "starts": 11,
-     "minutes": 907,
+     "apps": 13,
+     "starts": 12,
+     "minutes": 931,
      "goals": 3,
      "assists": 1,
      "yellow": 1,
      "red": 0,
      "homeApps": 6,
-     "awayApps": 6
+     "awayApps": 7
     },
     "plCareer": {
      "goals": 8,
      "assists": 6,
-     "minutes": 4851,
+     "minutes": 4875,
      "seasons": 4
     },
     "status": ""
@@ -606,20 +606,20 @@
    "photo": "img/cut/maxim-de-cuyper.png",
    "stats": {
     "season": {
-     "apps": 13,
-     "starts": 13,
-     "minutes": 1071,
+     "apps": 14,
+     "starts": 14,
+     "minutes": 1095,
      "goals": 2,
      "assists": 4,
      "yellow": 4,
      "red": 0,
      "homeApps": 6,
-     "awayApps": 7
+     "awayApps": 8
     },
     "plCareer": {
      "goals": 4,
      "assists": 7,
-     "minutes": 2475,
+     "minutes": 2499,
      "seasons": 2
     },
     "status": ""
@@ -741,20 +741,20 @@
    "photo": "img/cut/luka-vuskovic.png",
    "stats": {
     "season": {
-     "apps": 13,
-     "starts": 13,
-     "minutes": 1110,
+     "apps": 14,
+     "starts": 14,
+     "minutes": 1134,
      "goals": 1,
      "assists": 2,
      "yellow": 2,
      "red": 0,
      "homeApps": 6,
-     "awayApps": 7
+     "awayApps": 8
     },
     "plCareer": {
      "goals": 1,
      "assists": 2,
-     "minutes": 1110,
+     "minutes": 1134,
      "seasons": 1
     },
     "status": ""
@@ -764,9 +764,9 @@
  ],
  "gw": 14,
  "nextFixture": {
-  "gw": 14,
-  "home": "NFO",
-  "away": "BHA",
-  "kickoff": "2026-12-05T17:30:00Z"
+  "gw": 15,
+  "home": "BHA",
+  "away": "EVE",
+  "kickoff": "2026-12-13T14:00:00Z"
  }
 }
