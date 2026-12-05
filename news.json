@@ -1,36 +1,27 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-05",
  "fixtures": {
   "next": {
-   "date": "3 ธ.ค.",
+   "date": "6 ธ.ค.",
    "comp": "พรีเมียร์ลีก",
-   "opp": "บอร์นมัธ",
-   "venue": "เยือน · Vitality Stadium"
+   "opp": "น็อตติงแฮม ฟอเรสต์",
+   "venue": "เยือน · City Ground"
   },
   "later": [
-   {
-    "date": "6 ธ.ค.",
-    "comp": "พรีเมียร์ลีก",
-    "opp": "น็อตติงแฮม ฟอเรสต์",
-    "venue": "เยือน"
-   },
    {
     "date": "11 ธ.ค.",
     "comp": "คอนเฟอเรนซ์ลีก",
     "opp": "โมนาโก",
     "venue": "เหย้า"
+   },
+   {
+    "date": "13 ธ.ค.",
+    "comp": "พรีเมียร์ลีก",
+    "opp": "เอฟเวอร์ตัน",
+    "venue": "เหย้า"
    }
   ],
   "form": [
-   {
-    "r": "W",
-    "home": "GET",
-    "away": "BHA",
-    "hs": 0,
-    "as": 1,
-    "comp": "UECL",
-    "date": "5 พ.ย."
-   },
    {
     "r": "W",
     "home": "BHA",
@@ -70,17 +61,20 @@
     "date": "29 พ.ย.",
     "id": "2494114",
     "iso": "2026-11-29T14:05:00Z"
+   },
+   {
+    "r": "D",
+    "home": "BOU",
+    "away": "BHA",
+    "hs": 0,
+    "as": 0,
+    "comp": "PL",
+    "date": "3 ธ.ค.",
+    "id": "2494121",
+    "iso": "2026-12-02T20:15:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "BOU",
-    "away": "BHA",
-    "comp": "PL",
-    "date": "3 ธ.ค.",
-    "kick": "03:15",
-    "venue": "Vitality Stadium"
-   },
    {
     "home": "NFO",
     "away": "BHA",
@@ -96,10 +90,600 @@
     "date": "11 ธ.ค.",
     "kick": "03:00",
     "venue": "Amex"
+   },
+   {
+    "home": "BHA",
+    "away": "EVE",
+    "comp": "PL",
+    "date": "13 ธ.ค.",
+    "kick": "21:00",
+    "venue": "Amex"
    }
   ]
  },
  "items": [
+  {
+   "id": "camara-monaco-rumour",
+   "date": "2026-12-05",
+   "level": "rumour",
+   "cat": "transfer",
+   "headline": "ข่าวลือ: Brighton อยู่ในกลุ่มจับตา Lamine Camara กองกลาง Monaco ก่อนตลาดมกราคม",
+   "summary": "สื่อหลายเจ้ารายงานว่า Brighton เป็นหนึ่งในสโมสร Premier League ที่ติดตาม Lamine Camara กองกลางทีมชาติ Senegal ของ Monaco ร่วมกับ Liverpool, Crystal Palace และ Newcastle ก่อนตลาดเดือนมกราคม 2027 แต่หลายรายงานชี้ว่า Liverpool เป็นตัวเต็ง และตัวเลขค่าตัวยังขัดกัน (ราว £47m–€70m) ยังไม่มีการยืนยันจากสโมสรใด",
+   "angle": "Brighton จะเจอ Monaco ใน Conference League 11 ธ.ค. — Camara คือตัวที่ทีมแมวมองจะได้ดูกับตา คุ้มไหมถ้าราคาเกิน £45m?",
+   "source": "Sports Mole / Newsy Today",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.sportsmole.co.uk/football/as-monaco/transfer-talk/news/four-pl-contenders-in-race-for-monaco-starlet-camara-in-january_605940.html",
+   "more": [
+    {
+     "label": "Newsy Today: Liverpool face Brighton battle for Camara",
+     "url": "https://www.newsy-today.com/liverpool-face-brighton-battle-for-46m-camara-in-january/"
+    }
+   ],
+   "searchTerm": "Lamine Camara Brighton Monaco January",
+   "teams": [
+    "MON",
+    "BHA"
+   ],
+   "image": "img/p_camara.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "forest-delap-banned",
+   "date": "2026-12-05",
+   "level": "medium",
+   "cat": "injury",
+   "headline": "Forest ไม่มี Liam Delap เกมพบ Brighton — ติดแบนใบเหลืองสะสม 5 ใบ",
+   "summary": "Nottingham Forest จะขาด Liam Delap ในเกมพบ Brighton ที่ City Ground คืนนี้ (00:30 เวลาไทย) เพราะโดนแบนจากใบเหลืองสะสมครบ 5 ใบ สื่อส่วนใหญ่คาดว่า Chris Wood จะได้ลงตัวจริงแทน ขณะที่ Nicolás Domínguez เจ็บกล้ามเนื้อ และ James McAtee ยังไม่แน่ว่าจะหาย hamstring ทันหรือไม่",
+   "angle": "Forest ขาดหน้าเป้าตัวหลัก — โอกาสของแนวรับ Vušković/Struijk/Boscagli เก็บ clean sheet นัดที่ 2 ติด?",
+   "source": "Sports Mole / The False 9",
+   "author": "",
+   "tier": 3,
+   "url": "https://thefalse9.com/2026/12/nottingham-forest-vs-brighton-predicted-lineup-team-news-5-december.html",
+   "more": [
+    {
+     "label": "Sports Mole (team news Forest vs Brighton)",
+     "url": "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/team-news/nottm-forest-vs-brighton-injury-suspension-list-predicted-xis_610434.html"
+    }
+   ],
+   "searchTerm": "Liam Delap suspended Nottingham Forest Brighton",
+   "teams": [
+    "NFO",
+    "BHA"
+   ],
+   "image": "img/t_NFO_1.jpg",
+   "imageKind": "wide"
+  },
+  {
+   "id": "dunk-out-forest",
+   "date": "2026-12-04",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Lewis Dunk พลาดเกม Forest เป็นนัดที่ 3 ติด เจ็บ hip flexor",
+   "summary": "Hürzeler ยืนยันว่า Lewis Dunk ยังไม่ฟิตลงเกมเยือน Nottingham Forest วันเสาร์ หลังเจ็บ hip flexor ระหว่างซ้อมก่อนเกม Newcastle (รายงานโดย Andy Naylor ของ The Athletic) อาการดีขึ้นแต่ยังไม่มีกำหนดกลับที่แน่นอน",
+   "angle": "กัปตันหาย 3 นัด — คู่ Vušković–Struijk พอไหวไหมจนกว่า Dunk จะกลับ?",
+   "source": "The Athletic (Andy Naylor) via RotoWire / Hayters",
+   "author": "Andy Naylor",
+   "tier": 1,
+   "url": "https://www.rotowire.com/soccer/headlines/lewis-dunk-injury-third-consecutive-absence-confirmed-551076",
+   "more": [
+    {
+     "label": "Hayters",
+     "url": "https://hayters.com/hurzeler-delivers-dunk-update-and-reveals-brighton-striker-is-managing-injury-issue/"
+    }
+   ],
+   "searchTerm": "Lewis Dunk injury Forest",
+   "teams": [
+    "BHA",
+    "NFO"
+   ],
+   "image": "img/p_dunk.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "mitoma-setbacks-forest",
+   "date": "2026-12-04",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Mitoma ยังไม่พร้อมเกม Forest — Hürzeler เผย rehab สะดุดหลายครั้ง",
+   "summary": "Kaoru Mitoma (hamstring) ยังอยู่ในช่วง rehab และไม่พร้อมสำหรับเกมเยือน Nottingham Forest ตามที่ Hürzeler บอก BBC Sussex Sport โดยเขาบอกว่า Mitoma เจอ setback สองสามครั้งระหว่าง rehab ยังไม่มีกำหนดกลับ",
+   "angle": "Mitoma หายนานกว่าที่คิด — ใครควรยืนปีกซ้ายแทนในช่วงนี้?",
+   "source": "BBC Sussex Sport via RotoWire",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.rotowire.com/soccer/headlines/kaoru-mitoma-injury-continues-rehabilitation-process-551077",
+   "more": [],
+   "searchTerm": "Kaoru Mitoma injury",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/p_mitoma.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "forest-team-news-vuskovic-stitches",
+   "date": "2026-12-04",
+   "level": "major",
+   "cat": "team-news",
+   "headline": "ข่าวทีมก่อนเกม Forest: Vušković ลงได้แม้ยังมีไหมเย็บ Boscagli–Wieffer กลับมา",
+   "summary": "Hürzeler บอกว่า Luka Vušković ยังมีไหมเย็บที่เท้าแต่ไม่กระทบการลงเล่นเกม Forest ส่วน Olivier Boscagli พ้นโทษแบน 1 นัด และ Mats Wieffer ฟิตพอจะกลับมา เขายังบอกว่า Charalampos Kostoulas มี \"small issues\" ช่วงหลังจนเล่นไม่ถึงระดับสูงสุด",
+   "angle": "Boscagli กลับมา — คิดว่า Hürzeler จะใช้ Kadıoğlu หรือ Costinha ที่ right-back?",
+   "source": "We Are Brighton / Hayters",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.wearebrighton.com/matchday/vuskovic-playing-with-stitches-but-dunk-still-injured-forest-v-brighton-team-new/",
+   "more": [
+    {
+     "label": "Hayters",
+     "url": "https://hayters.com/hurzeler-delivers-dunk-update-and-reveals-brighton-striker-is-managing-injury-issue/"
+    }
+   ],
+   "searchTerm": "Brighton team news Nottingham Forest",
+   "teams": [
+    "BHA",
+    "NFO"
+   ],
+   "image": "img/p_vuskovic.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "forest-predicted-xi-rutter",
+   "date": "2026-12-04",
+   "level": "medium",
+   "cat": "injury",
+   "headline": "สื่อคาด XI เกม Forest: Rutter ยืนหน้าเป้า — Boscagli กลับแนวรับ",
+   "summary": "Sports Mole และ Racing Post คาดว่า Brighton จะใช้ 4-2-3-1 ที่ City Ground โดยมี Georginio Rutter เป็น striker, Yasin Ayari เล่น No.10 และ Maxim De Cuyper ขยับขึ้นไปเล่นปีกซ้าย ส่วน Olivier Boscagli กลับมาหลังพ้นโทษแบน ทั้งสองเจ้าเห็นต่างกันที่ right-back (Costinha หรือ Kadıoğlu) และปีกขวา (Diego Gómez หรือ Yankuba Minteh) เป็นเพียงการคาดการณ์ ยังไม่ใช่รายชื่อทางการ",
+   "angle": "โพลแฟน: เกม Forest อยากเห็น Rutter หรือ Kostoulas ยืนหน้าเป้า?",
+   "source": "Sports Mole",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html",
+   "more": [
+    {
+     "label": "Racing Post (predicted XI)",
+     "url": "https://www.racingpost.com/sport/football-tips/premier-league/nottingham-forest-vs-brighton-predictions-team-news-odds-betting-tips-bet-builder-aaOAk1M8I29s/"
+    },
+    {
+     "label": "Squawka preview",
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-nottingham-forest-vs-brighton-05-12-26-premier-league/"
+    }
+   ],
+   "searchTerm": "Nottingham Forest vs Brighton predicted lineup",
+   "teams": [
+    "NFO",
+    "BHA"
+   ],
+   "image": "img/p_rutter.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "forest-preview-statszone",
+   "date": "2026-12-03",
+   "level": "medium",
+   "cat": "preview",
+   "headline": "พรีวิวเกม Forest: สื่อคาด Boscagli กลับมาตัวจริง — Mitoma ยังไม่พร้อม",
+   "summary": "The Stats Zone คาดว่า Brighton จะใช้ 4-2-3-1 เกมเยือน Nottingham Forest วันเสาร์ที่ City Ground โดย Olivier Boscagli กลับมาหลังพ้นโทษแบน คู่กับ Pascal Struijk และ Luka Vušković ส่วน Kostoulas ยังเป็นหน้าเป้า Kaoru Mitoma ยังไม่ฟิตพอ ขณะที่ฝั่ง Forest ขาด Liam Delap ที่ติดแบน (ข้อมูลจากแหล่งเดียว ยังไม่มีการยืนยันจากสโมสร)",
+   "angle": "Brighton ไม่ได้ประตูในลีกมา 3 นัด — ถามแฟนว่าเกม Forest ควรเปลี่ยนอะไรในเกมรุก",
+   "source": "The Stats Zone",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.thestatszone.com/nottingham-forest-vs-brighton-preview-team-news-prediction-243679",
+   "more": [
+    {
+     "label": "Sky Sports (Bournemouth 0-0 Brighton)",
+     "url": "https://www.skysports.com/football/news/13618395/bournemouth-0-0-brighton-cherries-see-11-game-winning-run-end-with-goalless-draw"
+    }
+   ],
+   "searchTerm": "Nottingham Forest vs Brighton preview",
+   "teams": [
+    "NFO",
+    "BHA"
+   ],
+   "image": "img/t_NFO_1.jpg",
+   "imageKind": "wide"
+  },
+  {
+   "id": "bournemouth-0-0",
+   "date": "2026-12-03",
+   "level": "major",
+   "cat": "result",
+   "headline": "Bournemouth 0-0 Brighton: เก็บ clean sheet หยุดสถิติชนะ 11 นัดติดของ Cherries",
+   "summary": "Brighton เสมอ Bournemouth 0-0 ที่ Vitality Stadium ตัดสถิติชนะรวดทุกรายการ 11 นัดของเจ้าบ้าน และหยุดสถิติแพ้ 2 นัดติดในลีกหลังแพ้ Hull City และ Newcastle โอกาสที่ดีที่สุดของ Brighton คือลูกยิงของ Luka Vušković ที่ชนคานในครึ่งแรก แต่ทีมยิงไม่ได้ในลีกเป็นนัดที่ 3 ติดต่อกัน นี่เป็นเกม Premier League แรกระหว่างสองทีมที่จบ 0-0",
+   "angle": "Clean sheet กลับมาแล้ว แต่ 3 นัดไม่มีประตู — ชวนแฟนโหวตว่าเกม Forest ควรส่งใครเป็นหน้าเป้า",
+   "source": "Sky Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.skysports.com/football/news/13618395/bournemouth-0-0-brighton-cherries-see-11-game-winning-run-end-with-goalless-draw",
+   "more": [
+    {
+     "label": "Irish News (PA)",
+     "url": "https://www.irishnews.com/sport/soccer/bournemouths-winning-run-ended-by-goalless-draw-with-brighton-J2TQLZWTJVMGLP2UXGJPJCWRZE/"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401879223"
+    }
+   ],
+   "searchTerm": "Bournemouth 0-0 Brighton",
+   "teams": [
+    "BOU",
+    "BHA"
+   ],
+   "image": "img/ev_bou.jpg",
+   "imageKind": "wide"
+  },
+  {
+   "id": "verbruggen-bou-motm",
+   "date": "2026-12-03",
+   "level": "medium",
+   "cat": "analysis",
+   "headline": "Bart Verbruggen เซฟ 5 ครั้ง คว้า man of the match เกม Bournemouth",
+   "summary": "Bart Verbruggen เซฟได้ 5 ครั้ง รวมถึงเซฟต่ำปัดลูกของ Amine Adli นาที 25 และใช้ขาเซฟ David Brooks นาที 69 จนได้ man of the match และ Sofascore rating 9.1 ช่วงท้ายเกม Bournemouth เป็นฝ่ายมีโอกาสดีกว่า",
+   "angle": "โพสต์คลิปเซฟของ Verbruggen + ถามแฟนว่าเซฟไหนเด็ดที่สุด",
+   "source": "Sofascore / Dave.sport",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.sofascore.com/news/verbruggen-keeps-bournemouth-out-as-brighton-earn-a-0-0-draw",
+   "more": [
+    {
+     "label": "Dave.sport",
+     "url": "https://dave.sport/news/bournemouth-0-0-brighton-match-report/"
+    }
+   ],
+   "searchTerm": "Verbruggen saves Bournemouth Brighton 0-0",
+   "teams": [
+    "BHA",
+    "BOU"
+   ],
+   "image": "img/p_verbruggen.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "hurzeler-handball-var",
+   "date": "2026-12-03",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hurzeler ยืนยัน Brighton ควรได้จุดโทษ — ตั้งคำถามกฎ handball หลัง VAR ไม่ให้",
+   "summary": "ลูกยิงของ Jack Hinshelwood โดนแขน Antonio Silva ในกรอบเขตโทษ แต่ VAR ตรวจแล้วไม่เปลี่ยนคำตัดสิน Fabian Hurzeler ตอบว่า Brighton ควรได้จุดโทษ และตั้งคำถามเรื่องความชัดเจนของกฎ handball เขาพอใจเกมรับและ clean sheet แต่ยอมรับว่ายังต้องปรับใน final third",
+   "angle": "ภาพจังหวะ handball ของ Silva — ถามแฟนว่าจุดโทษไหม?",
+   "source": "Sussex World",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-makes-brighton-penalty-and-var-claim-after-bournemouth-stalemate-9412729",
+   "more": [],
+   "searchTerm": "Hurzeler penalty VAR Bournemouth handball Silva",
+   "teams": [
+    "BHA",
+    "BOU"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "hinshelwood-no10-bou",
+   "date": "2026-12-02",
+   "level": "medium",
+   "cat": "team",
+   "headline": "Hinshelwood กลับมาเล่น No.10 แทน Ayari — Kadıoğlu ลงแทน Boscagli ที่ติดแบน",
+   "summary": "Hurzeler ส่ง Jack Hinshelwood กลับมาเล่นตำแหน่ง No.10 เกม Bournemouth แทน Yasin Ayari ที่ฟอร์มไม่ดีเกม Newcastle ก่อน Ayari จะลงเปลี่ยนนาที 80 ส่วน Ferdi Kadıoğlu ลงเล่นแทน Olivier Boscagli ที่ติดแบน และ Costinha กลับมาหลังพ้นโทษแบน",
+   "angle": "Hinshelwood หรือ Ayari — ใครควรได้ No.10 เกม Forest?",
+   "source": "Sussex World",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/jack-hinshelwood-decision-explained-for-brighton-at-bournemouth-as-fabian-hurzeler-makes-big-call-9392000",
+   "more": [],
+   "searchTerm": "Hinshelwood No 10 Bournemouth Brighton Hurzeler",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/p_hinshelwood.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "hurzeler-process-december",
+   "date": "2026-12-02",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hürzeler ยืนยันเชื่อใน process แม้แพ้ 2 นัดติด — สถิติ Brighton ไม่ชนะในเดือนธันวาคม 12 นัดลีกหลังสุด",
+   "summary": "Fabian Hürzeler บอกว่าผิดหวังกับผลการแข่งขันแต่ 'not worried' หลัง Brighton แพ้ Hull City และ Newcastle โดยไม่ได้ยิงสักลูก จนหล่นมาอยู่อันดับ 3 ของ Premier League ก่อนเกมเยือน Bournemouth คืนนี้ (03:15 เวลาไทย) ทั้งนี้ Brighton ไม่ชนะใน 12 เกม Premier League หลังสุดที่เตะในเดือนธันวาคม (เสมอ 7 แพ้ 5)",
+   "angle": "สถิติธันวาคมโหด 12 นัดไม่ชนะ — คืนนี้ที่ Vitality Stadium นกขาวจะแก้คำสาปได้ไหม? ทายสกอร์กัน!",
+   "source": "beIN Sports / Yahoo Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.beinsports.com/en-au/football/premier-league/articles/hurzeler-remains-focused-on-brightons-process-despite-losing-run-2026-12-01",
+   "more": "https://sports.yahoo.com/soccer/articles/albion-bounce-back-brighton-vs-173501384.html",
+   "searchTerm": "Hurzeler Brighton process Bournemouth",
+   "teams": [
+    "BHA",
+    "BOU"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "hurzeler-presser-bournemouth",
+   "date": "2026-12-02",
+   "level": "major",
+   "cat": "press",
+   "headline": "Hürzeler ยังมี 'hope' กับ Vušković และ Wieffer — O'Riley 'nothing serious' ก่อนเกม Bournemouth",
+   "summary": "ในแถลงข่าวก่อนเกมเยือน Bournemouth Fabian Hürzeler ยืนยันว่า Lewis Dunk ไม่พร้อม แต่บอกว่า \"with the other two, Luka Vušković and Mats Wieffer, we still have hope\" ทั้งคู่ต้องรอเช็กความฟิตก่อนเกม. เขายังบอกว่าอาการของ Matt O'Riley \"nothing serious\" ส่วน Jaouen Hadjam มีปัญหาข้อเท้าเล็กน้อยแต่คาดว่าจะพร้อม",
+   "angle": "ถ้า Vušković ฟิตทัน ควรรีบส่งลงเลยหรือพักไว้เกม Forest? ชวนแฟนเลือก",
+   "source": "Brighton & Hove Albion (official) / Sussex World",
+   "author": "",
+   "tier": 1,
+   "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-bournemouth-press-conference",
+   "more": [
+    {
+     "label": "Sussex World — injury list",
+     "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/vuskovic-dunk-mitoma-brighton-injury-list-in-full-and-expected-return-dates-ahead-of-bournemouth-9383302"
+    }
+   ],
+   "searchTerm": "Hurzeler press conference Bournemouth Vuskovic Wieffer",
+   "teams": [
+    "BOU",
+    "BHA"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "hinshelwood-arsenal-january",
+   "date": "2026-12-02",
+   "level": "rumour",
+   "cat": "transfer",
+   "headline": "ข่าวลือ: Arsenal ติดต่อเอเยนต์ Jack Hinshelwood — Brighton พร้อมต้านทุกข้อเสนอเดือนมกราคม",
+   "summary": "TEAMtalk รายงานว่า Arsenal ติดต่อฝั่งเอเยนต์ของ Jack Hinshelwood แล้ว โดยมี Manchester City, Manchester United, Liverpool และ Chelsea สนใจด้วย. รายงานระบุว่า Brighton อยากเก็บเขาไว้จนจบซีซั่นและจะตั้งราคาราว £42–50m เนื่องจากสัญญายาวถึง 2029 ข่าวนี้มาจากสื่อ tier 3 ยังไม่มีสื่อหลักยืนยัน",
+   "angle": "Hinshelwood ควรอยู่ต่ออีกซีซั่นหรือไปถ้าได้ £50m? ชวนแฟนโหวต",
+   "source": "TEAMtalk (via LiveScore)",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.teamtalk.com/news/arsenal-transfer-news-make-contact-jack-hinshelwood-brighton-shortlisted-man-city",
+   "more": [],
+   "searchTerm": "Jack Hinshelwood Arsenal Brighton",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/p_hinshelwood.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "gariba-kluivert-rumour",
+   "date": "2026-12-01",
+   "level": "rumour",
+   "cat": "transfer",
+   "headline": "ข่าวลือ: Brighton จับตาดาวรุ่ง La Masia — Hafiz Gariba และ Shane Kluivert",
+   "summary": "fichajes อ้างหนังสือพิมพ์ Sport ซึ่งอ้าง BBC อีกต่อว่า Brighton ติดตามสองดาวรุ่งวัย 19 ปีของ Barcelona คือ centre-back ชาว Ghana Hafiz Gariba และปีกชาว Netherlands Shane Kluivert (ลูกชาย Patrick Kluivert) โดย Gariba เป็นเป้าหมายหลัก มีรายงานว่าเจ้าตัวอยากอยู่กับ Barcelona และยังไม่มีการเจรจาอย่างเป็นทางการ (ข่าวจากแหล่งรองเท่านั้น)",
+   "angle": "Brighton กับดาวรุ่ง Barcelona อีกแล้ว — แฟนอยากได้ centre-back หรือปีกมากกว่ากันเดือนมกราคมนี้?",
+   "source": "fichajes",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.fichajes.net/en/news/brighton-on-the-hunt-for-two-young-stars-from-barcelona-20261201.html",
+   "more": [
+    {
+     "label": "Football Whispers",
+     "url": "https://footballwhispers.com/blog/brighton-and-hove-albion-transfer-news"
+    }
+   ],
+   "searchTerm": "Brighton Hafiz Gariba Shane Kluivert",
+   "teams": [
+    "BHA",
+    "BAR"
+   ],
+   "image": "img/t_BHA_2.jpg",
+   "imageKind": "wide"
+  },
+  {
+   "id": "dunk-out-bournemouth",
+   "date": "2026-12-01",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Lewis Dunk พลาดเกม Bournemouth — Hurzeler ยืนยัน \"Lewis won't be available\"",
+   "summary": "กัปตัน Lewis Dunk ยังไม่หายจากอาการเจ็บสะโพกเล็กน้อยที่รู้สึกตอนซ้อม หลังพลาดเกม Newcastle มาแล้ว Fabian Hürzeler ยืนยันว่าเขาจะไม่พร้อมลงเกมเยือน Bournemouth คืนวันพุธ โดยยังไม่มีกำหนดกลับที่ชัดเจน",
+   "angle": "ไม่มี Dunk ไม่มี Boscagli — ใครควรจับคู่ center-back เกม Bournemouth? ชวนแฟนโหวต",
+   "source": "Sussex World / BBC Sussex",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/he-wont-brighton-confirm-another-injury-blow-ahead-of-bournemouth-9384314",
+   "more": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/soccer/headlines/lewis-dunk-injury-remains-sidelined-against-bournemouth-550341"
+    }
+   ],
+   "searchTerm": "Lewis Dunk injury Bournemouth",
+   "teams": [
+    "BHA",
+    "BOU"
+   ],
+   "image": "img/p_dunk.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "injury-list-bournemouth",
+   "date": "2026-12-01",
+   "level": "major",
+   "cat": "injury",
+   "headline": "อัปเดตเจ็บก่อนเกม Bournemouth: Dunk เจ็บสะโพก, Vušković / Wieffer / O'Riley ลุ้นข้อเท้า",
+   "summary": "รายงานล่าสุดระบุว่า Lewis Dunk เป็นตัวลุ้นจากอาการเจ็บสะโพก (hip) ส่วน Luka Vušković, Mats Wieffer และ Matt O'Riley ยังลุ้นจากอาการเจ็บข้อเท้า ขณะที่ Kaoru Mitoma, Stefanos Tzimas, Evan Ferguson, Malick Yalcouyé และ Zadok Yohanna ยังไม่พร้อม. Fantasy Premier League ให้ Dunk, Vušković, Wieffer และ O'Riley มีโอกาสลง 75% และ Olivier Boscagli ติดแบนถึง 5 ธ.ค.",
+   "angle": "ถ้า Dunk + Vušković ไม่ทัน คู่กลาง Struijk–Svoboda จะรับมือ Bournemouth ไหวไหม? ให้แฟนๆ โหวตคู่เซ็นเตอร์แบ็กที่อยากเห็น",
+   "source": "Sussex World / Sports Mole / FPL",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/vuskovic-dunk-mitoma-brighton-injury-list-in-full-and-expected-return-dates-ahead-of-bournemouth-9383302",
+   "more": [
+    {
+     "label": "Sports Mole preview",
+     "url": "https://www.sportsmole.co.uk/football/bournemouth/preview/bournemouth-vs-brighton-prediction-team-news-lineups_610179.html"
+    },
+    {
+     "label": "GOAL: Hürzeler on Vušković",
+     "url": "https://www.goal.com/en-ca/news/fabian-hurzeler-luka-vuskovic-injury-update-brighton-newcastle-defeat/blta2d254c080e5bbcb"
+    }
+   ],
+   "searchTerm": "Brighton injury news Bournemouth Dunk Vuskovic",
+   "teams": [
+    "BOU",
+    "BHA"
+   ],
+   "image": "img/p_dunk.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "costinha-available-bournemouth",
+   "date": "2026-12-01",
+   "level": "medium",
+   "cat": "injury",
+   "headline": "Costinha พ้นโทษแบน พร้อมกลับมาเล่น right-back เกม Bournemouth",
+   "summary": "João Costinha รับโทษแบน 1 นัดในเกมที่แพ้ Newcastle ไปแล้ว จึงกลับมามีชื่อพร้อมลงสนามเกมเยือน Bournemouth คืนวันพุธ. Sports Mole คาดว่าเขาจะยืน right-back และขยับ Ferdi Kadıoğlu ไปเล่น left-back แต่ยังเป็นการคาดการณ์ ไม่ใช่การยืนยันจากสโมสร.",
+   "angle": "Costinha กลับมา = Kadıoğlu ได้ย้ายไปฝั่งถนัด? ชวนแฟนคุยเรื่อง full-back คู่ที่ดีที่สุดของ Brighton ตอนนี้",
+   "source": "Sports Mole",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.sportsmole.co.uk/football/bournemouth/preview/bournemouth-vs-brighton-prediction-team-news-lineups_610179.html",
+   "more": [],
+   "searchTerm": "Costinha Brighton Bournemouth available",
+   "teams": [
+    "BOU",
+    "BHA"
+   ],
+   "image": "img/p_costinha.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "boscagli-ban-bournemouth",
+   "date": "2026-11-30",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Boscagli ติดแบน 1 นัด พลาดเกม Bournemouth — แนวรับ Brighton เหลือตัวเลือกน้อยลงอีก",
+   "summary": "Olivier Boscagli โดนใบเหลืองใบที่ 5 ของซีซั่นในเกมแพ้ Newcastle จึงต้องติดแบน 1 นัด พลาดเกมเยือน Bournemouth คืนวันพุธ (กลับมาได้เกม Nottingham Forest) ขณะที่ Lewis Dunk, Luka Vušković และ Mats Wieffer ยังมีปัญหาความฟิต ทำให้สื่อคาดว่า Pascal Struijk กับ Michael Svoboda จะจับคู่ center-back. บางรายงานระบุว่า Costinha ยังติดแบนด้วย แต่ยังไม่มีแหล่งอื่นยืนยัน",
+   "angle": "Struijk + Svoboda คู่ center-back ใหม่ ไหวไหมกับเกมรุกเร็วของ Bournemouth? ให้แฟนๆ โหวตคู่กลางในฝัน",
+   "source": "Rotowire / Fantasy Premier League",
+   "author": "",
+   "tier": 2,
+   "url": "https://rotowire.com/soccer/headlines/olivier-boscagli-news-suspended-for-bournemouth-clash-549811",
+   "more": [
+    {
+     "label": "Premier League News Now (predicted XI)",
+     "url": "https://premierleaguenewsnow.com/2026/11/30/brighton-predicted-lineup-bournemouth-struijk/"
+    },
+    {
+     "label": "Sussex Express",
+     "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/full-of-blood-brighton-issue-worrying-luka-vuskovic-and-mats-wieffer-injury-update-after-newcastle-loss-9381074"
+    }
+   ],
+   "searchTerm": "Boscagli suspended Bournemouth Brighton",
+   "teams": [
+    "BHA",
+    "BOU"
+   ],
+   "image": "img/p_boscagli.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "vuskovic-wieffer-blood",
+   "date": "2026-11-30",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Hürzeler: ข้อเท้า 'เต็มไปด้วยเลือด' — Vušković และ Wieffer เจ็บ ส่อพลาดเกม Bournemouth",
+   "summary": "หลังเกมแพ้ Newcastle 0-1 Fabian Hürzeler บอกว่าอาการเจ็บของ Luka Vušković และ Mats Wieffer (ที่ลงเป็นตัวสำรองแล้วเจ็บเท้า) มีลักษณะคล้ายกัน และพูดว่า \"I never saw something like this in football where the ankle was full of blood, therefore it doesn't look good\". ขณะที่ Lewis Dunk ก็ยังติดปัญหาเล็กน้อย ทำให้ตำแหน่ง center-back บางลงก่อนไปเยือน Bournemouth คืนวันพุธ ยังไม่มีการยืนยันระยะเวลาพักจากสโมสร",
+   "angle": "ถ้าขาดทั้ง Vušković, Wieffer และ Dunk — คู่ center-back เกม Bournemouth ควรเป็นใคร? Struijk + Boscagli หรือย้าย Svoboda เข้ากลาง?",
+   "source": "PA (via SoccerNews / Yahoo Sports)",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.soccernews.com/hurzeler-admits-brighton-did-not-meet-expectations-in-newcastle-defeat/409120/",
+   "more": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/hurzeler-says-brighton-allowed-newcastle-174800286.html"
+    },
+    {
+     "label": "Irish News",
+     "url": "https://www.irishnews.com/sport/soccer/brighton-beaten-again-as-harvey-barnes-penalty-gives-newcastle-away-win-MWXU44KTBJJFFDYFPGT4IKYI3E/"
+    }
+   ],
+   "searchTerm": "Hurzeler ankle full of blood Vuskovic Wieffer",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/p_wieffer.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "hurzeler-newcastle-timewasting",
+   "date": "2026-11-30",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hürzeler ติง Newcastle ถ่วงเวลา แต่ยอมรับ 'We have to take ownership' หลังยิง 25 ครั้งไม่เข้า",
+   "summary": "Fabian Hürzeler บอกว่าประตูเร็วทำให้ Newcastle ทำลายจังหวะเกมได้ตลอดด้วยการถ่วงเวลาและฟาวล์บ่อย แต่ยืนยันว่าไม่ใช่เรื่องผู้ตัดสินและ Brighton ต้องรับผิดชอบเองที่ขาดทั้ง intensity และความแม่นยำใน final third แม้ยิงไปถึง 25 ครั้ง. ด้าน Matthias Jaissle โค้ช Newcastle ปัดข้อกล่าวหา และบอกว่า Hürzeler เองก็ใช้วิธีคล้ายกันบ่อยๆ",
+   "angle": "25 shots, 0 goals — ชวนแฟนคอมเมนต์: ปัญหาคือ finishing, ไม่มีกองหน้าตัวจริง หรือ Newcastle เล่น low block ได้ดี?",
+   "source": "PA (via Yahoo Sports / Irish Examiner)",
+   "author": "",
+   "tier": 2,
+   "url": "https://sports.yahoo.com/soccer/articles/hurzeler-says-brighton-allowed-newcastle-174800286.html",
+   "more": [
+    {
+     "label": "Irish Examiner — Jaissle ตอบกลับ",
+     "url": "https://www.irishexaminer.com/sport/soccer/arid-41944089.html"
+    },
+    {
+     "label": "SoccerNews",
+     "url": "https://www.soccernews.com/hurzeler-admits-brighton-did-not-meet-expectations-in-newcastle-defeat/409120/"
+    }
+   ],
+   "searchTerm": "Hurzeler Newcastle time-wasting Jaissle",
+   "teams": [
+    "BHA",
+    "NEW"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
+   "id": "arcila-leon-rumour",
+   "date": "2026-11-30",
+   "level": "rumour",
+   "cat": "transfer",
+   "headline": "ข่าวลือ: Brighton ติดต่อ Daniel Arcila ตัวรุกชาว Colombia ของ Club León",
+   "summary": "Sport Witness รายงานว่า Brighton ติดต่อสอบถาม Daniel Arcila (อายุ 24) ผู้เล่นแนวรุกชาว Colombia ของ Club León ใน Liga MX และกำลังแข่งกับอีก 2 สโมสร. ข่าวนี้มาจากแหล่งเดียว (tier 3 อ้างสื่อต่างประเทศ) ยังไม่มีสื่อหลักในอังกฤษยืนยัน",
+   "angle": "แนะนำ Arcila สั้นๆ — สไตล์ 'หาเพชรจาก Latin America' แบบ Caicedo/Enciso จะได้ผลอีกไหม?",
+   "source": "Sport Witness",
+   "author": "",
+   "tier": 3,
+   "url": "https://sportwitness.co.uk/brighton-tussling-for-colombian-attacker-seagulls-make-approach/",
+   "more": [],
+   "searchTerm": "Daniel Arcila Brighton",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/t_BHA_2.jpg",
+   "imageKind": "team"
+  },
+  {
+   "id": "bournemouth-preview",
+   "date": "2026-11-30",
+   "level": "medium",
+   "cat": "injury",
+   "headline": "พรีวิว Bournemouth vs Brighton: เจ้าบ้านขาด Kluivert (แบน) และ Araújo (เจ็บ)",
+   "summary": "Bournemouth จะพบ Brighton ที่ Vitality Stadium คืนวันพุธ 2 ธ.ค. (03:15 เวลาไทย) ตาม preview ของ Statz.ai และ FantasyFootballHub เจ้าบ้านขาด Justin Kluivert ที่ติดแบน และ Julián Araújo ที่เจ็บต้นขา ส่วนทีมคาดว่าจะลง 4-2-3-1 นำโดย Evanilson ในแนวรุก",
+   "angle": "Brighton แพ้ 2 นัดติดในลีก — เกม Bournemouth คือเกมต้องเก็บแต้ม ชวนแฟนทายสกอร์",
+   "source": "Statz.ai / FantasyFootballHub",
+   "author": "",
+   "tier": 3,
+   "url": "https://statz.ai/news/19722083-bmouth-vs-brighton-predictions-betting-tips",
+   "more": [
+    {
+     "label": "FantasyFootballHub",
+     "url": "https://www.fantasyfootballhub.co.uk/predicted-lineups"
+    }
+   ],
+   "searchTerm": "Bournemouth vs Brighton preview team news",
+   "teams": [
+    "BOU",
+    "BHA"
+   ],
+   "image": "img/t_BOU_1.jpg",
+   "imageKind": "team"
+  },
   {
    "id": "newcastle-0-1",
    "date": "2026-11-29",
@@ -186,32 +770,6 @@
    "imageKind": "player"
   },
   {
-   "id": "minteh-liverpool-dream",
-   "date": "2026-11-28",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "Minteh: ไป Liverpool คือ 'ความฝัน' แต่ตอนนี้โฟกัสที่ Brighton",
-   "summary": "Yankuba Minteh ให้สัมภาษณ์ว่าการได้เล่นให้ Liverpool จะเป็น 'dream come true' และไม่ปิดประตูอนาคต แต่ยืนยันว่าตอนนี้โฟกัสอยู่กับ Brighton (รายงานโดย The Argus ผ่าน LiveScore). ช่วงซัมเมอร์ Brighton ปฏิเสธข้อเสนอจาก Liverpool มาแล้ว 2 ครั้ง (ราว £50m และ £60m) และ Hürzeler เคยพูดว่าเขา 'อาจได้ทำตามความฝันในตลาดรอบหน้า' ยังไม่มีรายงานข้อเสนอใหม่สำหรับเดือนมกราคม",
-   "angle": "ถามแฟน: ถ้า Liverpool กลับมาพร้อม £60m+ ในเดือนมกราคม Brighton ควรขาย Minteh ไหม?",
-   "source": "The Argus (via LiveScore)",
-   "author": "",
-   "tier": 2,
-   "url": "https://www.livescore.com/en/news/football/team/brighton/daily/saturday-brighton-daily-news-20261128/",
-   "more": [
-    {
-     "label": "This Is Anfield (ก.ย.)",
-     "url": "https://www.thisisanfield.com/2026/09/yankuba-minteh-liverpool-january-transfer-hurzeler/"
-    }
-   ],
-   "searchTerm": "Yankuba Minteh Liverpool",
-   "teams": [
-    "BHA",
-    "LIV"
-   ],
-   "image": "img/p_minteh.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "newcastle-preview",
    "date": "2026-11-29",
    "level": "medium",
@@ -240,6 +798,32 @@
    ],
    "image": "img/ev_new.jpg",
    "imageKind": "wide"
+  },
+  {
+   "id": "minteh-liverpool-dream",
+   "date": "2026-11-28",
+   "level": "rumour",
+   "cat": "transfer",
+   "headline": "Minteh: ไป Liverpool คือ 'ความฝัน' แต่ตอนนี้โฟกัสที่ Brighton",
+   "summary": "Yankuba Minteh ให้สัมภาษณ์ว่าการได้เล่นให้ Liverpool จะเป็น 'dream come true' และไม่ปิดประตูอนาคต แต่ยืนยันว่าตอนนี้โฟกัสอยู่กับ Brighton (รายงานโดย The Argus ผ่าน LiveScore). ช่วงซัมเมอร์ Brighton ปฏิเสธข้อเสนอจาก Liverpool มาแล้ว 2 ครั้ง (ราว £50m และ £60m) และ Hürzeler เคยพูดว่าเขา 'อาจได้ทำตามความฝันในตลาดรอบหน้า' ยังไม่มีรายงานข้อเสนอใหม่สำหรับเดือนมกราคม",
+   "angle": "ถามแฟน: ถ้า Liverpool กลับมาพร้อม £60m+ ในเดือนมกราคม Brighton ควรขาย Minteh ไหม?",
+   "source": "The Argus (via LiveScore)",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.livescore.com/en/news/football/team/brighton/daily/saturday-brighton-daily-news-20261128/",
+   "more": [
+    {
+     "label": "This Is Anfield (ก.ย.)",
+     "url": "https://www.thisisanfield.com/2026/09/yankuba-minteh-liverpool-january-transfer-hurzeler/"
+    }
+   ],
+   "searchTerm": "Yankuba Minteh Liverpool",
+   "teams": [
+    "BHA",
+    "LIV"
+   ],
+   "image": "img/p_minteh.jpg",
+   "imageKind": "player"
   },
   {
    "id": "mitoma-newcastle",
@@ -293,6 +877,49 @@
    "imageKind": "player"
   },
   {
+   "id": "ecl-path",
+   "date": "2026-11-27",
+   "level": "medium",
+   "cat": "europe",
+   "headline": "เส้นทาง Conference League: ต้องเก็บอีก 6 แต้มถึงจะการันตี Round of 16",
+   "summary": "หลังชนะ Craiova Brighton ยังต้องเก็บอีก 6 แต้มเพื่อการันตีที่ใน Round of 16 สองนัดถัดไปคือเปิดบ้านรับ Monaco จ่าฝูงวันที่ 10 ธ.ค. และไปเยือน Panathinaikos วันที่ 17 ธ.ค.",
+   "angle": "อธิบาย league phase table ให้แฟนเข้าใจง่าย ๆ",
+   "source": "Sussex Express / Sussex World",
+   "author": "Sussex World Brighton desk",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brightons-conference-league-qualification-path-explained-how-many-points-are-needed-after-craiova-win-9377952",
+   "more": [],
+   "searchTerm": "Conference League table",
+   "teams": [
+    "BHA",
+    "MON",
+    "PAO"
+   ],
+   "image": "img/t_MON_1.jpg",
+   "imageKind": "wide"
+  },
+  {
+   "id": "rail-closures",
+   "date": "2026-11-27",
+   "level": "medium",
+   "cat": "fans",
+   "headline": "แฟนที่ไป Amex วันนี้ระวัง: Brighton Main Line ปิดซ่อมวันอาทิตย์",
+   "summary": "งานซ่อมทางปิด Brighton Main Line วันที่ 29 พ.ย. ซ้ำเติมปัญหาการเดินทางไป Amex ที่เพิ่งเกิดขึ้น แฟนที่จะไปเกม Newcastle ควรเช็กตารางรถก่อนออกเดินทาง",
+   "angle": "ข่าวบริการแฟนบอล เหมาะทำโพสต์สั้น",
+   "source": "Sussex Express / Sussex World",
+   "author": "Sussex World Brighton desk",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-fans-face-double-travel-headache-after-amex-journey-chaos-and-sunday-rail-closures-9377216",
+   "more": [],
+   "searchTerm": "Amex travel rail",
+   "teams": [
+    "BHA",
+    "NEW"
+   ],
+   "image": "img/t_BHA_2.jpg",
+   "imageKind": "wide"
+  },
+  {
    "id": "craiova-4-0",
    "date": "2026-11-26",
    "level": "major",
@@ -344,69 +971,6 @@
    "imageKind": "player"
   },
   {
-   "id": "ecl-path",
-   "date": "2026-11-27",
-   "level": "medium",
-   "cat": "europe",
-   "headline": "เส้นทาง Conference League: ต้องเก็บอีก 6 แต้มถึงจะการันตี Round of 16",
-   "summary": "หลังชนะ Craiova Brighton ยังต้องเก็บอีก 6 แต้มเพื่อการันตีที่ใน Round of 16 สองนัดถัดไปคือเปิดบ้านรับ Monaco จ่าฝูงวันที่ 10 ธ.ค. และไปเยือน Panathinaikos วันที่ 17 ธ.ค.",
-   "angle": "อธิบาย league phase table ให้แฟนเข้าใจง่าย ๆ",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brightons-conference-league-qualification-path-explained-how-many-points-are-needed-after-craiova-win-9377952",
-   "more": [],
-   "searchTerm": "Conference League table",
-   "teams": [
-    "BHA",
-    "MON",
-    "PAO"
-   ],
-   "image": "img/t_MON_1.jpg",
-   "imageKind": "wide"
-  },
-  {
-   "id": "yalcouye-knee",
-   "date": "2026-11-25",
-   "level": "major",
-   "cat": "injury",
-   "headline": "Malick Yalcouyé เจ็บเข่า อาจหายไป \"several weeks\"",
-   "summary": "Yalcouyé กองกลางที่ยิงประตูชัยใส่ Getafe ได้รับบาดเจ็บที่เข่า สโมสรยืนยันก่อนเกม Conference League ว่าอาจพักหลายสัปดาห์ (พบรายงานจากแหล่งเดียว ควรเช็กเว็บสโมสรก่อนโพสต์)",
-   "angle": "Midfield บางลงพร้อมกันทั้ง Yalcouyé และ O'Riley",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-confirm-major-injury-blow-ahead-of-conference-league-clash-9373900",
-   "more": [],
-   "searchTerm": "Yalcouye injury",
-   "teams": [
-    "BHA"
-   ],
-   "image": "img/p_yalcouye.jpg",
-   "imageKind": "player"
-  },
-  {
-   "id": "rail-closures",
-   "date": "2026-11-27",
-   "level": "medium",
-   "cat": "fans",
-   "headline": "แฟนที่ไป Amex วันนี้ระวัง: Brighton Main Line ปิดซ่อมวันอาทิตย์",
-   "summary": "งานซ่อมทางปิด Brighton Main Line วันที่ 29 พ.ย. ซ้ำเติมปัญหาการเดินทางไป Amex ที่เพิ่งเกิดขึ้น แฟนที่จะไปเกม Newcastle ควรเช็กตารางรถก่อนออกเดินทาง",
-   "angle": "ข่าวบริการแฟนบอล เหมาะทำโพสต์สั้น",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-fans-face-double-travel-headache-after-amex-journey-chaos-and-sunday-rail-closures-9377216",
-   "more": [],
-   "searchTerm": "Amex travel rail",
-   "teams": [
-    "BHA",
-    "NEW"
-   ],
-   "image": "img/t_BHA_2.jpg",
-   "imageKind": "wide"
-  },
-  {
    "id": "barber-stadium",
    "date": "2026-11-26",
    "level": "medium",
@@ -432,6 +996,26 @@
    "imageKind": "wide"
   },
   {
+   "id": "yalcouye-knee",
+   "date": "2026-11-25",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Malick Yalcouyé เจ็บเข่า อาจหายไป \"several weeks\"",
+   "summary": "Yalcouyé กองกลางที่ยิงประตูชัยใส่ Getafe ได้รับบาดเจ็บที่เข่า สโมสรยืนยันก่อนเกม Conference League ว่าอาจพักหลายสัปดาห์ (พบรายงานจากแหล่งเดียว ควรเช็กเว็บสโมสรก่อนโพสต์)",
+   "angle": "Midfield บางลงพร้อมกันทั้ง Yalcouyé และ O'Riley",
+   "source": "Sussex Express / Sussex World",
+   "author": "Sussex World Brighton desk",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-confirm-major-injury-blow-ahead-of-conference-league-clash-9373900",
+   "more": [],
+   "searchTerm": "Yalcouye injury",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/p_yalcouye.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "costinha-europe",
    "date": "2026-11-24",
    "level": "medium",
@@ -452,32 +1036,6 @@
    ],
    "image": "img/p_costinha.jpg",
    "imageKind": "player"
-  },
-  {
-   "id": "hull-2-0",
-   "date": "2026-11-22",
-   "level": "major",
-   "cat": "result",
-   "headline": "Hull City 2-0 Brighton: red card นาที 89 แล้วเสีย 2 ลูกช่วง stoppage time",
-   "summary": "João Costinha โดน second yellow จากการฟาวล์ Sorba Thomas นาที 89 จากนั้น Hull ยิง 2 ประตูช่วงทดเวลา หนึ่งในนั้นเป็นของ Oli McBurnie ผู้ตัดสินคือ Peter Bankes",
-   "angle": "คุมเกมได้ 65 นาที แต่หลุดในช่วงท้าย",
-   "source": "Brighton & Hove News",
-   "author": "Brighton & Hove News",
-   "tier": 2,
-   "url": "https://www.brightonandhovenews.org/2026/11/22/",
-   "more": [
-    {
-     "label": "Yahoo: เฮิร์ทเซเลอร์พูดอะไรหลังเกม",
-     "url": "https://sports.yahoo.com/articles/hull-2-0-brighton-hurzeler-162904117.html"
-    }
-   ],
-   "searchTerm": "Hull result",
-   "teams": [
-    "HUL",
-    "BHA"
-   ],
-   "image": "img/t_HUL_1.jpg",
-   "imageKind": "wide"
   },
   {
    "id": "hull-reaction",
@@ -510,71 +1068,30 @@
    "imageKind": "player"
   },
   {
-   "id": "legend-contract",
-   "date": "2026-11-20",
-   "level": "medium",
-   "cat": "contract",
-   "headline": "สโมสรยืนยันต่อสัญญา \"club legend\" ก่อนเกม Hull",
-   "summary": "Sussex World รายงานว่า Pascal Groß ต่อสัญญาถึง June 2028 (สัญญาเดิมที่กลับมาจาก Borussia Dortmund เมื่อ ม.ค. 2026 หมด June 2027) ควรเช็กประกาศจากเว็บสโมสรเรื่องวันหมดสัญญาอีกครั้ง",
-   "angle": "Groß วัย 35 ยังสำคัญ: เพิ่งยิงใส่ Brentford",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
+   "id": "hull-2-0",
+   "date": "2026-11-22",
+   "level": "major",
+   "cat": "result",
+   "headline": "Hull City 2-0 Brighton: red card นาที 89 แล้วเสีย 2 ลูกช่วง stoppage time",
+   "summary": "João Costinha โดน second yellow จากการฟาวล์ Sorba Thomas นาที 89 จากนั้น Hull ยิง 2 ประตูช่วงทดเวลา หนึ่งในนั้นเป็นของ Oli McBurnie ผู้ตัดสินคือ Peter Bankes",
+   "angle": "คุมเกมได้ 65 นาที แต่หลุดในช่วงท้าย",
+   "source": "Brighton & Hove News",
+   "author": "Brighton & Hove News",
    "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/so-valuable-brighton-confirm-major-contract-breakthrough-for-club-legend-ahead-of-hull-city-9364936",
-   "more": [],
-   "searchTerm": "Gross contract",
-   "teams": [
-    "BHA",
-    "BVB"
-   ],
-   "image": "img/p_gross.jpg",
-   "imageKind": "player"
-  },
-  {
-   "id": "bloom-bayern",
-   "date": "2026-11-20",
-   "level": "medium",
-   "cat": "club",
-   "headline": "Hürzeler ตอบชัดหลังมีกระแสโยง Bayern Munich กับ Tony Bloom",
-   "summary": "Hürzeler ให้คำตอบหนักแน่นเรื่องอนาคตกับ Brighton หลังมีรายงานเกี่ยวกับ Bayern Munich สโมสรที่เขาเคยอยู่ราว 10 ปี เขาเพิ่งต่อสัญญาถึงปี 2029 เมื่อ พ.ค. 2026 และมีรายงานว่าไม่มี release clause",
-   "angle": "ต้นข่าวเป็นข่าวลือ แต่คำตอบโค้ชเป็นของจริง",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-issues-strong-brighton-response-after-tony-bloom-bayern-munich-claim-9363872",
+   "url": "https://www.brightonandhovenews.org/2026/11/22/",
    "more": [
     {
-     "label": "เว็บสโมสร: เฮิร์ทเซเลอร์ต่อสัญญาระยะยาว",
-     "url": "https://www.brightonandhovealbion.com/media-article/hurzeler-signs-new-long-term-deal"
+     "label": "Yahoo: เฮิร์ทเซเลอร์พูดอะไรหลังเกม",
+     "url": "https://sports.yahoo.com/articles/hull-2-0-brighton-hurzeler-162904117.html"
     }
    ],
-   "searchTerm": "Hurzeler Bayern",
+   "searchTerm": "Hull result",
    "teams": [
-    "BHA",
-    "FCB"
-   ],
-   "image": "img/p_hurzeler.jpg",
-   "imageKind": "player"
-  },
-  {
-   "id": "return-dates",
-   "date": "2026-11-18",
-   "level": "medium",
-   "cat": "injury",
-   "headline": "กำหนดกลับของ Mitoma, Stefanos Tzimas และ Evan Ferguson",
-   "summary": "สรุปไทม์ไลน์ผู้เล่นเจ็บระยะยาว ทั้ง Kaoru Mitoma, Stefanos Tzimas (โค้ชเคยบอกว่าพักเป็นเดือน ไม่ใช่สัปดาห์) และ Evan Ferguson พร้อมวันที่คาดว่าจะกลับมา",
-   "angle": "ใช้อ้างอิงทำกราฟิก injury list",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-injury-latest-kaoru-mitoma-stefanos-tzimas-and-evan-ferguson-expected-return-dates-9370701",
-   "more": [],
-   "searchTerm": "injury return dates",
-   "teams": [
+    "HUL",
     "BHA"
    ],
-   "image": "img/p_tzimas.jpg",
-   "imageKind": "player"
+   "image": "img/t_HUL_1.jpg",
+   "imageKind": "wide"
   },
   {
    "id": "brentford-2-0",
@@ -596,178 +1113,19 @@
    ],
    "image": "img/t_BRE_1.jpg",
    "imageKind": "wide"
-  },
-  {
-   "id": "getafe-0-1",
-   "date": "2026-11-05",
-   "level": "medium",
-   "cat": "europe",
-   "headline": "Yalcouyé ยิงลูกเดียว พา Brighton บุกชนะ Getafe ถึง Madrid",
-   "summary": "Malick Yalcouyé ยิงประตูชัย พา Brighton ชนะ Getafe 1-0 ใน Conference League ต่อสถิติไม่แพ้ใน league phase",
-   "angle": "ชัยชนะในสเปนที่น่าจดจำ",
-   "source": "Brighton & Hove News",
-   "author": "Brighton & Hove News",
-   "tier": 2,
-   "url": "https://www.brightonandhovenews.org/",
-   "more": [],
-   "searchTerm": "Getafe Yalcouye",
-   "teams": [
-    "GET",
-    "BHA"
-   ],
-   "image": "img/t_GET_1.jpg",
-   "imageKind": "wide"
-  },
-  {
-   "id": "decuyper-rumour",
-   "date": "2026-11-16",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "Liverpool, Arsenal, PSG จ้อง Maxim De Cuyper Brighton ตั้งราคา €60m",
-   "summary": "สื่อเยอรมัน Fussball News อ้างว่าสามทีม \"serious\" กับ left-back ชาวเบลเยียมก่อนปี 2027 Liverpool มองเป็นตัวตายตัวแทน Andy Robertson ส่วน Arsenal ชอบที่เล่น winger ได้ Brighton ไม่คิดขายในเดือนมกราคม สัญญาถึงปี 2030",
-   "angle": "ข่าวลือ: ยังไม่มีข้อเสนอเป็นทางการ",
-   "source": "The Hard Tackle (อ้าง Fussball News)",
-   "author": "aggregator",
-   "tier": 3,
-   "url": "https://thehardtackle.com/?p=775097",
-   "more": [
-    {
-     "label": "เว็บลิเวอร์พูล: Media Watch",
-     "url": "https://www.liverpoolfc.com/news/liverpool-and-arsenal-target-60m-brighton-defender-maxim-de-cuyper"
-    },
-    {
-     "label": "TEAMtalk: ลิเวอร์พูล/อาร์เซนอลชิง",
-     "url": "https://www.teamtalk.com/news/liverpool-transfer-news-arsenal-battle-belgium-star-hughes-successor-anfield-great"
-    }
-   ],
-   "searchTerm": "De Cuyper transfer",
-   "teams": [
-    "BHA",
-    "LIV",
-    "ARS",
-    "PSG"
-   ],
-   "image": "img/p_decuyper.jpg",
-   "imageKind": "player"
-  },
-  {
-   "id": "vuskovic-rumour",
-   "date": "2026-11-15",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "Barcelona ติดต่อ Luka Vušković อีกรอบ แต่ Brighton ไม่ปล่อยเดือนมกราคม",
-   "summary": "รายงานว่า Barcelona กลับมาติดต่อ Vušković อีกครั้ง แหล่งข่าวมองว่า summer 2027 คือช่วงที่เป็นไปได้ที่สุด Real Madrid, Liverpool และ Bayern ก็สนใจ ค่าตัวถูกพูดถึงราว €100m สัญญาถึง 2031 (ต้นข่าวบางส่วนมาจาก Ekrem Konur)",
-   "angle": "ข่าวลือ: ค่าตัวเป็นการคาดการณ์ของสื่อ",
-   "source": "The Hard Tackle / fichajes.net",
-   "author": "aggregator",
-   "tier": 3,
-   "url": "https://thehardtackle.com/?p=775915",
-   "more": [
-    {
-     "label": "fichajes: วูสโควิชเลือกเรอัล?",
-     "url": "https://www.fichajes.net/en/news/vuskovic-opts-for-real-madrid-20261113.html"
-    }
-   ],
-   "searchTerm": "Vuskovic Barcelona",
-   "teams": [
-    "BHA",
-    "BAR",
-    "RMA",
-    "LIV",
-    "FCB",
-    "TOT"
-   ],
-   "image": "img/p_vuskovic.jpg",
-   "imageKind": "player"
-  },
-  {
-   "id": "vitao-rumour",
-   "date": "2026-11-14",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "Brighton ยื่น €20m คว้า Vitão เซ็นเตอร์แบ็กดาวรุ่งบราซิล",
-   "summary": "สื่อบราซิลอ้างว่า Brighton ยื่นข้อเสนอให้ Atlético Mineiro €14m + โบนัส €6m สำหรับ Vitão และตัวผู้เล่นอยากย้ายมายุโรปในเดือนมกราคม 2027 หลังปฏิเสธสัญญาใหม่ถึง 2031 release clause สำหรับทีมต่างชาติอยู่ที่ €20m Real Madrid กับ Everton ก็สนใจ",
-   "angle": "ข่าวลือ: ระวังสับสน Atlético Mineiro ไม่ใช่ Atlético Madrid",
-   "source": "Sport Witness (อ้างสื่อบราซิล)",
-   "author": "aggregator",
-   "tier": 3,
-   "url": "https://sportwitness.co.uk/inside-brightons-e20m-offer-for-brazilian-defender-ambitious-bonuses-and-player-pushing-for-january-move/",
-   "more": [
-    {
-     "label": "Sports Mole: เตรียมทาบทามอย่างเป็นทางการ",
-     "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/transfer-talk/news/brighton-set-to-make-formal-approach-for-in-demand-gbp16-7m-talent_609262.html"
-    }
-   ],
-   "searchTerm": "Vitao transfer",
-   "teams": [
-    "BHA",
-    "CAM",
-    "RMA",
-    "EVE"
-   ],
-   "image": "img/t_CAM_1.jpg",
-   "imageKind": "wide"
-  },
-  {
-   "id": "gomez-rumour",
-   "date": "2026-11-12",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "Brighton ปิดประตูขาย Diego Gómez ในเดือนมกราคม",
-   "summary": "มีรายงานว่า AC Milan และ Atlético Madrid สนใจ แต่ Brighton ไม่มีแรงกดดันต้องขาย Gómez เพิ่งเซ็นสัญญาถึงปี 2031 อาจมีโอกาสเปลี่ยนช่วง summer",
-   "angle": "ข่าวลือ: แหล่งข่าวไม่ระบุชื่อ",
-   "source": "TransferFeed / Yahoo",
-   "author": "aggregator",
-   "tier": 3,
-   "url": "https://www.transferfeed.com/transfers/diego-alexander-gomez-amarilla-brighton-hove-albion-milan/59218666",
-   "more": [
-    {
-     "label": "Yahoo: ดาวไบรท์ตันที่บาร์ซ่าต้องการ",
-     "url": "https://sports.yahoo.com/articles/brighton-star-wanted-barcelona-impressive-105000425.html"
-    }
-   ],
-   "searchTerm": "Diego Gomez transfer",
-   "teams": [
-    "BHA",
-    "MIL",
-    "ATM"
-   ],
-   "image": "img/p_gomez.jpg",
-   "imageKind": "player"
-  },
-  {
-   "id": "elmala-rumour",
-   "date": "2026-11-10",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "พี่น้อง El Mala จาก 1. FC Köln อยู่ในเรดาร์ แต่ไม่ใช่เดือนมกราคม",
-   "summary": "Brighton กำลังพิจารณา double deal สองพี่น้อง El Mala ของ Köln แต่รายงานว่ายังไม่คิดเคลื่อนไหวในตลาดมกราคม อาจกลับมาลุยช่วง summer",
-   "angle": "ข่าวลือ: เป้าหมายระยะยาว",
-   "source": "Yahoo Sports",
-   "author": "aggregator",
-   "tier": 3,
-   "url": "https://sports.yahoo.com/articles/brighton-considering-double-summer-transfer-205000860.html",
-   "more": [],
-   "searchTerm": "El Mala transfer",
-   "teams": [
-    "BHA",
-    "KOE"
-   ],
-   "image": "img/p_elmala.jpg",
-   "imageKind": "player"
   }
  ],
  "lineup": {
   "match": {
-   "home": "BHA",
-   "away": "NEW",
+   "home": "NFO",
+   "away": "BHA",
    "comp": "PL",
-   "date": "29 พ.ย.",
-   "kick": "21:05",
-   "iso": "2026-11-29T14:05:00Z",
-   "venue": "Amex"
+   "date": "6 ธ.ค.",
+   "kick": "00:30",
+   "iso": "2026-12-05T17:30:00Z",
+   "venue": "City Ground"
   },
-  "status": "announced",
+  "status": "predicted",
   "formation": "4-2-3-1",
   "rows": [
    1,
@@ -776,10 +1134,10 @@
    3,
    1
   ],
-  "source": "Sky Sports live blog",
-  "url": "https://www.skysports.com/football/live-blog/13610992/brighton-vs-newcastle-live-premier-league-match-updates-free-highlights-news-and-score",
-  "note": "รายชื่อจาก Sky Sports แหล่งเดียว ยังไม่ได้เทียบกับ team sheet ทางการ",
-  "updatedAt": "2026-11-29T13:30:00Z",
+  "source": "Sports Mole + Racing Post + The Hard Tackle (ขัดกับ Ladbrokes / The False 9 / SportsGambler)",
+  "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html",
+  "note": "ใช้ XI ของ Sports Mole: Sports Mole และ Racing Post ตรงกันว่า Rutter เป็น striker, Boscagli กลับมาในแนวรับคู่ Vušković/Struijk, Ayari เล่น No.10 และ De Cuyper เล่นปีกซ้าย — ต่างกันที่ right-back (Sports Mole: Costinha / Racing Post: Kadıoğlu) และปีกขวา (Sports Mole: Gómez / Racing Post: Minteh ส่วน Gómez ไม่อยู่ใน XI) ขณะที่ The Stats Zone เลือก Kostoulas เป็นหน้าเป้า ยังไม่ใช่รายชื่อทางการ · อัปเดต 4 ธ.ค.: Ladbrokes และ The False 9 คาดต่างออกไป คือ Kostoulas หน้าเป้า กับ Gómez–Hinshelwood–De Cuyper แนวสอง (เหมือน XI ที่เสมอ Bournemouth) แต่ Hürzeler บอกว่า Kostoulas มี 'small issues' ช่วงหลัง · อัปเดต 5 ธ.ค.: The Hard Tackle คาด Rutter หน้าเป้าเหมือน Sports Mole/Racing Post ส่วน SportsGambler คาด Kostoulas; Sports Mole team news ยังระบุ Wieffer เป็น doubtful · อัปเดต 5 ธ.ค. 19:15 (เวลาไทย): ยังไม่มีรายชื่อทางการ; previews ล่าสุด (Racing Post, WhoScored) ยังคาด XI ชุดเดียวกับ Sports Mole และไม่มีข่าวเจ็บใหม่ของ Brighton — Hürzeler ยืนยันใน presser ว่า Dunk ไม่พร้อมเกมนี้",
+  "updatedAt": "2026-12-05T12:15:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
@@ -788,40 +1146,46 @@
     "photo": "img/cut/bart-verbruggen.png"
    },
    {
-    "name": "Ferdi Kadıoğlu",
-    "short": "Kadıoğlu",
-    "pos": "DF",
-    "photo": "img/cut/ferdi-kadoglu.png"
+    "name": "Costinha",
+    "short": "Costinha",
+    "pos": "RB",
+    "photo": "img/cut/costinha.png"
    },
    {
     "name": "Luka Vušković",
     "short": "Vušković",
-    "pos": "DF",
+    "pos": "CB",
     "photo": "img/cut/luka-vuskovic.png"
    },
    {
-    "name": "Michael Svoboda",
-    "short": "Svoboda",
-    "pos": "DF",
-    "photo": "img/cut/michael-svoboda.png"
+    "name": "Pascal Struijk",
+    "short": "Struijk",
+    "pos": "CB",
+    "photo": "img/cut/pascal-struijk.png"
    },
    {
     "name": "Olivier Boscagli",
     "short": "Boscagli",
-    "pos": "DF",
+    "pos": "LB",
     "photo": "img/cut/olivier-boscagli.png"
-   },
-   {
-    "name": "Pascal Groß",
-    "short": "Groß",
-    "pos": "MF",
-    "photo": "img/cut/pascal-gro.png"
    },
    {
     "name": "Chema Andrés",
     "short": "Chema",
-    "pos": "MF",
+    "pos": "DM",
     "photo": "img/cut/chema-andres.png"
+   },
+   {
+    "name": "Pascal Groß",
+    "short": "Groß",
+    "pos": "DM",
+    "photo": "img/cut/pascal-gro.png"
+   },
+   {
+    "name": "Diego Gómez",
+    "short": "Gómez",
+    "pos": "RW",
+    "photo": "img/cut/diego-gomez.png"
    },
    {
     "name": "Yasin Ayari",
@@ -830,54 +1194,48 @@
     "photo": "img/cut/yasin-ayari.png"
    },
    {
-    "name": "Diego Gómez",
-    "short": "Gómez",
-    "pos": "AM",
-    "photo": "img/cut/diego-gomez.png"
-   },
-   {
     "name": "Maxim De Cuyper",
     "short": "De Cuyper",
-    "pos": "AM",
+    "pos": "LW",
     "photo": "img/cut/maxim-de-cuyper.png"
    },
    {
     "name": "Georginio Rutter",
     "short": "Rutter",
-    "pos": "FW",
+    "pos": "ST",
     "photo": "img/cut/georginio-rutter.png"
    }
   ],
   "out": [
    {
-    "name": "Kaoru Mitoma",
-    "reason": "เจ็บ"
+    "name": "Lewis Dunk",
+    "reason": "เจ็บ hip flexor (พลาดนัดที่ 3 ติด)"
    },
    {
     "name": "Matt O'Riley",
-    "reason": "เจ็บ"
+    "reason": "ข้อเท้า"
+   },
+   {
+    "name": "Kaoru Mitoma",
+    "reason": "เจ็บ hamstring — rehab สะดุดหลายครั้ง"
    },
    {
     "name": "Malick Yalcouyé",
     "reason": "เจ็บเข่า"
    },
    {
-    "name": "Stefanos Tzimas",
-    "reason": "เจ็บ"
-   },
-   {
     "name": "Evan Ferguson",
-    "reason": "เจ็บ"
+    "reason": "เจ็บข้อเท้า"
    },
    {
-    "name": "João Costinha",
-    "reason": "แบน"
+    "name": "Stefanos Tzimas",
+    "reason": "ยังไม่ฟิต"
+   },
+   {
+    "name": "Zadok Yohanna",
+    "reason": "เจ็บ"
    }
-  ],
-  "predicted": {
-   "source": "Sports Mole / The False 9 / The Hard Tackle",
-   "note": "ก่อนประกาศ: สื่อส่วนใหญ่คาด 4-2-3-1 ถกกันว่า Wieffer หรือ Kadıoğlu จะเล่น right-back และ Rutter หรือ Kostoulas เป็นหน้าเป้า"
-  }
+  ]
  },
  "results": {
   "2494114": {
