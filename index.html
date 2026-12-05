@@ -308,6 +308,51 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 .pr .no{display:grid;place-items:center;width:38px;height:38px;min-width:38px;border-radius:12px;background:var(--blue-soft);color:var(--blue);font-size:16px;text-align:center}
 .pr .pos{font-size:11px;font-weight:700;color:var(--faint);letter-spacing:.04em}
 .pr .mschip{font-size:11.5px;font-weight:700;background:var(--yellow);color:#111;border-radius:999px;padding:1px 8px;white-space:nowrap}
+
+.rp{padding-block:18px 40px;display:flex;flex-direction:column;gap:16px}
+.rp-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:12px}
+.rp-sel{display:flex;align-items:center;gap:10px;flex:1 1 280px;min-width:0}
+.rp-sel select{flex:1;min-width:0;height:40px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;font:inherit}
+.rp-modes{flex:0 0 auto;grid-template-columns:1fr 1fr;width:240px}
+.rp-score{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;font-size:17px}
+.rp-score .sc{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums;padding:0 6px}
+#rpHead .hint{text-align:center;margin-top:6px}
+.livepill{background:var(--major);color:#fff;border-radius:6px;padding:1px 7px;font-weight:700}
+.rp-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+@media (max-width:900px){.rp-grid{grid-template-columns:minmax(0,1fr)}}
+.rp-stage{padding:12px}
+#rpCanvas{display:block;width:100%;height:auto;aspect-ratio:105/68;border-radius:12px;cursor:pointer;touch-action:manipulation}
+#rpCanvas.tagging{cursor:crosshair;outline:3px solid var(--yellow);outline-offset:2px}
+.rp-ctrl{display:flex;align-items:center;gap:10px;margin-top:12px}
+.rp-play{width:44px;height:44px;border-radius:50%;border:0;background:var(--blue);color:var(--on-blue);font-size:16px;cursor:pointer;flex:0 0 auto}
+.rp-min{font-weight:800;font-variant-numeric:tabular-nums;min-width:40px;font-size:18px}
+.rp-track{position:relative;flex:1;min-width:0;padding-top:12px}
+.rp-track input{width:100%;accent-color:var(--blue)}
+.rp-marks{position:absolute;left:8px;right:8px;top:0;height:12px;pointer-events:none}
+.mk{position:absolute;display:inline-block;width:8px;height:8px;border-radius:50%;transform:translateX(-50%);background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.mk.goal{background:#ffcd00}.mk.shot{background:var(--blue)}.mk.oshot{background:#ff5a5f}.mk.red{background:#e11d2e;border-radius:2px}.mk.sub{background:var(--faint)}
+#rpSpeed{height:36px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.rp-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12.5px;color:var(--sub)}
+.rp-legend span{display:flex;align-items:center;gap:6px}.rp-legend .mk{position:static;transform:none}
+.rp-note{margin:8px 0 0}
+.rp-side{display:flex;flex-direction:column;gap:16px;min-width:0}
+.rp-feed{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;max-height:360px;overflow:auto}
+.rp-feed li{display:flex;gap:10px;align-items:flex-start;padding:6px 4px;border-radius:8px;font-size:14px;opacity:.55}
+.rp-feed li.past,.rp-feed li.unk{opacity:1}
+.rp-feed li button{border:0;background:var(--chip);border-radius:6px;font-weight:700;font-variant-numeric:tabular-nums;padding:1px 7px;cursor:pointer;color:var(--ink);flex:0 0 auto}
+.rp-feed .side{font-size:12px;color:var(--sub)}.rp-feed .sim{font-size:11px;color:var(--faint)}
+.rp-ph{display:flex;gap:12px;align-items:center;margin-bottom:10px}.rp-ph b{display:block}.rp-ph small{color:var(--sub)}
+.rp-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.rp-stats div{background:var(--chip);border-radius:10px;padding:6px 8px;text-align:center}
+.rp-stats small{display:block;font-size:11px;color:var(--sub)}.rp-stats b{font-variant-numeric:tabular-nums}
+.rp-clock,.rp-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.rp-clock input,.rp-row select{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;font:inherit}
+.rp-clock input{width:80px}
+.rp-form{border:1px solid var(--yellow);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.rp-taglist{list-style:none;margin:8px 0;padding:0;font-size:13.5px;display:flex;flex-direction:column;gap:4px}
+#rpImportBox{width:100%;margin-top:8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px;font:inherit;font-size:13px}
+.tabs{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs::-webkit-scrollbar{display:none}.tab{white-space:nowrap;flex:0 0 auto}
+@media (max-width:480px){.tab{padding:0 10px;font-size:14px}}
 [hidden]{display:none!important}
 .ha{font-size:11px;font-weight:700;color:var(--faint);border:1px solid var(--line);border-radius:5px;padding:0 5px;flex:0 0 auto}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -332,6 +377,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
   <a class="tab" role="tab" href="#news" id="tabNews" aria-selected="true">ข่าว</a>
   <a class="tab" role="tab" href="#lineup" id="tabLineup" aria-selected="false">ตัวจริง &amp; โปสเตอร์ <span class="live" id="luBadge" hidden></span></a>
   <a class="tab" role="tab" href="#players" id="tabPlayers" aria-selected="false">รายชื่อนักเตะ</a>
+  <a class="tab" role="tab" href="#replay" id="tabReplay" aria-selected="false">รีเพลย์</a>
 </div></nav>
 
 <div class="menu" id="menu" hidden role="menu">
@@ -381,6 +427,40 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 <div id="viewPlayers" hidden><div class="gut"><div class="col" style="padding-block:18px 90px">
   <div class="lu-card"><div class="h3">รายชื่อนักเตะ Brighton · เรียงตามเบอร์</div><div class="pnext" id="pNext"></div><div class="plist" id="plList"></div><p class="hint" id="plMeta" style="margin:12px 0 0"></p></div>
 </div></div></div>
+<div id="viewReplay" hidden><div class="gut"><div class="rp wide">
+  <div class="lu-card rp-top">
+    <div class="rp-bar"><label class="rp-sel"><span class="h3" style="margin:0">นัด</span><select id="rpMatch" aria-label="เลือกนัด"></select></label>
+      <div class="mode rp-modes" role="group" aria-label="โหมด"><button type="button" data-rpmode="view" aria-pressed="true">ดูรีเพลย์</button><button type="button" data-rpmode="tag" aria-pressed="false">บันทึกสด</button></div></div>
+    <div id="rpHead"></div>
+  </div>
+  <div class="rp-grid">
+    <div class="lu-card rp-stage">
+      <canvas id="rpCanvas" aria-label="สนามรีเพลย์"></canvas>
+      <div class="rp-ctrl"><button class="rp-play" id="rpPlay" type="button" aria-label="เล่น">▶</button><span class="rp-min" id="rpMin">0'</span>
+        <div class="rp-track"><div class="rp-marks" id="rpMarks"></div><input id="rpRange" type="range" min="0" max="95" step="0.1" value="0" aria-label="นาที"></div>
+        <select id="rpSpeed" aria-label="ความเร็ว"><option value="1">1×</option><option value="3">3×</option><option value="10">10×</option></select></div>
+      <div class="rp-legend"><span><i class="mk goal"></i>ประตู</span><span><i class="mk shot"></i>Brighton ยิง</span><span><i class="mk oshot"></i>คู่แข่งยิง</span><span><i class="mk red"></i>ใบแดง</span><span><i class="mk sub"></i>เปลี่ยนตัว</span></div>
+      <p class="hint rp-note">ตำแหน่งและการเคลื่อนที่ของนักเตะเป็นการจำลองจากแผนการเล่นและจังหวะเกม ไม่ใช่ข้อมูลตำแหน่งจริง · นาทีของเหตุการณ์และสถิติเป็นข้อมูลจริง</p>
+    </div>
+    <div class="rp-side">
+      <div class="lu-card" id="rpTag" hidden>
+        <div class="h3">บันทึกการยิงระหว่างดูเกม</div>
+        <div class="rp-clock"><input id="rpClockMin" type="number" min="0" max="130" value="0" aria-label="นาทีตอนนี้"><button class="btn" id="rpClockBtn" type="button">เริ่มจับเวลาจากนาทีนี้</button></div>
+        <p class="hint" id="rpClockState">ถ้าไม่จับเวลา ระบบใช้นาทีจากแถบเวลา</p>
+        <div id="rpTagForm" hidden class="rp-form"><div class="hint" id="rpTagWhere"></div>
+          <div class="rp-row"><select id="rpTagSide" aria-label="ทีม"><option value="BHA">Brighton</option><option value="OPP">คู่แข่ง</option></select><select id="rpTagPlayer" aria-label="ผู้ยิง"></select></div>
+          <div class="rp-row"><button class="btn primary" type="button" data-outcome="goal">ประตู</button><button class="btn" type="button" data-outcome="on">เข้ากรอบ</button><button class="btn" type="button" data-outcome="off">ออก</button><button class="btn" type="button" data-outcome="blocked">บล็อก</button></div>
+          <button class="linkbtn" id="rpTagCancel" type="button">ยกเลิก</button></div>
+        <ul class="rp-taglist" id="rpTagList"></ul>
+        <div class="rp-row"><button class="btn" id="rpExport" type="button">คัดลอกข้อมูลที่บันทึก</button><button class="btn" id="rpImport" type="button">นำเข้า</button></div>
+        <textarea id="rpImportBox" hidden rows="3" aria-label="ข้อมูลนำเข้า"></textarea>
+        <p class="hint">ข้อมูลที่บันทึกเก็บในเครื่องนี้ ส่งให้คนอื่นได้ด้วยปุ่มคัดลอก แล้วให้อีกเครื่องกดนำเข้า</p>
+      </div>
+      <div class="lu-card"><div class="h3">นักเตะที่เลือก</div><div id="rpPlayer"></div></div>
+      <div class="lu-card"><div class="h3">ไทม์ไลน์</div><ul class="rp-feed" id="rpFeed"></ul><p class="hint" id="rpSrc"></p></div>
+    </div>
+  </div>
+</div></div></div>
 <button class="fab" id="msFab" type="button" hidden>ครบรอบนัดนี้ <span id="msCount" hidden></span></button>
 <div class="scrim" id="scrim" hidden></div>
 <aside class="drawer" id="drawer" hidden tabindex="-1" aria-label="รายละเอียด"><button class="x dx" id="drawerX" type="button" aria-label="ปิด">×</button><div id="drawerBody"></div></aside>
@@ -417,7 +497,7 @@ img.crest{object-fit:contain;background:#fff;border-radius:50%;padding:3px}
 <div class="toast" id="toast" hidden></div>
 
 <script>
-const TEAMS={BHA:"Brighton",NEW:"Newcastle",BRE:"Brentford",HUL:"Hull City",GET:"Getafe",CRA:"Univ. Craiova",MON:"Monaco",PAO:"Panathinaikos",LIV:"Liverpool",ARS:"Arsenal",PSG:"PSG",BAR:"Barcelona",RMA:"Real Madrid",FCB:"Bayern Munich",TOT:"Tottenham",CAM:"Atlético Mineiro",KOE:"1. FC Köln",MIL:"AC Milan",ATM:"Atlético Madrid",EVE:"Everton",BVB:"Borussia Dortmund",BOU:"Bournemouth",NFO:"Nottingham Forest"};
+const TEAMS={BHA:"Brighton",NEW:"Newcastle",BRE:"Brentford",HUL:"Hull City",GET:"Getafe",CRA:"Univ. Craiova",MON:"Monaco",PAO:"Panathinaikos",LIV:"Liverpool",ARS:"Arsenal",PSG:"PSG",BAR:"Barcelona",RMA:"Real Madrid",FCB:"Bayern Munich",TOT:"Tottenham",CAM:"Atlético Mineiro",KOE:"1. FC Köln",MIL:"AC Milan",ATM:"Atlético Madrid",EVE:"Everton",BVB:"Borussia Dortmund",BOU:"Bournemouth",NFO:"Nottingham Forest",MCI:"Man City",CRY:"Crystal Palace",SUN:"Sunderland",COV:"Coventry",LEE:"Leeds",CHE:"Chelsea",AVL:"Aston Villa",MUN:"Man United",WHU:"West Ham",FUL:"Fulham",IPS:"Ipswich",WOL:"Wolves",BUR:"Burnley"};
 const COMP={PL:"Premier League",UECL:"Conference League",FAC:"FA Cup",EFL:"EFL Cup"};
 const fallback=(c,s)=>`<span class="crest" style="width:${s}px;height:${s}px;border-radius:50%;background:#0057b8;color:#fff;display:inline-grid;place-items:center;font-size:${Math.round(s/3.2)}px;font-weight:700">${c}</span>`;
 window.crestFallback=fallback;
@@ -550,7 +630,7 @@ const setRun=v=>store.set(RUN_KEY,v?JSON.stringify(v):null);
 const fmtTime=t=>{try{return new Date(t).toLocaleTimeString("th-TH",{hour:"2-digit",minute:"2-digit"})}catch(e){return ""}};
 
 /* ---- live results from TheSportsDB (public, no key; works for every visitor) ---- */
-const TSDB="https://www.thesportsdb.com/api/v1/json/123/",TSDB_TEAM={133619:"BHA",134777:"NEW",134355:"BRE",133617:"HUL",133731:"GET",138188:"CRA",133823:"MON",133746:"PAO",133602:"LIV",133604:"ARS",133714:"PSG",133739:"BAR",133738:"RMA",133664:"FCB",133616:"TOT",134299:"CAM",133654:"KOE",133667:"MIL",133729:"ATM",133615:"EVE",133650:"BVB",134301:"BOU",133720:"NFO"};
+const TSDB="https://www.thesportsdb.com/api/v1/json/123/",TSDB_TEAM={133619:"BHA",134777:"NEW",134355:"BRE",133617:"HUL",133731:"GET",138188:"CRA",133823:"MON",133746:"PAO",133602:"LIV",133604:"ARS",133714:"PSG",133739:"BAR",133738:"RMA",133664:"FCB",133616:"TOT",134299:"CAM",133654:"KOE",133667:"MIL",133729:"ATM",133615:"EVE",133650:"BVB",134301:"BOU",133720:"NFO",133613:"MCI",133632:"CRY",133603:"SUN",133625:"COV",133635:"LEE",133610:"CHE",133601:"AVL",133612:"MUN",133636:"WHU",133600:"FUL",133622:"IPS",133599:"WOL",133623:"BUR"};
 const COMPCODE=l=>/Premier League/i.test(l)?"PL":/Conference/i.test(l)?"UECL":/FA Cup/i.test(l)?"FAC":/EFL|League Cup|Carabao/i.test(l)?"EFL":String(l||"").slice(0,4).toUpperCase();
 const tcode=(id,name)=>TSDB_TEAM[id]||String(name||"?").replace(/[^A-Za-z]/g,"").slice(0,3).toUpperCase();
 const bkk=iso=>{const d=new Date(Date.parse(iso)+7*3600e3);return{date:`${d.getUTCDate()} ${TH_M[d.getUTCMonth()]}`,kick:`${String(d.getUTCHours()).padStart(2,"0")}:${String(d.getUTCMinutes()).padStart(2,"0")}`}};
@@ -641,7 +721,7 @@ $("#q").addEventListener("input",e=>{state.q=e.target.value.trim().toLowerCase()
 /* ================= LINEUP + POSTER ================= */
 const TH_WD=["อาทิตย์","จันทร์","อังคาร","พุธ","พฤหัสบดี","ศุกร์","เสาร์"];
 const TH_MF=["มกราคม","กุมภาพันธ์","มีนาคม","เมษายน","พฤษภาคม","มิถุนายน","กรกฎาคม","สิงหาคม","กันยายน","ตุลาคม","พฤศจิกายน","ธันวาคม"];
-const FULLNAME={BHA:"Brighton",NEW:"Newcastle",BRE:"Brentford",HUL:"Hull City",GET:"Getafe",CRA:"Universitatea Craiova",MON:"Monaco",PAO:"Panathinaikos",LIV:"Liverpool",ARS:"Arsenal",PSG:"Paris Saint-Germain",BAR:"Barcelona",RMA:"Real Madrid",FCB:"Bayern Munich",TOT:"Tottenham",CAM:"Atlético Mineiro",KOE:"1. FC Köln",MIL:"AC Milan",ATM:"Atlético Madrid",EVE:"Everton",BVB:"Borussia Dortmund",BOU:"Bournemouth",NFO:"Nottingham Forest"};
+const FULLNAME={BHA:"Brighton",NEW:"Newcastle",BRE:"Brentford",HUL:"Hull City",GET:"Getafe",CRA:"Universitatea Craiova",MON:"Monaco",PAO:"Panathinaikos",LIV:"Liverpool",ARS:"Arsenal",PSG:"Paris Saint-Germain",BAR:"Barcelona",RMA:"Real Madrid",FCB:"Bayern Munich",TOT:"Tottenham",CAM:"Atlético Mineiro",KOE:"1. FC Köln",MIL:"AC Milan",ATM:"Atlético Madrid",EVE:"Everton",BVB:"Borussia Dortmund",BOU:"Bournemouth",NFO:"Nottingham Forest",MCI:"Manchester City",CRY:"Crystal Palace",SUN:"Sunderland",COV:"Coventry City",LEE:"Leeds United",CHE:"Chelsea",AVL:"Aston Villa",MUN:"Manchester United",WHU:"West Ham",FUL:"Fulham",IPS:"Ipswich Town",WOL:"Wolves",BUR:"Burnley"};
 let mode="xi",luTimer=null;
 function luMatch(){
   const L=DATA.lineup;
@@ -954,11 +1034,177 @@ document.addEventListener("click",e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
 
 
+/* ================= REPLAY (F1-style timeline; movement is simulated) ================= */
+let RP=null,rpM=null,rpT=0,rpPlay=false,rpSpeed=1,rpSel=null,rpMode="view",rpLast=0,rpRaf=0,rpClock=null;
+const RPW=105,RPH=68;
+const rpImg={};const rpPhoto=src=>{if(!src)return null;if(!rpImg[src]){const i=new Image();i.onload=()=>rpDraw();i.src=src;rpImg[src]=i}return rpImg[src].complete&&rpImg[src].naturalWidth?rpImg[src]:null};
+const hash=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return(h>>>0)/4294967296};
+async function loadReplay(){try{RP=await (await fetch("replay.json?t="+Date.now())).json()}catch(e){RP=null}}
+const tagKey=id=>"wb-tags-"+id;
+function getTags(id){try{return JSON.parse(store.get(tagKey(id))||"[]")}catch(e){return []}}
+function setTags(id,v){store.set(tagKey(id),JSON.stringify(v))}
+const bhaHome=m=>m.home==="BHA";
+const oppOf=m=>bhaHome(m)?m.away:m.home;
+const sideIsBHA=(m,side)=>(side==="H")===bhaHome(m);
+
+function rpBuild(m){
+  // lineup slots
+  const ps=m.players.slice();const starters=ps.filter(p=>p.start),bench=ps.filter(p=>!p.start);
+  const byPos=k=>starters.filter(p=>p.pos===k);
+  const rows=[byPos("GK"),byPos("DF"),byPos("MF"),byPos("FW")];
+  if(rows[2].length>=5){rows.splice(2,1,rows[2].slice(0,2),rows[2].slice(2))}
+  const xs=rows.length===5?[5,30,46,62,80]:[5,30,54,78];
+  const slots=[];rows.forEach((r,ri)=>r.forEach((p,i)=>slots.push({p,x:xs[ri]+(r.length>=4&&(i===0||i===r.length-1)?4:0),y:r.length===1?RPH/2:6+(RPH-12)*i/(r.length-1||1),from:0,to:null,role:p.pos})));
+  // minute-timed events
+  const ev=(m.events||[]).map((e,i)=>({...e,i,min:e.min!=null&&e.min!==""?parseInt(e.min):null}));
+  const tags=getTags(m.fixture).map((t,i)=>({...t,tag:true,i:1000+i}));
+  // substitutions from minutes played (approximate)
+  const full=Math.max(90,...ps.map(p=>p.minutes));
+  const subs=[];
+  for(const s of slots){const p=s.p;const red=ev.find(e=>e.t==="red"&&sideIsBHA(m,e.side)&&e.min!=null&&norm2(e.player)&&norm2(p.short).includes(norm2(e.player)));
+    if(red){s.to=red.min;continue}
+    if(p.red){s.to=p.minutes;continue}
+    if(p.minutes<full-3&&m.finished!==false){s.to=p.minutes}}
+  for(const b of bench.sort((a,c)=>c.minutes-a.minutes)){const on=Math.max(1,full-b.minutes);
+    const leaver=slots.filter(s=>s.to!=null&&Math.abs(s.to-on)<=6&&!s.taken).sort((a,c)=>(a.role===b.pos?0:1)-(c.role===b.pos?0:1))[0];
+    if(leaver){leaver.taken=true;slots.push({p:b,x:leaver.x,y:leaver.y,from:on,to:null,role:b.pos});subs.push({min:on,on:b.short,off:leaver.p.short})}
+    else{slots.push({p:b,x:60,y:RPH/2+((hash(b.short)-.5)*30),from:on,to:null,role:b.pos});subs.push({min:on,on:b.short,off:""})}}
+  // shots for animation: timed goals + tagged shots
+  const shots=[];
+  for(const e of ev.filter(e=>e.t==="goal"&&e.min!=null)){const bha=sideIsBHA(m,e.side)&&e.note!=="OG"?true:(e.note==="OG"?!sideIsBHA(m,e.side)?false:true:false);
+    const forBHA=sideIsBHA(m,e.side);const tg=tags.find(t=>t.outcome==="goal"&&Math.abs(t.min-e.min)<=1);
+    const r=hash(e.player+e.min);const x=tg?tg.x:(forBHA?RPW-9-r*8:9+r*8),y=tg?tg.y:RPH/2+(hash(e.min+e.player)-.5)*24;
+    shots.push({min:e.min,forBHA,x,y,outcome:"goal",player:e.player,note:e.note,real:!!tg,src:"event"})}
+  for(const t of tags.filter(t=>!(t.outcome==="goal"&&shots.some(s=>Math.abs(s.min-t.min)<=1))))shots.push({min:t.min,forBHA:t.side==="BHA",x:t.x,y:t.y,outcome:t.outcome,player:t.player||"",real:true,src:"tag"});
+  shots.sort((a,b)=>a.min-b.min);
+  const end=Math.max(95,...shots.map(s=>s.min+2),...(m.finished===false?[m.minutes]:[]));
+  return{slots,shots,subs,ev,end,full};
+}
+const norm2=t=>String(t||"").normalize("NFKD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss").toLowerCase().replace(/[^a-z]/g,"");
+function phaseAt(B,t){let v=Math.sin(t*0.37)*0.25+Math.sin(t*0.91+1.3)*0.15;
+  for(const s of B.shots){const d=t-s.min;v+=(s.forBHA?1:-1)*Math.exp(-(d*d)/(2*0.9*0.9))*(d<0?1:0.6)}
+  return Math.max(-1,Math.min(1,v))}
+function posAt(B,s,t){
+  const ph=phaseAt(B,t),k={GK:1.2,DF:7,MF:11,FW:13}[s.role]||10;const h=hash(s.p.short);
+  let x=s.x+ph*k+Math.sin(t*1.1+h*9)*1.6,y=s.y+Math.cos(t*0.8+h*13)*1.8+ph*(s.y-RPH/2)*-0.08;
+  for(const sh of B.shots){if(!sh.forBHA||!sh.player)continue;if(norm2(s.p.short).indexOf(norm2(sh.player))<0&&norm2(sh.player).indexOf(norm2(s.p.short))<0)continue;
+    const d=sh.min-t;if(d>=0&&d<1.4){const a=1-d/1.4;x=x+(sh.x-x)*a;y=y+(sh.y-y)*a}else if(d<0&&d>-0.6){x=sh.x;y=sh.y}}
+  if(s.role==="GK"){x=Math.min(x,14)}
+  return{x:Math.max(2,Math.min(RPW-2,x)),y:Math.max(2,Math.min(RPH-2,y))};
+}
+function rpDraw(){
+  const cv=$("#rpCanvas");if(!cv||!rpM)return;const B=rpM._b;const W=cv.width,H=cv.height,sx=W/RPW,sy=H/RPH,ctx=cv.getContext("2d");
+  // pitch
+  const g=ctx.createLinearGradient(0,0,W,0);for(let i=0;i<=10;i++)g.addColorStop(i/10,i%2?"#1f7a3d":"#238544");ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle="rgba(255,255,255,.75)";ctx.lineWidth=Math.max(1.5,W/600);
+  const R=(x,y,w,h)=>ctx.strokeRect(x*sx,y*sy,w*sx,h*sy);
+  R(1,1,RPW-2,RPH-2);ctx.beginPath();ctx.moveTo(RPW/2*sx,1*sy);ctx.lineTo(RPW/2*sx,(RPH-1)*sy);ctx.stroke();
+  ctx.beginPath();ctx.arc(RPW/2*sx,RPH/2*sy,9.15*sx,0,7);ctx.stroke();
+  R(1,RPH/2-20.16,16.5,40.32);R(RPW-17.5,RPH/2-20.16,16.5,40.32);R(1,RPH/2-9.16,5.5,18.32);R(RPW-6.5,RPH/2-9.16,5.5,18.32);
+  ctx.fillStyle="rgba(255,255,255,.9)";ctx.fillRect(0,(RPH/2-3.66)*sy,1*sx,7.32*sy);ctx.fillRect((RPW-1)*sx,(RPH/2-3.66)*sy,1*sx,7.32*sy);
+  // direction label
+  ctx.fillStyle="rgba(255,255,255,.55)";ctx.font=`600 ${Math.round(W/60)}px ${getComputedStyle(document.body).fontFamily}`;ctx.textAlign="center";ctx.fillText("Brighton บุก →",RPW/2*sx,Math.round(W/60)+6);
+  // shots (past & active)
+  for(const s of B.shots){if(s.min>rpT)continue;const age=rpT-s.min;const active=age<1.5;
+    const gx=s.forBHA?RPW-1:1,gy=RPH/2;const col=s.outcome==="goal"?"#ffcd00":s.forBHA?"#ffffff":"#ff5a5f";
+    ctx.globalAlpha=active?1:0.55;ctx.strokeStyle=col;ctx.lineWidth=active?3:1.5;ctx.setLineDash(s.outcome==="goal"?[]:[6,5]);
+    const p=active?Math.min(1,age/0.4):1;ctx.beginPath();ctx.moveTo(s.x*sx,s.y*sy);ctx.lineTo((s.x+(gx-s.x)*p)*sx,(s.y+(gy-s.y)*p)*sy);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle=col;ctx.beginPath();ctx.arc(s.x*sx,s.y*sy,(s.outcome==="goal"?1.5:1)*sx,0,7);ctx.fill();
+    if(!s.real){ctx.strokeStyle="rgba(0,0,0,.35)";ctx.lineWidth=1;ctx.stroke()}
+    ctx.globalAlpha=1;
+    if(active&&s.outcome==="goal"){ctx.save();ctx.globalAlpha=Math.max(0,1-age/1.5);ctx.fillStyle="#ffcd00";ctx.font=`800 ${Math.round(W/14)}px "Bebas Neue",Impact,sans-serif`;ctx.textAlign="center";ctx.fillText("GOAL!",RPW/2*sx,RPH*0.42*sy);
+      ctx.font=`700 ${Math.round(W/34)}px "Bebas Neue",Impact,sans-serif`;ctx.fillText(`${s.min}' ${String(s.player).toUpperCase()}${s.note==="P"?" (PEN)":s.note==="OG"?" (OG)":""}`,RPW/2*sx,RPH*0.42*sy+W/26);ctx.restore()}}
+  // players
+  const r=3.1*sx;
+  for(const s of B.slots){if(rpT<s.from||(s.to!=null&&rpT>=s.to))continue;const p=posAt(B,s,rpT);const X=p.x*sx,Y=p.y*sy;const sel=rpSel===s.p.fplId;
+    ctx.save();ctx.beginPath();ctx.arc(X,Y,r,0,7);ctx.fillStyle="#0057b8";ctx.fill();ctx.clip();const im=rpPhoto(s.p.photo);
+    if(im){const w=r*3.1,h=w*im.height/im.width;ctx.drawImage(im,X-w/2,Y-r*1.05,w,h)}ctx.restore();
+    ctx.lineWidth=sel?4:2.2;ctx.strokeStyle=sel?"#ffcd00":"#ffffff";ctx.beginPath();ctx.arc(X,Y,r,0,7);ctx.stroke();
+    const tag=s.p.no!=null?String(s.p.no):s.p.short.slice(0,3);ctx.font=`700 ${Math.round(r*0.75)}px ${getComputedStyle(document.body).fontFamily}`;
+    const tw=ctx.measureText(tag).width+8;ctx.fillStyle=sel?"#ffcd00":"#0b1220";ctx.beginPath();ctx.roundRect(X-tw/2,Y+r-2,tw,r*0.85,4);ctx.fill();ctx.fillStyle=sel?"#111":"#fff";ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText(tag,X,Y+r-2+r*0.43);ctx.textBaseline="alphabetic"}
+  // clock
+  $("#rpMin").textContent=`${Math.floor(rpT)}'`;$("#rpRange").value=rpT;
+  // feed highlight
+  document.querySelectorAll("#rpFeed [data-min]").forEach(li=>li.classList.toggle("past",+li.dataset.min<=rpT));
+}
+function rpTick(ts){if(!rpPlay){rpRaf=0;return}const dt=rpLast?(ts-rpLast)/1000:0;rpLast=ts;rpT=Math.min(rpM._b.end,rpT+dt*rpSpeed);if(rpT>=rpM._b.end)rpPlay=false,$("#rpPlay").textContent="▶";rpDraw();rpRaf=requestAnimationFrame(rpTick)}
+function rpToggle(on){rpPlay=on??!rpPlay;$("#rpPlay").textContent=rpPlay?"❚❚":"▶";$("#rpPlay").setAttribute("aria-label",rpPlay?"หยุด":"เล่น");rpLast=0;if(rpPlay&&!rpRaf)rpRaf=requestAnimationFrame(rpTick)}
+function rpSelect(id){rpM=RP.matches.find(m=>String(m.fixture)===String(id))||RP.matches[0];rpM._b=rpBuild(rpM);rpT=rpM.finished===false?Math.min(rpM.minutes||0,rpM._b.end):0;rpSel=null;rpRender()}
+function rpRender(){
+  const m=rpM,B=m._b;const opp=oppOf(m);
+  $("#rpHead").innerHTML=`<div class="rp-score">${crest(m.home,40)}<b>${esc(TEAMS[m.home]||m.home)}</b><span class="sc">${m.hs??"-"} – ${m.as??"-"}</span><b>${esc(TEAMS[m.away]||m.away)}</b>${crest(m.away,40)}</div>
+    <div class="hint">GW${m.gw} · ${esc(thaiDateLine({iso:m.kickoff}))}${m.finished===false?` · <span class="livepill">LIVE ${m.minutes}'</span>`:""}</div>`;
+  $("#rpRange").max=B.end;
+  // markers on timeline
+  const mk=[...B.shots.map(s=>({min:s.min,c:s.outcome==="goal"?"goal":s.forBHA?"shot":"oshot"})),...B.ev.filter(e=>e.t==="red"&&e.min!=null).map(e=>({min:e.min,c:"red"})),...B.subs.map(s=>({min:s.min,c:"sub"}))];
+  $("#rpMarks").innerHTML=mk.map(x=>`<i class="mk ${x.c}" style="left:${(x.min/B.end*100).toFixed(2)}%"></i>`).join("");
+  // feed
+  const feed=[...B.shots.map(s=>({min:s.min,html:`${s.outcome==="goal"?"⚽":"🎯"} <b>${esc(s.player||(s.forBHA?"Brighton":TEAMS[opp]||opp))}</b> ${s.outcome==="goal"?"ประตู":({on:"ยิงเข้ากรอบ",off:"ยิงออก",blocked:"โดนบล็อก"}[s.outcome]||"ยิง")}${s.note==="P"?" (จุดโทษ)":s.note==="OG"?" (ทำเข้าประตูตัวเอง)":""} <span class="side">${s.forBHA?"Brighton":esc(TEAMS[opp]||opp)}</span>${s.real?"":' <span class="sim">ตำแหน่งจำลอง</span>'}`})),
+    ...B.ev.filter(e=>e.t==="red"&&e.min!=null).map(e=>({min:e.min,html:`🟥 <b>${esc(e.player)}</b> ใบแดง <span class="side">${sideIsBHA(m,e.side)?"Brighton":esc(TEAMS[opp]||opp)}</span>`})),
+    ...B.subs.map(s=>({min:s.min,html:`🔁 <b>${esc(s.on)}</b> ลงแทน ${esc(s.off||"-")} <span class="sim">นาทีประมาณจาก FPL</span>`}))].sort((a,b)=>a.min-b.min);
+  const unknown=B.ev.filter(e=>e.min==null);
+  $("#rpFeed").innerHTML=feed.map(f=>`<li data-min="${f.min}"><button type="button" data-seek="${f.min}">${f.min}'</button><span>${f.html}</span></li>`).join("")
+    +(unknown.length?`<li class="unk"><span>ไม่ทราบนาที: ${unknown.map(e=>`${e.t==="red"?"🟥":"⚽"} ${esc(e.player)}${e.note==="OG"?" (OG)":""} (${sideIsBHA(m,e.side)?"Brighton":esc(TEAMS[opp]||opp)})`).join(", ")}</span></li>`:"")
+    ||`<li class="unk"><span>ยังไม่มีเหตุการณ์ที่มีนาทีสำหรับนัดนี้</span></li>`;
+  $("#rpSrc").textContent=`สถิตินักเตะ: FPL (อัปเดต ${RP.updated}) · เหตุการณ์: ${m.eventsSource||"-"}${getTags(m.fixture).length?` · การยิงที่บันทึกเอง ${getTags(m.fixture).length} ครั้ง`:""}`;
+  rpPlayer();rpTagUI();rpDraw();
+}
+function rpPlayer(){
+  const box=$("#rpPlayer");const p=rpM.players.find(x=>x.fplId===rpSel);
+  if(!p){box.innerHTML=`<div class="hint">แตะนักเตะบนสนามเพื่อดูสถิติในนัดนี้</div>`;return}
+  box.innerHTML=`<div class="rp-ph">${p.photo?`<span class="dph" style="width:52px;height:52px"><img src="${esc(p.photo)}" alt=""></span>`:""}<div><b>${p.no!=null?"#"+p.no+" ":""}${esc(p.name)}</b><small>${esc(POS[p.pos]||p.pos)} · ${p.start?"ตัวจริง":"สำรอง"}</small></div></div>
+   <div class="rp-stats">${[["นาที",p.minutes],["ประตู",p.goals],["แอสซิสต์",p.assists],["xG",p.xg.toFixed(2)],["xA",p.xa.toFixed(2)],["BPS",p.bps],["ใบเหลือง",p.yellow],["ใบแดง",p.red]].concat(p.pos==="GK"?[["เซฟ",p.saves]]:[]).map(([l,v])=>`<div><small>${l}</small><b>${esc(v)}</b></div>`).join("")}</div>`;
+}
+function rpTagUI(){
+  const on=rpMode==="tag";$("#rpTag").hidden=!on;$("#rpCanvas").classList.toggle("tagging",on);
+  document.querySelectorAll("[data-rpmode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.rpmode===rpMode));
+  if(!on)return;const tags=getTags(rpM.fixture);
+  $("#rpTagPlayer").innerHTML=`<option value="">ไม่ระบุ</option>`+rpM.players.map(p=>`<option value="${esc(p.short)}">${p.no!=null?p.no+" ":""}${esc(p.short)}</option>`).join("");
+  $("#rpTagList").innerHTML=tags.length?tags.map((t,i)=>`<li>${t.min}' · ${t.side==="BHA"?"Brighton":"คู่แข่ง"} · ${esc(t.player||"-")} · ${({goal:"ประตู",on:"เข้ากรอบ",off:"ออก",blocked:"บล็อก"})[t.outcome]} <button type="button" class="linkbtn" data-deltag="${i}">ลบ</button></li>`).join(""):`<li class="hint">ยังไม่มีการบันทึก แตะจุดบนสนามเพื่อบันทึกการยิง</li>`;
+}
+let rpPending=null;
+function rpCanvasPt(e){const cv=$("#rpCanvas"),r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width*RPW,y:(e.clientY-r.top)/r.height*RPH}}
+function rpClick(e){
+  const p=rpCanvasPt(e);
+  if(rpMode==="tag"){rpPending=p;$("#rpTagWhere").textContent=`ตำแหน่ง ${p.x.toFixed(0)}, ${p.y.toFixed(0)} · นาที ${Math.floor(rpCurMin())}'`;$("#rpTagForm").hidden=false;rpDraw();
+    const ctx=$("#rpCanvas").getContext("2d"),sx=$("#rpCanvas").width/RPW;ctx.strokeStyle="#ffcd00";ctx.lineWidth=3;ctx.beginPath();ctx.arc(p.x*sx,p.y*sx,2*sx,0,7);ctx.stroke();return}
+  let best=null,bd=4.5;for(const s of rpM._b.slots){if(rpT<s.from||(s.to!=null&&rpT>=s.to))continue;const q=posAt(rpM._b,s,rpT);const d=Math.hypot(q.x-p.x,q.y-p.y);if(d<bd){bd=d;best=s}}
+  rpSel=best?best.p.fplId:null;rpPlayer();rpDraw();
+}
+function rpCurMin(){return rpClock?Math.max(0,(Date.now()-rpClock)/60000):rpT}
+function rpSaveTag(outcome){if(!rpPending)return;const tags=getTags(rpM.fixture);
+  tags.push({min:Math.floor(rpCurMin()),x:+rpPending.x.toFixed(1),y:+rpPending.y.toFixed(1),side:$("#rpTagSide").value,player:$("#rpTagPlayer").value,outcome});
+  setTags(rpM.fixture,tags);rpPending=null;$("#rpTagForm").hidden=true;rpM._b=rpBuild(rpM);rpRender();toast("บันทึกแล้ว")}
+function rpResize(){const cv=$("#rpCanvas");if(!cv)return;const w=cv.clientWidth;if(!w)return;const dpr=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(w*dpr);cv.height=Math.round(w*dpr*RPH/RPW);rpDraw()}
+async function openReplay(){
+  if(!RP)await loadReplay();
+  if(!RP||!RP.matches||!RP.matches.length){$("#rpHead").innerHTML=`<div class="hint">ยังไม่มีข้อมูลรีเพลย์</div>`;return}
+  const sel=$("#rpMatch");if(!sel.options.length)sel.innerHTML=RP.matches.map(m=>`<option value="${m.fixture}">GW${m.gw} · ${esc(TEAMS[m.home]||m.home)} ${m.hs??"-"}-${m.as??"-"} ${esc(TEAMS[m.away]||m.away)}${m.finished===false?" (LIVE)":""}</option>`).join("");
+  if(!rpM)rpSelect(sel.value);rpResize();
+}
+$("#rpMatch").onchange=e=>{rpToggle(false);rpSelect(e.target.value)};
+$("#rpPlay").onclick=()=>{if(rpT>=rpM._b.end)rpT=0;rpToggle()};
+$("#rpRange").oninput=e=>{rpT=+e.target.value;rpDraw()};
+$("#rpSpeed").onchange=e=>{rpSpeed=+e.target.value};
+$("#rpCanvas").addEventListener("click",rpClick);
+window.addEventListener("resize",()=>{if(location.hash==="#replay")rpResize()});
+document.addEventListener("click",e=>{
+  const sk=e.target.closest("[data-seek]");if(sk){rpT=Math.max(0,+sk.dataset.seek-1);rpToggle(true);return}
+  const md=e.target.closest("[data-rpmode]");if(md){rpMode=md.dataset.rpmode;rpToggle(false);rpTagUI();return}
+  const oc=e.target.closest("[data-outcome]");if(oc){rpSaveTag(oc.dataset.outcome);return}
+  const dl=e.target.closest("[data-deltag]");if(dl){const t=getTags(rpM.fixture);t.splice(+dl.dataset.deltag,1);setTags(rpM.fixture,t);rpM._b=rpBuild(rpM);rpRender();return}
+});
+$("#rpTagCancel").onclick=()=>{rpPending=null;$("#rpTagForm").hidden=true;rpDraw()};
+$("#rpClockBtn").onclick=()=>{const m=+$("#rpClockMin").value||0;rpClock=Date.now()-m*60000;$("#rpClockState").textContent=`จับเวลาอยู่ เริ่มที่นาที ${m}`;clearInterval(window._rpck);window._rpck=setInterval(()=>{$("#rpClockState").textContent=`จับเวลาอยู่ · ตอนนี้นาที ${Math.floor(rpCurMin())}'`},5000)};
+$("#rpExport").onclick=()=>{const txt=JSON.stringify({fixture:rpM.fixture,tags:getTags(rpM.fixture)});navigator.clipboard.writeText(txt).then(()=>toast("คัดลอกข้อมูลการบันทึกแล้ว")).catch(()=>{$("#rpImportBox").value=txt;$("#rpImportBox").hidden=false;$("#rpImportBox").select();toast("กด Ctrl+C เพื่อคัดลอก")})};
+$("#rpImport").onclick=()=>{const b=$("#rpImportBox");if(b.hidden){b.hidden=false;b.value="";b.focus();toast("วางข้อมูลแล้วกด นำเข้า อีกครั้ง");return}
+  try{const d=JSON.parse(b.value);if(!d.tags)throw 0;const cur=getTags(d.fixture);setTags(d.fixture,cur.concat(d.tags));b.hidden=true;if(String(d.fixture)===String(rpM.fixture)){rpM._b=rpBuild(rpM);rpRender()}toast("นำเข้าแล้ว")}catch(e){toast("ข้อมูลไม่ถูกต้อง")}};
+
 /* routing */
 function route(){
-  const h=location.hash,lu=h==="#lineup",pl=h==="#players";
-  $("#viewNews").hidden=lu||pl;$("#viewLineup").hidden=!lu;$("#viewPlayers").hidden=!pl;
-  $("#tabNews").setAttribute("aria-selected",!(lu||pl));$("#tabLineup").setAttribute("aria-selected",lu);$("#tabPlayers").setAttribute("aria-selected",pl);
+  const h=location.hash,lu=h==="#lineup",pl=h==="#players",rpv=h==="#replay";
+  $("#viewNews").hidden=lu||pl||rpv;$("#viewLineup").hidden=!lu;$("#viewPlayers").hidden=!pl;$("#viewReplay").hidden=!rpv;if(!rpv&&typeof rpToggle==="function"&&rpM)rpToggle(false);if(rpv)openReplay();
+  $("#tabNews").setAttribute("aria-selected",!(lu||pl||rpv));$("#tabReplay").setAttribute("aria-selected",rpv);$("#tabLineup").setAttribute("aria-selected",lu);$("#tabPlayers").setAttribute("aria-selected",pl);
   $("#msFab").hidden=!pl;closeDrawer();
   if(lu&&DATA)renderLineup();
   if(pl){if(PLAYERS&&DATA)renderPlayers();else loadPlayers().then(()=>{if(DATA)renderPlayers()})}
