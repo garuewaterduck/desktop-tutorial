@@ -1,36 +1,27 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "fixtures": {
   "next": {
-   "date": "6 ธ.ค.",
-   "comp": "พรีเมียร์ลีก",
-   "opp": "น็อตติงแฮม ฟอเรสต์",
-   "venue": "เยือน · City Ground"
+   "date": "11 ธ.ค.",
+   "comp": "คอนเฟอเรนซ์ลีก",
+   "opp": "โมนาโก",
+   "venue": "เหย้า · Amex"
   },
   "later": [
-   {
-    "date": "11 ธ.ค.",
-    "comp": "คอนเฟอเรนซ์ลีก",
-    "opp": "โมนาโก",
-    "venue": "เหย้า"
-   },
    {
     "date": "13 ธ.ค.",
     "comp": "พรีเมียร์ลีก",
     "opp": "เอฟเวอร์ตัน",
     "venue": "เหย้า"
+   },
+   {
+    "date": "20 ธ.ค.",
+    "comp": "พรีเมียร์ลีก",
+    "opp": "อิปสวิช ทาวน์",
+    "venue": "เหย้า"
    }
   ],
   "form": [
-   {
-    "r": "W",
-    "home": "BHA",
-    "away": "BRE",
-    "hs": 2,
-    "as": 0,
-    "comp": "PL",
-    "date": "8 พ.ย."
-   },
    {
     "r": "L",
     "home": "HUL",
@@ -72,17 +63,20 @@
     "date": "3 ธ.ค.",
     "id": "2494121",
     "iso": "2026-12-02T20:15:00Z"
+   },
+   {
+    "r": "D",
+    "home": "NFO",
+    "away": "BHA",
+    "hs": 0,
+    "as": 0,
+    "comp": "PL",
+    "date": "6 ธ.ค.",
+    "id": "2494138",
+    "iso": "2026-12-05T17:30:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "NFO",
-    "away": "BHA",
-    "comp": "PL",
-    "date": "6 ธ.ค.",
-    "kick": "00:30",
-    "venue": "City Ground"
-   },
    {
     "home": "BHA",
     "away": "MON",
@@ -98,10 +92,69 @@
     "date": "13 ธ.ค.",
     "kick": "21:00",
     "venue": "Amex"
+   },
+   {
+    "home": "BHA",
+    "away": "IPS",
+    "comp": "PL",
+    "date": "20 ธ.ค.",
+    "kick": "21:00",
+    "venue": "Amex"
    }
   ]
  },
  "items": [
+  {
+   "id": "forest-0-0",
+   "date": "2026-12-06",
+   "level": "major",
+   "cat": "result",
+   "headline": "Nottingham Forest 0-0 Brighton: เก็บ clean sheet อีกนัด แต่ยิงไม่ได้ในลีก 4 นัดติด",
+   "summary": "Brighton เสมอ Nottingham Forest 0-0 ที่ City Ground เป็นการเสมอ 0-0 นัดที่ 2 ติดต่อกันหลังเกม Bournemouth และทำให้ทีมไม่ชนะและยิงไม่ได้ใน Premier League 4 นัดติด ทั้งเกมมี 30 shots ซึ่งเป็นเกมที่ยิงมากที่สุดของฤดูกาลที่ไม่มีประตู Brighton ยังอยู่อันดับ 4 ของตาราง",
+   "angle": "30 shots แต่ 0 ประตู — ชวนแฟนโหวตว่าปัญหาอยู่ที่ finishing หรือการเจาะ low block",
+   "source": "Sky Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.skysports.com/football/news/13619629/nottingham-forest-0-0-brighton-seagulls-held-at-city-ground-and-now-four-premier-league-games-without-a-win-or-a-goal",
+   "more": [
+    {
+     "label": "beIN Sports",
+     "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/hurzeler-unconcerned-by-brightons-goal-drought-2026-12-05"
+    }
+   ],
+   "searchTerm": "Nottingham Forest 0-0 Brighton",
+   "teams": [
+    "NFO",
+    "BHA"
+   ],
+   "image": "img/ev_nfo.jpg",
+   "imageKind": "wide"
+  },
+  {
+   "id": "hurzeler-no-panic-forest",
+   "date": "2026-12-06",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hürzeler ไม่กังวลปัญหายิงไม่เข้า: 'ไม่มีเหตุผลต้อง panic'",
+   "summary": "หลังเสมอ Forest 0-0 Fabian Hürzeler บอกว่าเกมคล้ายกับนัด Bournemouth ทีมคุมเกมและมีโอกาส แต่เจาะ low block ของ Forest ได้ยาก เขาย้ำว่าไม่มีเหตุผลต้อง panic หรือโทษใครที่ยิงไม่ได้ และชี้ว่า Brighton มี clean sheet มากที่สุดในลีก (9 นัด)",
+   "angle": "Clean sheet 9 นัดมากสุดในลีก — ชวนคุยว่าเกมรับดีขนาดนี้ ควรเปลี่ยนอะไรในเกมรุก?",
+   "source": "Sussex Express / beIN Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/this-is-how-fabian-hurzeler-reacted-to-brightons-goal-drought-after-nottingham-forest-9488299",
+   "more": [
+    {
+     "label": "Irish News (PA)",
+     "url": "https://www.irishnews.com/sport/soccer/fabian-hurzeler-relaxed-despite-brightons-scoring-problems-3EWDHBJKD5JYRCEPAOD6ZFUWM4/"
+    }
+   ],
+   "searchTerm": "Hurzeler Brighton goal drought",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
   {
    "id": "camara-monaco-rumour",
    "date": "2026-12-05",
@@ -1016,58 +1069,6 @@
    "imageKind": "player"
   },
   {
-   "id": "costinha-europe",
-   "date": "2026-11-24",
-   "level": "medium",
-   "cat": "europe",
-   "headline": "กฎ UEFA ช่วยไว้: João Costinha โดนแบนแค่ในประเทศ ลงเล่นยุโรปได้",
-   "summary": "Red card ของ Costinha ในเกม Hull เป็นรายการในประเทศ จึงไม่มีผลกับ Conference League ทำให้เขาพร้อมลงเกมพบ Craiova แต่ยังต้องรับ suspension ใน Premier League",
-   "angle": "อธิบายกฎแบนข้ามรายการ แฟนชอบถาม",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/uefa-conference-league-rule-is-huge-boost-for-suspended-brighton-star-9370203",
-   "more": [],
-   "searchTerm": "Costinha suspension",
-   "teams": [
-    "BHA",
-    "HUL",
-    "CRA"
-   ],
-   "image": "img/p_costinha.jpg",
-   "imageKind": "player"
-  },
-  {
-   "id": "hull-reaction",
-   "date": "2026-11-23",
-   "level": "medium",
-   "cat": "result",
-   "headline": "Hürzeler: intensity ตกหลังนาที 65 ใบแดงเป็นสิ่งที่ \"we can definitely avoid\"",
-   "summary": "โค้ชไม่โทษผู้ตัดสิน แต่ยอมรับว่าทีมเล่นดี 65 นาทีแรกแล้ว intensity ตกลง และ Premier League ลงโทษทีมที่เหลือ 10 คนเสมอ เขายังอธิบายเหตุผลที่เลือกใช้ Georginio Rutter และ Kostoulas ในเกมนี้ด้วย",
-   "angle": "โค้ชรับผิดชอบเอง ไม่โทษกรรมการ",
-   "source": "AOL / Sussex Express",
-   "author": "PA Media / Sussex World",
-   "tier": 2,
-   "url": "https://www.aol.com/articles/hurzeler-team-news-hull-defeat-163123000.html",
-   "more": [
-    {
-     "label": "Sussex: สิ่งที่ทำให้โค้ชหงุดหงิดที่สุด",
-     "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-reveals-what-frustrated-him-most-about-brightons-defeat-at-hull-9366780"
-    },
-    {
-     "label": "Sussex: เหตุผลที่เลือกรุตเตอร์/คอสตูลาส",
-     "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-explains-georginio-and-charalampos-kostoulas-decision-after-brighton-loss-at-hull-city-9366629"
-    }
-   ],
-   "searchTerm": "Hurzeler Hull",
-   "teams": [
-    "HUL",
-    "BHA"
-   ],
-   "image": "img/p_rutter.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "hull-2-0",
    "date": "2026-11-22",
    "level": "major",
@@ -1117,95 +1118,22 @@
  ],
  "lineup": {
   "match": {
-   "home": "NFO",
-   "away": "BHA",
-   "comp": "PL",
-   "date": "6 ธ.ค.",
-   "kick": "00:30",
-   "iso": "2026-12-05T17:30:00Z",
-   "venue": "City Ground"
+   "home": "BHA",
+   "away": "MON",
+   "comp": "UECL",
+   "date": "11 ธ.ค.",
+   "kick": "03:00",
+   "iso": "2026-12-10T20:00:00Z",
+   "venue": "Amex"
   },
   "status": "predicted",
-  "formation": "4-2-3-1",
-  "rows": [
-   1,
-   4,
-   2,
-   3,
-   1
-  ],
-  "source": "Sports Mole + Racing Post + The Hard Tackle (ขัดกับ Ladbrokes / The False 9 / SportsGambler)",
-  "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html",
-  "note": "ใช้ XI ของ Sports Mole: Sports Mole และ Racing Post ตรงกันว่า Rutter เป็น striker, Boscagli กลับมาในแนวรับคู่ Vušković/Struijk, Ayari เล่น No.10 และ De Cuyper เล่นปีกซ้าย — ต่างกันที่ right-back (Sports Mole: Costinha / Racing Post: Kadıoğlu) และปีกขวา (Sports Mole: Gómez / Racing Post: Minteh ส่วน Gómez ไม่อยู่ใน XI) ขณะที่ The Stats Zone เลือก Kostoulas เป็นหน้าเป้า ยังไม่ใช่รายชื่อทางการ · อัปเดต 4 ธ.ค.: Ladbrokes และ The False 9 คาดต่างออกไป คือ Kostoulas หน้าเป้า กับ Gómez–Hinshelwood–De Cuyper แนวสอง (เหมือน XI ที่เสมอ Bournemouth) แต่ Hürzeler บอกว่า Kostoulas มี 'small issues' ช่วงหลัง · อัปเดต 5 ธ.ค.: The Hard Tackle คาด Rutter หน้าเป้าเหมือน Sports Mole/Racing Post ส่วน SportsGambler คาด Kostoulas; Sports Mole team news ยังระบุ Wieffer เป็น doubtful · อัปเดต 5 ธ.ค. 19:15 (เวลาไทย): ยังไม่มีรายชื่อทางการ; previews ล่าสุด (Racing Post, WhoScored) ยังคาด XI ชุดเดียวกับ Sports Mole และไม่มีข่าวเจ็บใหม่ของ Brighton — Hürzeler ยืนยันใน presser ว่า Dunk ไม่พร้อมเกมนี้ · อัปเดต 5 ธ.ค. 20:40 (เวลาไทย): ยังไม่มีรายชื่อทางการ (ประกาศราว 1 ชม. ก่อน kick-off); previews ล่าสุด (WhoScored, The False 9) ไม่มีข่าวเจ็บใหม่ — Wieffer ยังเป็น doubt · อัปเดต 5 ธ.ค. 23:00 (เวลาไทย, 90 นาทีก่อน kick-off): ยังไม่มีรายชื่อทางการ — preview ล่าสุด (Sports Mole, The False 9) ไม่มีข่าวเจ็บใหม่ของ Brighton; Wieffer ยังเป็น doubt จากอาการข้อเท้า คง XI คาดการณ์ของ Sports Mole ไว้ · อัปเดต 5 ธ.ค. 23:40 (เวลาไทย, 50 นาทีก่อน kick-off): ค้นแล้วยังไม่พบรายชื่อตัวจริงทางการ จึงคงสถานะ predicted — Premier League (predicted line-ups Matchweek 14) ระบุว่า Wieffer พร้อมลงเล่น, Boscagli กลับจากแบน, Ayari อาจกลับมาแทน Hinshelwood และตำแหน่ง No.9 ยังเลือกยากระหว่าง Rutter กับ Kostoulas",
-  "updatedAt": "2026-12-05T16:40:00Z",
-  "players": [
-   {
-    "name": "Bart Verbruggen",
-    "short": "Verbruggen",
-    "pos": "GK",
-    "photo": "img/cut/bart-verbruggen.png"
-   },
-   {
-    "name": "Costinha",
-    "short": "Costinha",
-    "pos": "RB",
-    "photo": "img/cut/costinha.png"
-   },
-   {
-    "name": "Luka Vušković",
-    "short": "Vušković",
-    "pos": "CB",
-    "photo": "img/cut/luka-vuskovic.png"
-   },
-   {
-    "name": "Pascal Struijk",
-    "short": "Struijk",
-    "pos": "CB",
-    "photo": "img/cut/pascal-struijk.png"
-   },
-   {
-    "name": "Olivier Boscagli",
-    "short": "Boscagli",
-    "pos": "LB",
-    "photo": "img/cut/olivier-boscagli.png"
-   },
-   {
-    "name": "Chema Andrés",
-    "short": "Chema",
-    "pos": "DM",
-    "photo": "img/cut/chema-andres.png"
-   },
-   {
-    "name": "Pascal Groß",
-    "short": "Groß",
-    "pos": "DM",
-    "photo": "img/cut/pascal-gro.png"
-   },
-   {
-    "name": "Diego Gómez",
-    "short": "Gómez",
-    "pos": "RW",
-    "photo": "img/cut/diego-gomez.png"
-   },
-   {
-    "name": "Yasin Ayari",
-    "short": "Ayari",
-    "pos": "AM",
-    "photo": "img/cut/yasin-ayari.png"
-   },
-   {
-    "name": "Maxim De Cuyper",
-    "short": "De Cuyper",
-    "pos": "LW",
-    "photo": "img/cut/maxim-de-cuyper.png"
-   },
-   {
-    "name": "Georginio Rutter",
-    "short": "Rutter",
-    "pos": "ST",
-    "photo": "img/cut/georginio-rutter.png"
-   }
-  ],
+  "formation": "",
+  "rows": [],
+  "source": "",
+  "url": "",
+  "note": "ยังไม่มี predicted XI สำหรับเกม Monaco (เตะวันพฤหัสฯ) — จะอัปเดตเมื่อสื่อเริ่มออก preview · Mats Wieffer ยังเป็น doubt",
+  "updatedAt": "2026-12-06T00:20:00Z",
+  "players": [],
   "out": [
    {
     "name": "Lewis Dunk",
@@ -1293,6 +1221,17 @@
     }
    ],
    "source": "TheSportsDB + UEFA / ESPN"
+  },
+  "2494138": {
+   "home": "NFO",
+   "away": "BHA",
+   "hs": 0,
+   "as": 0,
+   "comp": "PL",
+   "iso": "2026-12-05T17:30:00Z",
+   "goals": [],
+   "reds": [],
+   "source": "TheSportsDB + Sky Sports"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 00:58",
+ "updated": "2026-12-06 07:15",
  "season": "2026/27",
  "source": "เบอร์เสื้อจาก Premier League / ESPN (ตรวจ 29 พ.ย. 2026)",
  "note": "Mitoma: บางเว็บระบุเบอร์ 22 แต่หน้า Premier League ระบุ 7",
@@ -14,7 +14,7 @@
     "season": {
      "apps": 14,
      "starts": 14,
-     "minutes": 1194,
+     "minutes": 1260,
      "goals": 0,
      "assists": 0,
      "yellow": 0,
@@ -25,7 +25,7 @@
     "plCareer": {
      "goals": 0,
      "assists": 1,
-     "minutes": 9744,
+     "minutes": 9810,
      "seasons": 4
     },
     "status": ""
@@ -39,20 +39,20 @@
    "photo": "img/cut/jaouen-hadjam.png",
    "stats": {
     "season": {
-     "apps": 4,
+     "apps": 5,
      "starts": 0,
-     "minutes": 57,
+     "minutes": 79,
      "goals": 1,
      "assists": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "homeApps": 1,
-     "awayApps": 3
+     "awayApps": 4
     },
     "plCareer": {
      "goals": 1,
      "assists": 0,
-     "minutes": 57,
+     "minutes": 79,
      "seasons": 1
     },
     "status": ""
@@ -68,7 +68,7 @@
     "season": {
      "apps": 7,
      "starts": 4,
-     "minutes": 314,
+     "minutes": 380,
      "goals": 0,
      "assists": 0,
      "yellow": 2,
@@ -79,7 +79,7 @@
     "plCareer": {
      "goals": 4,
      "assists": 4,
-     "minutes": 9569,
+     "minutes": 9635,
      "seasons": 5
     },
     "status": ""
@@ -147,20 +147,20 @@
    "photo": "img/cut/jack-hinshelwood.png",
    "stats": {
     "season": {
-     "apps": 7,
+     "apps": 8,
      "starts": 2,
-     "minutes": 259,
+     "minutes": 270,
      "goals": 3,
      "assists": 0,
      "yellow": 0,
      "red": 0,
      "homeApps": 3,
-     "awayApps": 4
+     "awayApps": 5
     },
     "plCareer": {
      "goals": 15,
      "assists": 8,
-     "minutes": 4701,
+     "minutes": 4712,
      "seasons": 5
     },
     "status": ""
@@ -203,7 +203,7 @@
     "season": {
      "apps": 11,
      "starts": 4,
-     "minutes": 361,
+     "minutes": 415,
      "goals": 0,
      "assists": 2,
      "yellow": 0,
@@ -214,7 +214,7 @@
     "plCareer": {
      "goals": 8,
      "assists": 14,
-     "minutes": 4051,
+     "minutes": 4105,
      "seasons": 4
     },
     "status": ""
@@ -228,20 +228,20 @@
    "photo": "img/cut/yankuba-minteh.png",
    "stats": {
     "season": {
-     "apps": 3,
+     "apps": 4,
      "starts": 0,
-     "minutes": 54,
+     "minutes": 76,
      "goals": 0,
      "assists": 0,
      "yellow": 0,
      "red": 0,
      "homeApps": 2,
-     "awayApps": 1
+     "awayApps": 2
     },
     "plCareer": {
      "goals": 9,
      "assists": 13,
-     "minutes": 4274,
+     "minutes": 4296,
      "seasons": 3
     },
     "status": ""
@@ -284,7 +284,7 @@
     "season": {
      "apps": 14,
      "starts": 14,
-     "minutes": 1174,
+     "minutes": 1240,
      "goals": 4,
      "assists": 6,
      "yellow": 4,
@@ -295,7 +295,7 @@
     "plCareer": {
      "goals": 35,
      "assists": 60,
-     "minutes": 20257,
+     "minutes": 20323,
      "seasons": 9
     },
     "status": ""
@@ -311,10 +311,10 @@
     "season": {
      "apps": 11,
      "starts": 10,
-     "minutes": 744,
+     "minutes": 810,
      "goals": 1,
      "assists": 1,
-     "yellow": 4,
+     "yellow": 5,
      "red": 0,
      "homeApps": 4,
      "awayApps": 7
@@ -322,10 +322,10 @@
     "plCareer": {
      "goals": 1,
      "assists": 1,
-     "minutes": 744,
+     "minutes": 810,
      "seasons": 1
     },
-    "status": ""
+    "status": "Suspended until 20 Dec"
    },
    "fplId": 639
   },
@@ -363,20 +363,20 @@
    "photo": "img/cut/charalampos-kostoulas.png",
    "stats": {
     "season": {
-     "apps": 13,
+     "apps": 14,
      "starts": 10,
-     "minutes": 832,
+     "minutes": 843,
      "goals": 3,
      "assists": 4,
      "yellow": 2,
      "red": 0,
      "homeApps": 6,
-     "awayApps": 7
+     "awayApps": 8
     },
     "plCareer": {
      "goals": 5,
      "assists": 5,
-     "minutes": 1183,
+     "minutes": 1194,
      "seasons": 2
     },
     "status": ""
@@ -392,7 +392,7 @@
     "season": {
      "apps": 12,
      "starts": 5,
-     "minutes": 556,
+     "minutes": 622,
      "goals": 0,
      "assists": 0,
      "yellow": 2,
@@ -403,7 +403,7 @@
     "plCareer": {
      "goals": 0,
      "assists": 0,
-     "minutes": 556,
+     "minutes": 622,
      "seasons": 1
     },
     "status": ""
@@ -473,7 +473,7 @@
     "season": {
      "apps": 11,
      "starts": 10,
-     "minutes": 707,
+     "minutes": 750,
      "goals": 0,
      "assists": 0,
      "yellow": 1,
@@ -484,7 +484,7 @@
     "plCareer": {
      "goals": 2,
      "assists": 2,
-     "minutes": 4222,
+     "minutes": 4265,
      "seasons": 3
     },
     "status": ""
@@ -500,7 +500,7 @@
     "season": {
      "apps": 14,
      "starts": 14,
-     "minutes": 1121,
+     "minutes": 1175,
      "goals": 2,
      "assists": 3,
      "yellow": 0,
@@ -511,7 +511,7 @@
     "plCareer": {
      "goals": 8,
      "assists": 5,
-     "minutes": 3745,
+     "minutes": 3799,
      "seasons": 3
     },
     "status": ""
@@ -527,7 +527,7 @@
     "season": {
      "apps": 13,
      "starts": 12,
-     "minutes": 931,
+     "minutes": 997,
      "goals": 3,
      "assists": 1,
      "yellow": 1,
@@ -538,7 +538,7 @@
     "plCareer": {
      "goals": 8,
      "assists": 6,
-     "minutes": 4875,
+     "minutes": 4941,
      "seasons": 4
     },
     "status": ""
@@ -608,7 +608,7 @@
     "season": {
      "apps": 14,
      "starts": 14,
-     "minutes": 1095,
+     "minutes": 1138,
      "goals": 2,
      "assists": 4,
      "yellow": 4,
@@ -619,7 +619,7 @@
     "plCareer": {
      "goals": 4,
      "assists": 7,
-     "minutes": 2499,
+     "minutes": 2542,
      "seasons": 2
     },
     "status": ""
@@ -743,7 +743,7 @@
     "season": {
      "apps": 14,
      "starts": 14,
-     "minutes": 1134,
+     "minutes": 1200,
      "goals": 1,
      "assists": 2,
      "yellow": 2,
@@ -754,7 +754,7 @@
     "plCareer": {
      "goals": 1,
      "assists": 2,
-     "minutes": 1134,
+     "minutes": 1200,
      "seasons": 1
     },
     "status": ""
