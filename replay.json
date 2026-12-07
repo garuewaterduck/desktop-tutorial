@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 07:14",
+ "updated": "2026-12-07 19:14",
  "source": "Fantasy Premier League",
  "matches": [
   {
@@ -10,7 +10,7 @@
    "away": "BHA",
    "hs": 0,
    "as": 0,
-   "finished": false,
+   "finished": true,
    "minutes": 90,
    "players": [
     {
