@@ -105,6 +105,32 @@
  },
  "items": [
   {
+   "id": "monaco-preview-squawka",
+   "date": "2026-12-08",
+   "level": "medium",
+   "cat": "preview",
+   "headline": "พรีวิว Brighton vs Monaco: ชนะแล้วแซงจ่าฝูง Conference League ได้",
+   "summary": "Squawka ประเมินว่าถ้า Brighton ชนะ Monaco ที่ Amex คืนวันพฤหัสฯ จะแซง Monaco ซึ่งเป็นจ่าฝูง league phase ได้ และชี้ว่า Brighton ยังไม่เสียประตูเลยใน league phase โดยทายผล Brighton ชนะ 2-0 (ข้อมูลตารางคะแนนมาจากพรีวิวแหล่งเดียว ยังไม่ได้ยืนยันกับ UEFA)",
+   "angle": "ชวนทายผลคืนวันพฤหัสฯ: Brighton จะเก็บ clean sheet ในยุโรปต่อได้ไหม?",
+   "source": "Squawka",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.squawka.com/en/news/previews/brighton-vs-monaco-predictions-betting-tips-10-12-26/",
+   "more": [
+    {
+     "label": "The Stats Zone",
+     "url": "https://www.thestatszone.com/brighton-vs-monaco-preview-prediction-2026-27-uefa-conference-league-league-phase-247596"
+    }
+   ],
+   "searchTerm": "Brighton vs Monaco preview",
+   "teams": [
+    "BHA",
+    "MON"
+   ],
+   "image": "img/t_MON_1.jpg",
+   "imageKind": "wide"
+  },
+  {
    "id": "forest-0-0",
    "date": "2026-12-06",
    "level": "major",
@@ -1024,31 +1050,6 @@
    "imageKind": "player"
   },
   {
-   "id": "barber-stadium",
-   "date": "2026-11-26",
-   "level": "medium",
-   "cat": "club",
-   "headline": "Paul Barber เผยขั้นต่อไปของสนามใหม่ Brighton Women เปิดรับฟังความเห็น 9 ธ.ค.",
-   "summary": "CEO Paul Barber อธิบายขั้นต่อไปของโครงการ \"Built For Her\" สนามความจุ 10,000 ที่นั่งที่ Bennett's Field ข้าง Amex งบราว £75–80m เป้าเปิดฤดูกาล 2030/31 สโมสรจะจัด consultation กับแฟนและผู้เกี่ยวข้องวันที่ 9 ธ.ค.",
-   "angle": "สนามที่สร้างเพื่อทีมหญิงโดยเฉพาะแห่งแรกในยุโรป",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-chief-paul-barber-explains-next-step-for-new-stadium-9376898",
-   "more": [
-    {
-     "label": "เว็บสโมสร: ประกาศโครงการ Built For Her",
-     "url": "https://www.brightonandhovealbion.com/media-article/wft-club-news-built-for-her-women-s-stadium-plans-confirmed-april-2026"
-    }
-   ],
-   "searchTerm": "women's stadium Barber",
-   "teams": [
-    "BHA"
-   ],
-   "image": "img/t_BHA_3.jpg",
-   "imageKind": "wide"
-  },
-  {
    "id": "yalcouye-knee",
    "date": "2026-11-25",
    "level": "major",
@@ -1131,8 +1132,8 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกม Monaco (11 ธ.ค. 03:00 เวลาไทย) — เช็กล่าสุด 8 ธ.ค. 07:15 ยังไม่มีสื่อออก preview · Mats Wieffer ยังเป็น doubt",
-  "updatedAt": "2026-12-08T00:15:00Z",
+  "note": "ยังไม่มี predicted XI ที่น่าเชื่อถือสำหรับเกม Monaco (11 ธ.ค. 03:00 เวลาไทย) — 365Scores มี XI แต่ข้อมูลดูเก่า (ชื่อโค้ช/ผู้รักษาประตู Monaco ไม่ตรง) จึงยังไม่ใช้ · เช็กล่าสุด 8 ธ.ค. 19:15 · Mats Wieffer ยังเป็น doubt",
+  "updatedAt": "2026-12-08T12:15:00Z",
   "players": [],
   "out": [
    {
