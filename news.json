@@ -1128,13 +1128,86 @@
    "venue": "Amex"
   },
   "status": "predicted",
-  "formation": "",
-  "rows": [],
-  "source": "",
-  "url": "",
-  "note": "ยังไม่มี predicted XI ที่น่าเชื่อถือสำหรับเกม Monaco (11 ธ.ค. 03:00 เวลาไทย) — เช็กล่าสุด 9 ธ.ค. 07:15 · Mats Wieffer ยังเป็น doubt",
-  "updatedAt": "2026-12-09T00:15:00Z",
-  "players": [],
+  "formation": "4-2-3-1",
+  "rows": [
+   1,
+   4,
+   2,
+   3,
+   1
+  ],
+  "source": "The Hard Tackle + Africa Soccer",
+  "url": "https://thehardtackle.com/round-up/2026/12/09/brighton-hove-albion-vs-as-monaco-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+  "note": "ใช้ XI ของ The Hard Tackle (9 ธ.ค.) · Africa Soccer ตรงกันว่า Kostoulas จะได้ลงตัวจริงแทน Rutter และ Minteh กับ Hinshelwood จะได้ลงด้วย · Sports Mole ทายเสมอ 1-1 แต่อ่านรายชื่อ XI ของ Sports Mole ไม่ได้ · Dunk ยังเป็น doubt · Costinha ติดใบเหลืองอีกใบเดียวจะโดนแบนในยุโรป · ยังไม่ใช่รายชื่อทางการ (ประกาศราว 1 ชม. ก่อนเตะ)",
+  "updatedAt": "2026-12-09T12:20:00Z",
+  "players": [
+   {
+    "name": "Bart Verbruggen",
+    "short": "Verbruggen",
+    "pos": "GK",
+    "photo": "img/cut/bart-verbruggen.png"
+   },
+   {
+    "name": "Ferdi Kadıoğlu",
+    "short": "Kadıoğlu",
+    "pos": "RB",
+    "photo": "img/cut/ferdi-kadoglu.png"
+   },
+   {
+    "name": "Luka Vušković",
+    "short": "Vušković",
+    "pos": "CB",
+    "photo": "img/cut/luka-vuskovic.png"
+   },
+   {
+    "name": "Pascal Struijk",
+    "short": "Struijk",
+    "pos": "CB",
+    "photo": "img/cut/pascal-struijk.png"
+   },
+   {
+    "name": "Olivier Boscagli",
+    "short": "Boscagli",
+    "pos": "LB",
+    "photo": "img/cut/olivier-boscagli.png"
+   },
+   {
+    "name": "Chema Andrés",
+    "short": "Chema",
+    "pos": "DM",
+    "photo": "img/cut/chema-andres.png"
+   },
+   {
+    "name": "Pascal Groß",
+    "short": "Groß",
+    "pos": "DM",
+    "photo": "img/cut/pascal-gro.png"
+   },
+   {
+    "name": "Yankuba Minteh",
+    "short": "Minteh",
+    "pos": "RW",
+    "photo": "img/cut/yankuba-minteh.png"
+   },
+   {
+    "name": "Jack Hinshelwood",
+    "short": "Hinshelwood",
+    "pos": "AM",
+    "photo": "img/cut/jack-hinshelwood.png"
+   },
+   {
+    "name": "Maxim De Cuyper",
+    "short": "De Cuyper",
+    "pos": "LW",
+    "photo": "img/cut/maxim-de-cuyper.png"
+   },
+   {
+    "name": "Charalampos Kostoulas",
+    "short": "Kostoulas",
+    "pos": "ST",
+    "photo": "img/cut/charalampos-kostoulas.png"
+   }
+  ],
   "out": [
    {
     "name": "Lewis Dunk",
