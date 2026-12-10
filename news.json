@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "fixtures": {
   "next": {
    "date": "11 ธ.ค.",
@@ -104,6 +104,36 @@
   ]
  },
  "items": [
+  {
+   "id": "hurzeler-presser-monaco",
+   "date": "2026-12-10",
+   "level": "medium",
+   "cat": "press",
+   "headline": "แถลงข่าวก่อนเกม Monaco: Dunk ยังไม่ฟิต — Hürzeler เปิดทางให้ Kostoulas ลงตัวจริง",
+   "summary": "Fabian Hürzeler ยืนยันว่า Lewis Dunk ไม่พร้อมเกม Monaco แต่เป็นคนหายเจ็บเร็วและน่าจะกลับมาเร็วๆ นี้ เมื่อถูกถามว่า Charalampos Kostoulas จะได้ลงตัวจริงไหม เขาตอบว่า 'มีโอกาส' และบอกว่าจะตัดสินใจวันแข่งว่าจะ rotate กี่คน โดยย้ำว่าทีมที่ rotate ก็ยังแข็งแกร่ง",
+   "angle": "Kostoulas ได้โอกาสแล้ว — ชวนแฟนทายว่าจะยิงประตูแรกให้ทีมในรอบ 5 นัดได้ไหม",
+   "source": "Brighton & Hove Albion (official)",
+   "author": "",
+   "tier": 1,
+   "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-monaco-press-conference",
+   "more": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/hurzeler-team-fitness-mental-side-154350338.html"
+    },
+    {
+     "label": "dave.sport",
+     "url": "https://dave.sport/news/brighton-monaco-team-news-lewis-dunk-kostoulas/"
+    }
+   ],
+   "searchTerm": "Hurzeler Monaco press conference",
+   "teams": [
+    "BHA",
+    "MON"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
   {
    "id": "monaco-preview-squawka",
    "date": "2026-12-08",
@@ -1029,27 +1059,6 @@
    "imageKind": "wide"
   },
   {
-   "id": "osman-praise",
-   "date": "2026-11-26",
-   "level": "medium",
-   "cat": "result",
-   "headline": "Hürzeler ชม Osman \"very impressive\" และบอกใบแดงที่ Hull ทำให้ทีมปรับ structure",
-   "summary": "หลังเกม Hürzeler ยกย่องผลงานของ Osman ที่ยิงประตูแรกให้สโมสร และเผยว่าบทเรียนจาก red card เกม Hull ทำให้ทีมเปลี่ยน structure การเล่นในเกมนี้",
-   "angle": "Quote โค้ชหลังเกม ใช้ทำการ์ดคำพูดได้",
-   "source": "Irish News (PA Media)",
-   "author": "PA Media",
-   "tier": 2,
-   "url": "https://www.irishnews.com/sport/soccer/fabian-hurzeler-reserves-praise-for-ibrahim-osman-after-brace-for-brighton-Q6VRMZ6XMZJPRC5IZFFNIM3R7Y/",
-   "more": [],
-   "searchTerm": "Hurzeler Osman",
-   "teams": [
-    "BHA",
-    "CRA"
-   ],
-   "image": "img/p_osman.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "yalcouye-knee",
    "date": "2026-11-25",
    "level": "major",
@@ -1136,10 +1145,10 @@
    3,
    1
   ],
-  "source": "The Hard Tackle + Africa Soccer",
+  "source": "The Hard Tackle + Africa Soccer · presser Brighton (official)",
   "url": "https://thehardtackle.com/round-up/2026/12/09/brighton-hove-albion-vs-as-monaco-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-  "note": "ใช้ XI ของ The Hard Tackle (9 ธ.ค.) · Africa Soccer ตรงกันว่า Kostoulas จะได้ลงตัวจริงแทน Rutter และ Minteh กับ Hinshelwood จะได้ลงด้วย · Sports Mole ทายเสมอ 1-1 แต่อ่านรายชื่อ XI ของ Sports Mole ไม่ได้ · Dunk ยังเป็น doubt · Costinha ติดใบเหลืองอีกใบเดียวจะโดนแบนในยุโรป · ยังไม่ใช่รายชื่อทางการ (ประกาศราว 1 ชม. ก่อนเตะ)",
-  "updatedAt": "2026-12-09T12:20:00Z",
+  "note": "ใช้ XI ของ The Hard Tackle (9 ธ.ค.) · Africa Soccer ตรงกันว่า Kostoulas จะได้ลงแทน Rutter และ Minteh กับ Hinshelwood จะได้ลงด้วย · อัปเดต 10 ธ.ค. 07:15: ใน presser Hürzeler ยืนยันว่า Dunk ไม่พร้อม และบอกว่า Kostoulas 'มีโอกาส' ลงตัวจริง ส่วนจำนวนคนที่จะ rotate จะตัดสินใจวันแข่ง · Costinha ติดใบเหลืองอีกใบเดียวจะโดนแบนในยุโรป · ยังไม่ใช่รายชื่อทางการ (ประกาศราว 1 ชม. ก่อนเตะ)",
+  "updatedAt": "2026-12-10T00:20:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
