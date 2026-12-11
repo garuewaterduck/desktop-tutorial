@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "fixtures": {
   "next": {
-   "date": "11 ธ.ค.",
-   "comp": "คอนเฟอเรนซ์ลีก",
-   "opp": "โมนาโก",
+   "date": "13 ธ.ค.",
+   "comp": "พรีเมียร์ลีก",
+   "opp": "เอฟเวอร์ตัน",
    "venue": "เหย้า · Amex"
   },
   "later": [
    {
-    "date": "13 ธ.ค.",
-    "comp": "พรีเมียร์ลีก",
-    "opp": "เอฟเวอร์ตัน",
-    "venue": "เหย้า"
+    "date": "18 ธ.ค.",
+    "comp": "คอนเฟอเรนซ์ลีก",
+    "opp": "พานาธิไนกอส",
+    "venue": "เยือน"
    },
    {
     "date": "20 ธ.ค.",
@@ -22,15 +22,6 @@
    }
   ],
   "form": [
-   {
-    "r": "L",
-    "home": "HUL",
-    "away": "BHA",
-    "hs": 2,
-    "as": 0,
-    "comp": "PL",
-    "date": "22 พ.ย."
-   },
    {
     "r": "W",
     "home": "BHA",
@@ -74,17 +65,20 @@
     "date": "6 ธ.ค.",
     "id": "2494138",
     "iso": "2026-12-05T17:30:00Z"
+   },
+   {
+    "r": "D",
+    "home": "BHA",
+    "away": "MON",
+    "hs": 2,
+    "as": 2,
+    "comp": "UECL",
+    "date": "11 ธ.ค.",
+    "id": "2594704",
+    "iso": "2026-12-10T20:00:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "BHA",
-    "away": "MON",
-    "comp": "UECL",
-    "date": "11 ธ.ค.",
-    "kick": "03:00",
-    "venue": "Amex"
-   },
    {
     "home": "BHA",
     "away": "EVE",
@@ -92,6 +86,14 @@
     "date": "13 ธ.ค.",
     "kick": "21:00",
     "venue": "Amex"
+   },
+   {
+    "home": "PAO",
+    "away": "BHA",
+    "comp": "UECL",
+    "date": "18 ธ.ค.",
+    "kick": "03:00",
+    "venue": "Olympic Stadium Athens"
    },
    {
     "home": "BHA",
@@ -104,6 +106,36 @@
   ]
  },
  "items": [
+  {
+   "id": "monaco-2-2",
+   "date": "2026-12-11",
+   "level": "major",
+   "cat": "result",
+   "headline": "Brighton 2-2 Monaco: นำ 2-0 แต่โดน Diop ยิง 2 ลูกใน 2 นาที",
+   "summary": "Ibrahim Osman ยิงเปิดสกอร์นาทีที่ 6 (VAR ยืนยัน) และ Yasin Ayari ยิงเพิ่มเป็น 2-0 นาทีที่ 54 แต่ Edan Diop ตัวสำรองของ Monaco ยิง 2 ประตูในนาทีที่ 73 และ 75 ตีเสมอ Brighton ยังไม่แพ้ใน league phase แต่พลาดโอกาสขึ้นจ่าฝูง ส่วน Monaco ยังนำเป็นอันดับ 1 (บางรายงานบอกว่า Brighton ร่วงลงไปอันดับ 5)",
+   "angle": "นำ 2-0 แต่หลุดใน 2 นาที — ชวนแฟนคุยว่าการเปลี่ยนตัวนาทีที่ 63 (Vušković, Groß ออก) มีผลไหม",
+   "source": "Sky Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-monaco/7968695248985828232",
+   "more": [
+    {
+     "label": "Yahoo Sports (match report)",
+     "url": "https://sports.yahoo.com/soccer/articles/match-report-brighton-2-2-221400749.html"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.co.uk/football/match/_/gameId/401915732"
+    }
+   ],
+   "searchTerm": "Brighton 2-2 Monaco",
+   "teams": [
+    "BHA",
+    "MON"
+   ],
+   "image": "img/ev_mon.jpg",
+   "imageKind": "wide"
+  },
   {
    "id": "hurzeler-presser-monaco",
    "date": "2026-12-10",
@@ -1008,27 +1040,6 @@
    "imageKind": "wide"
   },
   {
-   "id": "rail-closures",
-   "date": "2026-11-27",
-   "level": "medium",
-   "cat": "fans",
-   "headline": "แฟนที่ไป Amex วันนี้ระวัง: Brighton Main Line ปิดซ่อมวันอาทิตย์",
-   "summary": "งานซ่อมทางปิด Brighton Main Line วันที่ 29 พ.ย. ซ้ำเติมปัญหาการเดินทางไป Amex ที่เพิ่งเกิดขึ้น แฟนที่จะไปเกม Newcastle ควรเช็กตารางรถก่อนออกเดินทาง",
-   "angle": "ข่าวบริการแฟนบอล เหมาะทำโพสต์สั้น",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brighton-fans-face-double-travel-headache-after-amex-journey-chaos-and-sunday-rail-closures-9377216",
-   "more": [],
-   "searchTerm": "Amex travel rail",
-   "teams": [
-    "BHA",
-    "NEW"
-   ],
-   "image": "img/t_BHA_2.jpg",
-   "imageKind": "wide"
-  },
-  {
    "id": "craiova-4-0",
    "date": "2026-11-26",
    "level": "major",
@@ -1129,94 +1140,21 @@
  "lineup": {
   "match": {
    "home": "BHA",
-   "away": "MON",
-   "comp": "UECL",
-   "date": "11 ธ.ค.",
-   "kick": "03:00",
-   "iso": "2026-12-10T20:00:00Z",
+   "away": "EVE",
+   "comp": "PL",
+   "date": "13 ธ.ค.",
+   "kick": "21:00",
+   "iso": "2026-12-13T14:00:00Z",
    "venue": "Amex"
   },
   "status": "predicted",
-  "formation": "4-2-3-1",
-  "rows": [
-   1,
-   4,
-   2,
-   3,
-   1
-  ],
-  "source": "The Hard Tackle + Africa Soccer · presser Brighton (official)",
-  "url": "https://thehardtackle.com/round-up/2026/12/09/brighton-hove-albion-vs-as-monaco-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
-  "note": "ใช้ XI ของ The Hard Tackle (9 ธ.ค.) · Africa Soccer ตรงกันว่า Kostoulas จะได้ลงแทน Rutter และ Minteh กับ Hinshelwood จะได้ลงด้วย · อัปเดต 10 ธ.ค. 07:15: ใน presser Hürzeler ยืนยันว่า Dunk ไม่พร้อม และบอกว่า Kostoulas 'มีโอกาส' ลงตัวจริง ส่วนจำนวนคนที่จะ rotate จะตัดสินใจวันแข่ง · Costinha ติดใบเหลืองอีกใบเดียวจะโดนแบนในยุโรป · ยังไม่ใช่รายชื่อทางการ (ประกาศราว 1 ชม. ก่อนเตะ) · อัปเดต 10 ธ.ค. 19:15: preview อีกแหล่ง (Goal) คาด XI ชุดเดียวกันแต่ใช้ Gómez แทน Minteh ที่ปีกขวา ส่วน The False 9 คาดว่า Osman จะได้ลง (ต่างกันที่ฝั่งริม) · ตาราง league phase: Monaco 12 แต้ม, Brighton 10 แต้ม · Chema ติดแบนเกม Everton (13 ธ.ค.) แต่ลงเกมนี้ได้",
-  "updatedAt": "2026-12-10T12:15:00Z",
-  "players": [
-   {
-    "name": "Bart Verbruggen",
-    "short": "Verbruggen",
-    "pos": "GK",
-    "photo": "img/cut/bart-verbruggen.png"
-   },
-   {
-    "name": "Ferdi Kadıoğlu",
-    "short": "Kadıoğlu",
-    "pos": "RB",
-    "photo": "img/cut/ferdi-kadoglu.png"
-   },
-   {
-    "name": "Luka Vušković",
-    "short": "Vušković",
-    "pos": "CB",
-    "photo": "img/cut/luka-vuskovic.png"
-   },
-   {
-    "name": "Pascal Struijk",
-    "short": "Struijk",
-    "pos": "CB",
-    "photo": "img/cut/pascal-struijk.png"
-   },
-   {
-    "name": "Olivier Boscagli",
-    "short": "Boscagli",
-    "pos": "LB",
-    "photo": "img/cut/olivier-boscagli.png"
-   },
-   {
-    "name": "Chema Andrés",
-    "short": "Chema",
-    "pos": "DM",
-    "photo": "img/cut/chema-andres.png"
-   },
-   {
-    "name": "Pascal Groß",
-    "short": "Groß",
-    "pos": "DM",
-    "photo": "img/cut/pascal-gro.png"
-   },
-   {
-    "name": "Yankuba Minteh",
-    "short": "Minteh",
-    "pos": "RW",
-    "photo": "img/cut/yankuba-minteh.png"
-   },
-   {
-    "name": "Jack Hinshelwood",
-    "short": "Hinshelwood",
-    "pos": "AM",
-    "photo": "img/cut/jack-hinshelwood.png"
-   },
-   {
-    "name": "Maxim De Cuyper",
-    "short": "De Cuyper",
-    "pos": "LW",
-    "photo": "img/cut/maxim-de-cuyper.png"
-   },
-   {
-    "name": "Charalampos Kostoulas",
-    "short": "Kostoulas",
-    "pos": "ST",
-    "photo": "img/cut/charalampos-kostoulas.png"
-   }
-  ],
+  "formation": "",
+  "rows": [],
+  "source": "",
+  "url": "",
+  "note": "ยังไม่มี predicted XI สำหรับเกม Everton — จะอัปเดตเมื่อสื่อออก preview · Chema Andrés ติดแบนเกมนี้ (single source: Goal preview เกม Monaco)",
+  "updatedAt": "2026-12-11T00:20:00Z",
+  "players": [],
   "out": [
    {
     "name": "Lewis Dunk",
@@ -1245,6 +1183,10 @@
    {
     "name": "Zadok Yohanna",
     "reason": "เจ็บ"
+   },
+   {
+    "name": "Chema Andrés",
+    "reason": "ติดแบนเกม Everton"
    }
   ]
  },
@@ -1315,6 +1257,42 @@
    "goals": [],
    "reds": [],
    "source": "TheSportsDB + Sky Sports"
+  },
+  "2594704": {
+   "home": "BHA",
+   "away": "MON",
+   "hs": 2,
+   "as": 2,
+   "comp": "UECL",
+   "iso": "2026-12-10T20:00:00Z",
+   "goals": [
+    {
+     "min": "6",
+     "side": "H",
+     "player": "Osman",
+     "note": ""
+    },
+    {
+     "min": "54",
+     "side": "H",
+     "player": "Ayari",
+     "note": ""
+    },
+    {
+     "min": "73",
+     "side": "A",
+     "player": "Diop",
+     "note": ""
+    },
+    {
+     "min": "75",
+     "side": "A",
+     "player": "Diop",
+     "note": ""
+    }
+   ],
+   "reds": [],
+   "source": "TheSportsDB + Sky Sports / Yahoo (PA)"
   }
  }
 }
