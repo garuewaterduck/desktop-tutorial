@@ -107,6 +107,36 @@
  },
  "items": [
   {
+   "id": "hurzeler-monaco-reaction",
+   "date": "2026-12-11",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hürzeler ไม่พอใจหลังหลุดนำ 2-0: 'เป็นสิ่งที่เรายอมรับไม่ได้'",
+   "summary": "หลังเสมอ Monaco 2-2 Fabian Hürzeler บอกว่า Brighton 'โยนชัยชนะทิ้ง' หลังนำ 2-0 ที่ Amex และเรียกการเสียสองประตูในสองนาทีว่าเป็นสิ่งที่ทีมยอมรับไม่ได้ ทีมจะกลับมาเตรียมเกม Everton ในวันอาทิตย์",
+   "angle": "Hürzeler โกรธจริง — ชวนแฟนคุยว่าเกม Everton ต้องแก้อะไรก่อน: เกมรับช่วงท้าย หรือ finishing",
+   "source": "Goal / Sussex Express / beIN Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-makes-feelings-clear-after-brighton-throw-away-two-goal-lead-against-monaco-9499409",
+   "more": [
+    {
+     "label": "Goal",
+     "url": "https://www.goal.com/en-ae/news/fabian-hurzeler-brighton-collapse-edan-diop-monaco-draw-conference-league/blt6df0a249823c2f4d"
+    },
+    {
+     "label": "beIN Sports",
+     "url": "https://www.beinsports.com/en-au/football/uefa-conference-league/articles/brighton-threw-the-win-away-against-monaco-laments-hurzeler-2026-12-10"
+    }
+   ],
+   "searchTerm": "Hurzeler Monaco reaction",
+   "teams": [
+    "BHA",
+    "MON"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "monaco-2-2",
    "date": "2026-12-11",
    "level": "major",
@@ -1018,28 +1048,6 @@
    "imageKind": "player"
   },
   {
-   "id": "ecl-path",
-   "date": "2026-11-27",
-   "level": "medium",
-   "cat": "europe",
-   "headline": "เส้นทาง Conference League: ต้องเก็บอีก 6 แต้มถึงจะการันตี Round of 16",
-   "summary": "หลังชนะ Craiova Brighton ยังต้องเก็บอีก 6 แต้มเพื่อการันตีที่ใน Round of 16 สองนัดถัดไปคือเปิดบ้านรับ Monaco จ่าฝูงวันที่ 10 ธ.ค. และไปเยือน Panathinaikos วันที่ 17 ธ.ค.",
-   "angle": "อธิบาย league phase table ให้แฟนเข้าใจง่าย ๆ",
-   "source": "Sussex Express / Sussex World",
-   "author": "Sussex World Brighton desk",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/brightons-conference-league-qualification-path-explained-how-many-points-are-needed-after-craiova-win-9377952",
-   "more": [],
-   "searchTerm": "Conference League table",
-   "teams": [
-    "BHA",
-    "MON",
-    "PAO"
-   ],
-   "image": "img/t_MON_1.jpg",
-   "imageKind": "wide"
-  },
-  {
    "id": "craiova-4-0",
    "date": "2026-11-26",
    "level": "major",
@@ -1152,8 +1160,8 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกม Everton — จะอัปเดตเมื่อสื่อออก preview · Chema Andrés ติดแบนเกมนี้ (single source: Goal preview เกม Monaco)",
-  "updatedAt": "2026-12-11T00:20:00Z",
+  "note": "ยังไม่มี predicted XI สำหรับเกม Everton (13 ธ.ค. 21:00) · เช็กล่าสุด 11 ธ.ค. 19:15: Yahoo Sports รายงานว่าไม่มีคนเจ็บใหม่จากเกม Monaco และ Dunk ใกล้หายแล้วแต่ยังไม่พร้อมเกมนี้ · Chema Andrés ติดแบนเกมนี้ (single source: Goal)",
+  "updatedAt": "2026-12-11T12:15:00Z",
   "players": [],
   "out": [
    {
