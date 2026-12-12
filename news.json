@@ -107,6 +107,36 @@
  },
  "items": [
   {
+   "id": "hurzeler-presser-everton",
+   "date": "2026-12-12",
+   "level": "medium",
+   "cat": "press",
+   "headline": "แถลงข่าวก่อนเกม Everton: Dunk ยังไม่พร้อม — ไม่มีคนเจ็บใหม่จากเกม Monaco",
+   "summary": "Fabian Hürzeler บอกว่า Lewis Dunk อาการดีขึ้นและใกล้กลับมาแล้ว แต่ยังไม่ฟิตพอสำหรับเกม Everton วันอาทิตย์ และไม่มีปัญหาเจ็บใหม่จากเกมเสมอ Monaco 2-2 ส่วน Chema Andrés ติดแบนจากใบเหลืองใบที่ 5 ในเกม Forest",
+   "angle": "ไม่มี Dunk และ Chema — ชวนแฟนเลือกคู่ double pivot ที่อยากเห็นเกม Everton",
+   "source": "Brighton & Hove Albion (official)",
+   "author": "",
+   "tier": 1,
+   "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-everton-press-conference",
+   "more": [
+    {
+     "label": "dave.sport",
+     "url": "https://dave.sport/news/lewis-dunk-not-ready-everton-hurzeler-brighton/"
+    },
+    {
+     "label": "The False 9",
+     "url": "https://thefalse9.com/2026/12/brighton-vs-everton-lineups-team-news-tarkowski-dunk-13-december.html"
+    }
+   ],
+   "searchTerm": "Hurzeler Everton press conference",
+   "teams": [
+    "BHA",
+    "EVE"
+   ],
+   "image": "img/p_dunk.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "hurzeler-monaco-reaction",
    "date": "2026-12-11",
    "level": "medium",
@@ -971,32 +1001,6 @@
    "imageKind": "wide"
   },
   {
-   "id": "minteh-liverpool-dream",
-   "date": "2026-11-28",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "Minteh: ไป Liverpool คือ 'ความฝัน' แต่ตอนนี้โฟกัสที่ Brighton",
-   "summary": "Yankuba Minteh ให้สัมภาษณ์ว่าการได้เล่นให้ Liverpool จะเป็น 'dream come true' และไม่ปิดประตูอนาคต แต่ยืนยันว่าตอนนี้โฟกัสอยู่กับ Brighton (รายงานโดย The Argus ผ่าน LiveScore). ช่วงซัมเมอร์ Brighton ปฏิเสธข้อเสนอจาก Liverpool มาแล้ว 2 ครั้ง (ราว £50m และ £60m) และ Hürzeler เคยพูดว่าเขา 'อาจได้ทำตามความฝันในตลาดรอบหน้า' ยังไม่มีรายงานข้อเสนอใหม่สำหรับเดือนมกราคม",
-   "angle": "ถามแฟน: ถ้า Liverpool กลับมาพร้อม £60m+ ในเดือนมกราคม Brighton ควรขาย Minteh ไหม?",
-   "source": "The Argus (via LiveScore)",
-   "author": "",
-   "tier": 2,
-   "url": "https://www.livescore.com/en/news/football/team/brighton/daily/saturday-brighton-daily-news-20261128/",
-   "more": [
-    {
-     "label": "This Is Anfield (ก.ย.)",
-     "url": "https://www.thisisanfield.com/2026/09/yankuba-minteh-liverpool-january-transfer-hurzeler/"
-    }
-   ],
-   "searchTerm": "Yankuba Minteh Liverpool",
-   "teams": [
-    "BHA",
-    "LIV"
-   ],
-   "image": "img/p_minteh.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "mitoma-newcastle",
    "date": "2026-11-27",
    "level": "major",
@@ -1156,13 +1160,86 @@
    "venue": "Amex"
   },
   "status": "predicted",
-  "formation": "",
-  "rows": [],
-  "source": "",
-  "url": "",
-  "note": "ยังไม่มี predicted XI ที่น่าเชื่อถือสำหรับเกม Everton (13 ธ.ค. 21:00) — WhoScored มี XI ให้แต่มี Van Hecke ซึ่งไม่อยู่ในทีมชุดนี้แล้ว จึงไม่ใช้ · สื่อส่วนใหญ่คาดแผน 4-2-3-1 · Football365 คาดว่า Ayari อาจถอยลงต่ำแทน Chema ที่ติดแบน (ยืนยันจากหลายแหล่ง) และ Hinshelwood ขยับเข้ากลาง · Dunk และ Yalcouyé ยังไม่หาย · เช็กล่าสุด 12 ธ.ค. 07:15",
-  "updatedAt": "2026-12-12T00:20:00Z",
-  "players": [],
+  "formation": "4-2-3-1",
+  "rows": [
+   1,
+   4,
+   2,
+   3,
+   1
+  ],
+  "source": "Yahoo Sports (FPL GW15 predicted lineups)",
+  "url": "https://sports.yahoo.com/fantasy/articles/fpl-gameweek-15-predicted-lineups-063102873.html",
+  "note": "ใช้ XI ของ Yahoo Sports (12 ธ.ค.) ซึ่งเป็นแหล่งเดียวที่ให้ XI ครบและตรงกับทีมชุดปัจจุบัน — สื่ออื่นตรงกันแค่แผน 4-2-3-1 · Football365 คาดว่า Ayari อาจถอยลงต่ำแทน Chema (ติดแบน) และ Hinshelwood ขยับเข้ากลาง ซึ่งต่างจาก XI นี้ · Wieffer เพิ่งกลับจากเจ็บข้อเท้า · Hürzeler ยืนยันใน presser ว่า Dunk ใกล้หายแต่ยังไม่พร้อม และไม่มีคนเจ็บใหม่จากเกม Monaco · ยังไม่ใช่รายชื่อทางการ",
+  "updatedAt": "2026-12-12T12:20:00Z",
+  "players": [
+   {
+    "name": "Bart Verbruggen",
+    "short": "Verbruggen",
+    "pos": "GK",
+    "photo": "img/cut/bart-verbruggen.png"
+   },
+   {
+    "name": "Costinha",
+    "short": "Costinha",
+    "pos": "RB",
+    "photo": "img/cut/costinha.png"
+   },
+   {
+    "name": "Luka Vušković",
+    "short": "Vušković",
+    "pos": "CB",
+    "photo": "img/cut/luka-vuskovic.png"
+   },
+   {
+    "name": "Pascal Struijk",
+    "short": "Struijk",
+    "pos": "CB",
+    "photo": "img/cut/pascal-struijk.png"
+   },
+   {
+    "name": "Ferdi Kadıoğlu",
+    "short": "Kadıoğlu",
+    "pos": "LB",
+    "photo": "img/cut/ferdi-kadoglu.png"
+   },
+   {
+    "name": "Mats Wieffer",
+    "short": "Wieffer",
+    "pos": "DM",
+    "photo": "img/cut/mats-wieffer.png"
+   },
+   {
+    "name": "Pascal Groß",
+    "short": "Groß",
+    "pos": "DM",
+    "photo": "img/cut/pascal-gro.png"
+   },
+   {
+    "name": "Diego Gómez",
+    "short": "Gómez",
+    "pos": "RW",
+    "photo": "img/cut/diego-gomez.png"
+   },
+   {
+    "name": "Yasin Ayari",
+    "short": "Ayari",
+    "pos": "AM",
+    "photo": "img/cut/yasin-ayari.png"
+   },
+   {
+    "name": "Maxim De Cuyper",
+    "short": "De Cuyper",
+    "pos": "LW",
+    "photo": "img/cut/maxim-de-cuyper.png"
+   },
+   {
+    "name": "Charalampos Kostoulas",
+    "short": "Kostoulas",
+    "pos": "ST",
+    "photo": "img/cut/charalampos-kostoulas.png"
+   }
+  ],
   "out": [
    {
     "name": "Lewis Dunk",
