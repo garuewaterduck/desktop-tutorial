@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "fixtures": {
   "next": {
    "date": "13 ธ.ค.",
@@ -85,7 +85,8 @@
     "comp": "PL",
     "date": "13 ธ.ค.",
     "kick": "21:00",
-    "venue": "Amex"
+    "venue": "Amex",
+    "note": "วันนี้"
    },
    {
     "home": "PAO",
@@ -1170,8 +1171,8 @@
   ],
   "source": "Yahoo Sports (FPL GW15 predicted lineups)",
   "url": "https://sports.yahoo.com/fantasy/articles/fpl-gameweek-15-predicted-lineups-063102873.html",
-  "note": "ใช้ XI ของ Yahoo Sports (12 ธ.ค.) ซึ่งเป็นแหล่งเดียวที่ให้ XI ครบและตรงกับทีมชุดปัจจุบัน — สื่ออื่นตรงกันแค่แผน 4-2-3-1 · Football365 คาดว่า Ayari อาจถอยลงต่ำแทน Chema (ติดแบน) และ Hinshelwood ขยับเข้ากลาง ซึ่งต่างจาก XI นี้ · Wieffer เพิ่งกลับจากเจ็บข้อเท้า · Hürzeler ยืนยันใน presser ว่า Dunk ใกล้หายแต่ยังไม่พร้อม และไม่มีคนเจ็บใหม่จากเกม Monaco · ยังไม่ใช่รายชื่อทางการ",
-  "updatedAt": "2026-12-12T12:20:00Z",
+  "note": "ใช้ XI ของ Yahoo Sports (12 ธ.ค.) ซึ่งเป็นแหล่งเดียวที่ให้ XI ครบและตรงกับทีมชุดปัจจุบัน — สื่ออื่นตรงกันแค่แผน 4-2-3-1 · Football365 คาดว่า Ayari อาจถอยลงต่ำแทน Chema (ติดแบน) และ Hinshelwood ขยับเข้ากลาง ซึ่งต่างจาก XI นี้ · Wieffer เพิ่งกลับจากเจ็บข้อเท้า · Hürzeler ยืนยันใน presser ว่า Dunk ใกล้หายแต่ยังไม่พร้อม และไม่มีคนเจ็บใหม่จากเกม Monaco · ยังไม่ใช่รายชื่อทางการ · อัปเดต 13 ธ.ค. 07:15: preview ล่าสุดส่วนใหญ่ตรงกันว่า Kostoulas หน้าเป้าในแผน 4-2-3-1 แต่ต่างกันที่แดนกลาง: Racing Post ให้ Hinshelwood ลงตัวจริงโดยมี Wieffer กับ Rutter เป็นตัวสำรอง ส่วน Fantasy Football Pundit ให้ Rutter ตัวจริง · Tzimas ยังเป็น doubt",
+  "updatedAt": "2026-12-13T00:20:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
