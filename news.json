@@ -107,6 +107,36 @@
  },
  "items": [
   {
+   "id": "hurzeler-everton-reaction",
+   "date": "2026-12-14",
+   "level": "medium",
+   "cat": "press",
+   "headline": "'Finally!' — Hürzeler ได้ชัยชนะ Premier League ในเดือนธันวาคมครั้งแรก",
+   "summary": "หลังชนะ Everton 2-1 Fabian Hürzeler ดีใจที่ได้ปิดคำถามเรื่องไม่เคยชนะในลีกช่วงเดือนธันวาคม เขาชมเกม 70 นาทีแรก บอกว่าทีมทำประตูได้จากจังหวะที่ไม่มีอะไร และหลังจากนั้นต้องอดทนรับแรงกดดัน ซึ่งทีมรับมือได้ดี แม้ยอมรับว่าช่วงท้ายพลังงานลดลงไปบ้าง",
+   "angle": "สถิติ December ถูกทำลายแล้ว — ชวนแฟนทายว่าช่วง festive จะเก็บได้กี่แต้ม",
+   "source": "Yahoo Sports / DAZN",
+   "author": "",
+   "tier": 2,
+   "url": "https://sports.yahoo.com/soccer/articles/finally-hurzeler-delighted-put-brighton-184600996.html",
+   "more": [
+    {
+     "label": "DAZN",
+     "url": "https://www.dazn.com/en-CA/news/soccer/brighton-fabian-hurzeler-praises-his-side-everton-win-premier-league/1ewoaecs546ec1uq14wh8d7kpd"
+    },
+    {
+     "label": "Africa Soccer",
+     "url": "https://africasoccer.com/hurzeler-praises-brightons-control-after-victory-over-everton"
+    }
+   ],
+   "searchTerm": "Hurzeler Everton reaction",
+   "teams": [
+    "BHA",
+    "EVE"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "everton-2-1",
    "date": "2026-12-14",
    "level": "major",
@@ -886,32 +916,6 @@
    "imageKind": "team"
   },
   {
-   "id": "bournemouth-preview",
-   "date": "2026-11-30",
-   "level": "medium",
-   "cat": "injury",
-   "headline": "พรีวิว Bournemouth vs Brighton: เจ้าบ้านขาด Kluivert (แบน) และ Araújo (เจ็บ)",
-   "summary": "Bournemouth จะพบ Brighton ที่ Vitality Stadium คืนวันพุธ 2 ธ.ค. (03:15 เวลาไทย) ตาม preview ของ Statz.ai และ FantasyFootballHub เจ้าบ้านขาด Justin Kluivert ที่ติดแบน และ Julián Araújo ที่เจ็บต้นขา ส่วนทีมคาดว่าจะลง 4-2-3-1 นำโดย Evanilson ในแนวรุก",
-   "angle": "Brighton แพ้ 2 นัดติดในลีก — เกม Bournemouth คือเกมต้องเก็บแต้ม ชวนแฟนทายสกอร์",
-   "source": "Statz.ai / FantasyFootballHub",
-   "author": "",
-   "tier": 3,
-   "url": "https://statz.ai/news/19722083-bmouth-vs-brighton-predictions-betting-tips",
-   "more": [
-    {
-     "label": "FantasyFootballHub",
-     "url": "https://www.fantasyfootballhub.co.uk/predicted-lineups"
-    }
-   ],
-   "searchTerm": "Bournemouth vs Brighton preview team news",
-   "teams": [
-    "BOU",
-    "BHA"
-   ],
-   "image": "img/t_BOU_1.jpg",
-   "imageKind": "team"
-  },
-  {
    "id": "newcastle-0-1",
    "date": "2026-11-29",
    "level": "major",
@@ -1160,8 +1164,8 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Panathinaikos — จะอัปเดตเมื่อสื่อออก preview · Chema Andrés พ้นโทษแบน (แบนเฉพาะเกม Everton)",
-  "updatedAt": "2026-12-14T00:20:00Z",
+  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Panathinaikos (18 ธ.ค. 03:00) · เช็กล่าสุด 14 ธ.ค. 19:15 · ยังไม่มีรายงานเจ็บใหม่หลังเกม Everton",
+  "updatedAt": "2026-12-14T12:15:00Z",
   "players": [],
   "out": [
    {
