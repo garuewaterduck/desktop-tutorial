@@ -1,38 +1,27 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "fixtures": {
   "next": {
-   "date": "13 ธ.ค.",
-   "comp": "พรีเมียร์ลีก",
-   "opp": "เอฟเวอร์ตัน",
-   "venue": "เหย้า · Amex"
+   "date": "18 ธ.ค.",
+   "comp": "คอนเฟอเรนซ์ลีก",
+   "opp": "พานาธิไนกอส",
+   "venue": "เยือน · Olympic Stadium Athens"
   },
   "later": [
-   {
-    "date": "18 ธ.ค.",
-    "comp": "คอนเฟอเรนซ์ลีก",
-    "opp": "พานาธิไนกอส",
-    "venue": "เยือน"
-   },
    {
     "date": "20 ธ.ค.",
     "comp": "พรีเมียร์ลีก",
     "opp": "อิปสวิช ทาวน์",
     "venue": "เหย้า"
+   },
+   {
+    "date": "26 ธ.ค.",
+    "comp": "พรีเมียร์ลีก",
+    "opp": "ฟูแล่ม",
+    "venue": "เยือน"
    }
   ],
   "form": [
-   {
-    "r": "W",
-    "home": "BHA",
-    "away": "CRA",
-    "hs": 4,
-    "as": 0,
-    "comp": "UECL",
-    "date": "27 พ.ย.",
-    "id": "2594705",
-    "iso": "2026-11-26T17:45:00Z"
-   },
    {
     "r": "L",
     "home": "BHA",
@@ -76,18 +65,20 @@
     "date": "11 ธ.ค.",
     "id": "2594704",
     "iso": "2026-12-10T20:00:00Z"
+   },
+   {
+    "r": "W",
+    "home": "BHA",
+    "away": "EVE",
+    "hs": 2,
+    "as": 1,
+    "comp": "PL",
+    "date": "13 ธ.ค.",
+    "id": "2494144",
+    "iso": "2026-12-13T14:00:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "BHA",
-    "away": "EVE",
-    "comp": "PL",
-    "date": "13 ธ.ค.",
-    "kick": "21:00",
-    "venue": "Amex",
-    "note": "วันนี้"
-   },
    {
     "home": "PAO",
     "away": "BHA",
@@ -103,10 +94,44 @@
     "date": "20 ธ.ค.",
     "kick": "21:00",
     "venue": "Amex"
+   },
+   {
+    "home": "FUL",
+    "away": "BHA",
+    "comp": "PL",
+    "date": "26 ธ.ค.",
+    "kick": "22:00",
+    "venue": "Craven Cottage"
    }
   ]
  },
  "items": [
+  {
+   "id": "everton-2-1",
+   "date": "2026-12-14",
+   "level": "major",
+   "cat": "result",
+   "headline": "Brighton 2-1 Everton: Groß–Kostoulas ยิงจบสถิติไม่ชนะ ขึ้นอันดับ 3",
+   "summary": "Pascal Groß ยิงเปิดสกอร์นาทีที่ 21 หลังจากประตูของ Jack Hinshelwood ถูก VAR ยกเลิกในนาทีที่ 18 และ Charalampos Kostoulas ยิงเพิ่มเป็น 2-0 นาทีที่ 61 ก่อนที่ Tyler Dibling จะยิงตีไข่แตกให้ Everton นาทีที่ 72 ชัยชนะนี้จบสถิติไม่ชนะและยิงไม่ได้ในลีก และพา Brighton ขึ้นอันดับ 3 ของตาราง",
+   "angle": "Kostoulas ยิงประตูแรกในลีกให้ทีมในรอบ 5 นัด — ชวนแฟนโหวตว่าเขาควรเป็นตัวจริงประจำไหม",
+   "source": "Sky Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-everton/6340859074955926232",
+   "more": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/soccer/report/_/gameId/401878745"
+    }
+   ],
+   "searchTerm": "Brighton 2-1 Everton",
+   "teams": [
+    "BHA",
+    "EVE"
+   ],
+   "image": "img/ev_eve.jpg",
+   "imageKind": "wide"
+  },
   {
    "id": "hurzeler-presser-everton",
    "date": "2026-12-12",
@@ -972,36 +997,6 @@
    "imageKind": "player"
   },
   {
-   "id": "newcastle-preview",
-   "date": "2026-11-29",
-   "level": "medium",
-   "cat": "injury",
-   "headline": "ก่อนเกม Newcastle: Costinha ติดแบน Brighton ต้องหา right-back ใหม่",
-   "summary": "Preview ของ Sports Mole และ The False 9 ระบุว่า João Costinha ติดแบนจาก red card ที่ Hull ส่วน Stefanos Tzimas, Evan Ferguson, Kaoru Mitoma, Malick Yalcouyé และ Zadok Yohanna ยังเจ็บ และ Matt O'Riley เป็นตัวน่าสงสัยจากอาการข้อเท้า สถานะของ Jaouen Hadjam รายงานไม่ตรงกัน แต่ก่อนหน้านี้ Fabian Hürzeler บอกว่า \"ค่อนข้างมั่นใจ\" ว่าเขาจะพร้อม ตาม preview ทีมอยู่อันดับ 2 ของ Premier League ยิง 26 ประตูมากที่สุดในลีก เสียแค่ 9 ส่วน Newcastle อยู่อันดับ 13",
-   "angle": "ใครจะเล่น right-back แทน Costinha? ให้แฟนเดาตัวจริงก่อนเกมคืนนี้ 21:05",
-   "source": "Sports Mole / The False 9",
-   "author": "",
-   "tier": 3,
-   "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/preview/brighton-vs-newcastle-prediction-team-news-lineups_610048.html",
-   "more": [
-    {
-     "label": "The False 9",
-     "url": "https://thefalse9.com/2026/11/brighton-vs-newcastle-predicted-lineup-team-news-29-november.html"
-    },
-    {
-     "label": "We Are Brighton",
-     "url": "https://www.wearebrighton.com/matchday/match-preview-brighton-look-to-bounce-back-from-hull-assassination-against-newcastle/"
-    }
-   ],
-   "searchTerm": "Brighton Newcastle team news",
-   "teams": [
-    "BHA",
-    "NEW"
-   ],
-   "image": "img/ev_new.jpg",
-   "imageKind": "wide"
-  },
-  {
    "id": "mitoma-newcastle",
    "date": "2026-11-27",
    "level": "major",
@@ -1152,95 +1147,22 @@
  ],
  "lineup": {
   "match": {
-   "home": "BHA",
-   "away": "EVE",
-   "comp": "PL",
-   "date": "13 ธ.ค.",
-   "kick": "21:00",
-   "iso": "2026-12-13T14:00:00Z",
-   "venue": "Amex"
+   "home": "PAO",
+   "away": "BHA",
+   "comp": "UECL",
+   "date": "18 ธ.ค.",
+   "kick": "03:00",
+   "iso": "2026-12-17T20:00:00Z",
+   "venue": "Olympic Stadium Athens"
   },
   "status": "predicted",
-  "formation": "4-2-3-1",
-  "rows": [
-   1,
-   4,
-   2,
-   3,
-   1
-  ],
-  "source": "Yahoo Sports (FPL GW15) + FotMob",
-  "url": "https://sports.yahoo.com/fantasy/articles/fpl-gameweek-15-predicted-lineups-063102873.html",
-  "note": "ใช้ XI ของ Yahoo Sports (12 ธ.ค.) ซึ่งเป็นแหล่งเดียวที่ให้ XI ครบและตรงกับทีมชุดปัจจุบัน — สื่ออื่นตรงกันแค่แผน 4-2-3-1 · Football365 คาดว่า Ayari อาจถอยลงต่ำแทน Chema (ติดแบน) และ Hinshelwood ขยับเข้ากลาง ซึ่งต่างจาก XI นี้ · Wieffer เพิ่งกลับจากเจ็บข้อเท้า · Hürzeler ยืนยันใน presser ว่า Dunk ใกล้หายแต่ยังไม่พร้อม และไม่มีคนเจ็บใหม่จากเกม Monaco · ยังไม่ใช่รายชื่อทางการ · อัปเดต 13 ธ.ค. 07:15: preview ล่าสุดส่วนใหญ่ตรงกันว่า Kostoulas หน้าเป้าในแผน 4-2-3-1 แต่ต่างกันที่แดนกลาง: Racing Post ให้ Hinshelwood ลงตัวจริงโดยมี Wieffer กับ Rutter เป็นตัวสำรอง ส่วน Fantasy Football Pundit ให้ Rutter ตัวจริง · Tzimas ยังเป็น doubt · อัปเดต 13 ธ.ค. 19:15 (1 ชม. 45 นาทีก่อนเตะ): ยังไม่มีรายชื่อทางการ — FotMob คาดแนวรุก Gómez–Ayari–De Cuyper หลัง Kostoulas ตรงกับ XI นี้ · WhoScored คาดว่า Dunk อาจได้ลง แต่ขัดกับที่ Hürzeler บอกใน presser ว่ายังไม่พร้อม จึงไม่ใช้",
-  "updatedAt": "2026-12-13T12:15:00Z",
-  "players": [
-   {
-    "name": "Bart Verbruggen",
-    "short": "Verbruggen",
-    "pos": "GK",
-    "photo": "img/cut/bart-verbruggen.png"
-   },
-   {
-    "name": "Costinha",
-    "short": "Costinha",
-    "pos": "RB",
-    "photo": "img/cut/costinha.png"
-   },
-   {
-    "name": "Luka Vušković",
-    "short": "Vušković",
-    "pos": "CB",
-    "photo": "img/cut/luka-vuskovic.png"
-   },
-   {
-    "name": "Pascal Struijk",
-    "short": "Struijk",
-    "pos": "CB",
-    "photo": "img/cut/pascal-struijk.png"
-   },
-   {
-    "name": "Ferdi Kadıoğlu",
-    "short": "Kadıoğlu",
-    "pos": "LB",
-    "photo": "img/cut/ferdi-kadoglu.png"
-   },
-   {
-    "name": "Mats Wieffer",
-    "short": "Wieffer",
-    "pos": "DM",
-    "photo": "img/cut/mats-wieffer.png"
-   },
-   {
-    "name": "Pascal Groß",
-    "short": "Groß",
-    "pos": "DM",
-    "photo": "img/cut/pascal-gro.png"
-   },
-   {
-    "name": "Diego Gómez",
-    "short": "Gómez",
-    "pos": "RW",
-    "photo": "img/cut/diego-gomez.png"
-   },
-   {
-    "name": "Yasin Ayari",
-    "short": "Ayari",
-    "pos": "AM",
-    "photo": "img/cut/yasin-ayari.png"
-   },
-   {
-    "name": "Maxim De Cuyper",
-    "short": "De Cuyper",
-    "pos": "LW",
-    "photo": "img/cut/maxim-de-cuyper.png"
-   },
-   {
-    "name": "Charalampos Kostoulas",
-    "short": "Kostoulas",
-    "pos": "ST",
-    "photo": "img/cut/charalampos-kostoulas.png"
-   }
-  ],
+  "formation": "",
+  "rows": [],
+  "source": "",
+  "url": "",
+  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Panathinaikos — จะอัปเดตเมื่อสื่อออก preview · Chema Andrés พ้นโทษแบน (แบนเฉพาะเกม Everton)",
+  "updatedAt": "2026-12-14T00:20:00Z",
+  "players": [],
   "out": [
    {
     "name": "Lewis Dunk",
@@ -1269,10 +1191,6 @@
    {
     "name": "Zadok Yohanna",
     "reason": "เจ็บ"
-   },
-   {
-    "name": "Chema Andrés",
-    "reason": "ติดแบน (ถึง 20 ธ.ค.)"
    }
   ]
  },
@@ -1379,6 +1297,36 @@
    ],
    "reds": [],
    "source": "TheSportsDB + Sky Sports / Yahoo (PA)"
+  },
+  "2494144": {
+   "home": "BHA",
+   "away": "EVE",
+   "hs": 2,
+   "as": 1,
+   "comp": "PL",
+   "iso": "2026-12-13T14:00:00Z",
+   "goals": [
+    {
+     "min": "21",
+     "side": "H",
+     "player": "Groß",
+     "note": ""
+    },
+    {
+     "min": "61",
+     "side": "H",
+     "player": "Kostoulas",
+     "note": ""
+    },
+    {
+     "min": "72",
+     "side": "A",
+     "player": "Dibling",
+     "note": ""
+    }
+   ],
+   "reds": [],
+   "source": "TheSportsDB + Sky Sports / ESPN"
   }
  }
 }
