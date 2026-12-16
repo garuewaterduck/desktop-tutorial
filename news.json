@@ -1170,13 +1170,86 @@
    "venue": "Olympic Stadium Athens"
   },
   "status": "predicted",
-  "formation": "",
-  "rows": [],
-  "source": "",
-  "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Panathinaikos (18 ธ.ค. 03:00) · UEFA: Brighton อันดับ 5 ของ league phase มี 11 แต้ม ส่วน Panathinaikos อันดับ 11 มี 9 แต้ม · MightyTips บอกว่าแค่เสมอก็ผ่านเข้ารอบ knockout อัตโนมัติ (single source) และคาดว่าจะ rotate หลายตำแหน่ง โดย Chema, Osman และ Ayari มีลุ้นตัวจริง · เช็กล่าสุด 16 ธ.ค. 07:15",
-  "updatedAt": "2026-12-16T00:15:00Z",
-  "players": [],
+  "formation": "4-2-3-1",
+  "rows": [
+   1,
+   4,
+   2,
+   3,
+   1
+  ],
+  "source": "preview (The False 9 / Khelnow)",
+  "url": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html",
+  "note": "ใช้ XI จาก preview ที่ให้รายชื่อครบ (16 ธ.ค.) · ทุกแหล่งตรงกันว่าใช้แผน 4-2-3-1 และ Kostoulas ยืนหน้าเป้า แต่อีก preview (Football Ground Guide) คาดว่า Struijk, De Cuyper และ Gómez จะได้ลงแทน · Wieffer และ Minteh ไม่อยู่ในรายชื่อนักเตะ UEFA ของ Brighton จึงลงเกมนี้ไม่ได้ · Dunk ยังเป็น doubt (Hürzeler บอกว่าใกล้ฟิต) · ถ้าชนะจะได้ 14 แต้ม การันตี top 8 เข้ารอบ 16 ทีมโดยตรง · ยังไม่ใช่รายชื่อทางการ",
+  "updatedAt": "2026-12-16T12:20:00Z",
+  "players": [
+   {
+    "name": "Bart Verbruggen",
+    "short": "Verbruggen",
+    "pos": "GK",
+    "photo": "img/cut/bart-verbruggen.png"
+   },
+   {
+    "name": "Ferdi Kadıoğlu",
+    "short": "Kadıoğlu",
+    "pos": "RB",
+    "photo": "img/cut/ferdi-kadoglu.png"
+   },
+   {
+    "name": "Luka Vušković",
+    "short": "Vušković",
+    "pos": "CB",
+    "photo": "img/cut/luka-vuskovic.png"
+   },
+   {
+    "name": "Michael Svoboda",
+    "short": "Svoboda",
+    "pos": "CB",
+    "photo": "img/cut/michael-svoboda.png"
+   },
+   {
+    "name": "Olivier Boscagli",
+    "short": "Boscagli",
+    "pos": "LB",
+    "photo": "img/cut/olivier-boscagli.png"
+   },
+   {
+    "name": "Pascal Groß",
+    "short": "Groß",
+    "pos": "DM",
+    "photo": "img/cut/pascal-gro.png"
+   },
+   {
+    "name": "Chema Andrés",
+    "short": "Chema",
+    "pos": "DM",
+    "photo": "img/cut/chema-andres.png"
+   },
+   {
+    "name": "Ibrahim Osman",
+    "short": "Osman",
+    "pos": "RW",
+    "photo": "img/cut/ibrahim-osman.png"
+   },
+   {
+    "name": "Yasin Ayari",
+    "short": "Ayari",
+    "pos": "AM",
+    "photo": "img/cut/yasin-ayari.png"
+   },
+   {
+    "name": "Jack Hinshelwood",
+    "short": "Hinshelwood",
+    "pos": "LW",
+    "photo": "img/cut/jack-hinshelwood.png"
+   },
+   {
+    "name": "Charalampos Kostoulas",
+    "short": "Kostoulas",
+    "pos": "ST",
+    "photo": "img/cut/charalampos-kostoulas.png"
+   }
+  ],
   "out": [
    {
     "name": "Lewis Dunk",
