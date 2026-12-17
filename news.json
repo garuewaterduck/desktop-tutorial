@@ -112,13 +112,17 @@
    "level": "medium",
    "cat": "press",
    "headline": "แถลงข่าวก่อนเกม Panathinaikos: Hürzeler เตือนอย่าเพิ่งพูดถึงแชมป์ — Dunk ยังไม่ไปเอเธนส์",
-   "summary": "Fabian Hürzeler แถลงข่าวที่ Athens ก่อนเกม Conference League นัดสุดท้ายของ league phase เตือนว่ายังไม่ควรพูดถึงแชมป์ และมองว่า Panathinaikos ในบรรยากาศเหย้าเป็นบททดสอบหนัก Lewis Dunk ยังไม่พร้อมเกมนี้ โดย Beloud รายงานว่า rehab อาการ hip flexor สะดุด แต่ Hürzeler บอกว่าน่าจะหายไม่นาน (รายละเอียดเรื่อง setback มาจากแหล่งเดียว)",
+   "summary": "Fabian Hürzeler แถลงข่าวที่ Athens ก่อนเกม Conference League นัดสุดท้ายของ league phase เตือนว่ายังไม่ควรพูดถึงแชมป์ และมองว่า Panathinaikos ในบรรยากาศเหย้าเป็นบททดสอบหนัก Hürzeler ยืนยันว่า Lewis Dunk เจ็บ hip ซ้ำระหว่าง rehab แต่น่าจะหายไม่นาน ทำให้ยังไม่แน่ว่าจะทันเกม Ipswich วันอาทิตย์",
    "angle": "ชนะ = การันตี top 8 — ชวนแฟนทายผลเกมเยือน Athens คืนนี้",
    "source": "Brighton & Hove Albion (official)",
    "author": "",
    "tier": 1,
    "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-panathinaikos-press-conference",
    "more": [
+    {
+     "label": "Sussex Express",
+     "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-confirms-re-injury-blow-for-brighton-star-ahead-of-panathinaikos-and-ipswich-9511703"
+    },
     {
      "label": "Premier League",
      "url": "https://www.premierleague.com/en/news/4796942/every-word-from-fabian-hurzelers-pre-panathinaikos-press-conference"
@@ -1184,8 +1188,8 @@
   ],
   "source": "preview (The False 9 / Khelnow)",
   "url": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html",
-  "note": "ใช้ XI จาก preview ที่ให้รายชื่อครบ (16 ธ.ค.) · ทุกแหล่งตรงกันว่าใช้แผน 4-2-3-1 และ Kostoulas ยืนหน้าเป้า แต่อีก preview (Football Ground Guide) คาดว่า Struijk, De Cuyper และ Gómez จะได้ลงแทน · Wieffer และ Minteh ไม่อยู่ในรายชื่อนักเตะ UEFA ของ Brighton จึงลงเกมนี้ไม่ได้ · Dunk ยังเป็น doubt (Hürzeler บอกว่าใกล้ฟิต) · ถ้าชนะจะได้ 14 แต้ม การันตี top 8 เข้ารอบ 16 ทีมโดยตรง · ยังไม่ใช่รายชื่อทางการ · อัปเดต 17 ธ.ค. 07:15: Hürzeler แถลงข่าวที่ Athens แล้ว ยืนยันว่า Dunk ไม่พร้อม (Beloud รายงานว่า rehab สะดุด แต่เป็นแหล่งเดียว)",
-  "updatedAt": "2026-12-17T00:20:00Z",
+  "note": "ใช้ XI จาก preview ที่ให้รายชื่อครบ (16 ธ.ค.) · ทุกแหล่งตรงกันว่าใช้แผน 4-2-3-1 และ Kostoulas ยืนหน้าเป้า แต่อีก preview (Football Ground Guide) คาดว่า Struijk, De Cuyper และ Gómez จะได้ลงแทน · Wieffer และ Minteh ไม่อยู่ในรายชื่อนักเตะ UEFA ของ Brighton จึงลงเกมนี้ไม่ได้ · Dunk ยังเป็น doubt (Hürzeler บอกว่าใกล้ฟิต) · ถ้าชนะจะได้ 14 แต้ม การันตี top 8 เข้ารอบ 16 ทีมโดยตรง · ยังไม่ใช่รายชื่อทางการ · อัปเดต 17 ธ.ค. 07:15: Hürzeler แถลงข่าวที่ Athens แล้ว ยืนยันว่า Dunk ไม่พร้อม — Sussex Express ยืนยันว่า Hürzeler บอกว่า Dunk เจ็บซ้ำระหว่าง rehab และยังไม่แน่ว่าจะทันเกม Ipswich · เช็กล่าสุด 17 ธ.ค. 19:15 ยังไม่มีรายชื่อทางการ",
+  "updatedAt": "2026-12-17T12:15:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
@@ -1257,7 +1261,7 @@
   "out": [
    {
     "name": "Lewis Dunk",
-    "reason": "เจ็บ hip flexor (มีรายงานว่า rehab สะดุด)"
+    "reason": "เจ็บ hip ซ้ำระหว่าง rehab"
    },
    {
     "name": "Matt O'Riley",
