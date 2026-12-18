@@ -1,38 +1,27 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "fixtures": {
   "next": {
-   "date": "18 ธ.ค.",
-   "comp": "คอนเฟอเรนซ์ลีก",
-   "opp": "พานาธิไนกอส",
-   "venue": "เยือน · Olympic Stadium Athens"
+   "date": "20 ธ.ค.",
+   "comp": "พรีเมียร์ลีก",
+   "opp": "อิปสวิช ทาวน์",
+   "venue": "เหย้า · Amex"
   },
   "later": [
-   {
-    "date": "20 ธ.ค.",
-    "comp": "พรีเมียร์ลีก",
-    "opp": "อิปสวิช ทาวน์",
-    "venue": "เหย้า"
-   },
    {
     "date": "26 ธ.ค.",
     "comp": "พรีเมียร์ลีก",
     "opp": "ฟูแล่ม",
     "venue": "เยือน"
+   },
+   {
+    "date": "30 ธ.ค.",
+    "comp": "พรีเมียร์ลีก",
+    "opp": "ท็อตแนม ฮ็อตสเปอร์",
+    "venue": "เยือน"
    }
   ],
   "form": [
-   {
-    "r": "L",
-    "home": "BHA",
-    "away": "NEW",
-    "hs": 0,
-    "as": 1,
-    "comp": "PL",
-    "date": "29 พ.ย.",
-    "id": "2494114",
-    "iso": "2026-11-29T14:05:00Z"
-   },
    {
     "r": "D",
     "home": "BOU",
@@ -76,17 +65,20 @@
     "date": "13 ธ.ค.",
     "id": "2494144",
     "iso": "2026-12-13T14:00:00Z"
+   },
+   {
+    "r": "D",
+    "home": "PAO",
+    "away": "BHA",
+    "hs": 1,
+    "as": 1,
+    "comp": "UECL",
+    "date": "18 ธ.ค.",
+    "id": "2594755",
+    "iso": "2026-12-17T20:00:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "PAO",
-    "away": "BHA",
-    "comp": "UECL",
-    "date": "18 ธ.ค.",
-    "kick": "03:00",
-    "venue": "Olympic Stadium Athens"
-   },
    {
     "home": "BHA",
     "away": "IPS",
@@ -102,10 +94,52 @@
     "date": "26 ธ.ค.",
     "kick": "22:00",
     "venue": "Craven Cottage"
+   },
+   {
+    "home": "TOT",
+    "away": "BHA",
+    "comp": "PL",
+    "date": "30 ธ.ค.",
+    "kick": "02:30",
+    "venue": "Tottenham Hotspur Stadium"
    }
   ]
  },
  "items": [
+  {
+   "id": "panathinaikos-1-1",
+   "date": "2026-12-18",
+   "level": "major",
+   "cat": "europe",
+   "headline": "Panathinaikos 1-1 Brighton: เสมอที่ Athens ผ่านเข้ารอบ 16 ทีม Conference League",
+   "summary": "Charalampos Kostoulas ยิงนำนาทีที่ 32 จากการเล่นบอลหนึ่งสองกับ Pascal Groß ก่อนที่ Facundo Pellistri จะตีเสมอให้ Panathinaikos หลังชั่วโมงแรกไม่นาน ช่วงท้าย Yasin Ayari ยิงประตูชัยได้แต่ VAR ยกเลิกเพราะดัน Brighton จบ league phase อันดับ 6 โดยไม่แพ้ใคร และผ่านเข้ารอบ 16 ทีมโดยตรง",
+   "angle": "ผ่านเข้ารอบ 16 ทีมโดยไม่แพ้! — ชวนแฟนเลือกทีมที่อยากเจอในรอบน็อกเอาต์",
+   "source": "TNT Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.tntsports.co.uk/football/uefa-conference-league/2026-2027/panathinaikos-brighton-hove-albion_mtc21879111/live-commentary.shtml",
+   "more": [
+    {
+     "label": "The42 (PA)",
+     "url": "https://www.the42.ie/uefa-conference-league-2-7262698-Dec2026/"
+    },
+    {
+     "label": "AOL",
+     "url": "https://www.aol.co.uk/articles/brighton-reach-conference-league-last-222704000.html"
+    },
+    {
+     "label": "VAVEL",
+     "url": "https://www.vavel.com/en/football/2026/12/17/1284175-panathinaikos-vs-brighton-live-latest-score-goals-and-europa-conference-league-updates.html"
+    }
+   ],
+   "searchTerm": "Panathinaikos 1-1 Brighton",
+   "teams": [
+    "PAO",
+    "BHA"
+   ],
+   "image": "img/ev_pao.jpg",
+   "imageKind": "wide"
+  },
   {
    "id": "hurzeler-presser-panathinaikos",
    "date": "2026-12-17",
@@ -854,27 +888,6 @@
    "imageKind": "player"
   },
   {
-   "id": "costinha-available-bournemouth",
-   "date": "2026-12-01",
-   "level": "medium",
-   "cat": "injury",
-   "headline": "Costinha พ้นโทษแบน พร้อมกลับมาเล่น right-back เกม Bournemouth",
-   "summary": "João Costinha รับโทษแบน 1 นัดในเกมที่แพ้ Newcastle ไปแล้ว จึงกลับมามีชื่อพร้อมลงสนามเกมเยือน Bournemouth คืนวันพุธ. Sports Mole คาดว่าเขาจะยืน right-back และขยับ Ferdi Kadıoğlu ไปเล่น left-back แต่ยังเป็นการคาดการณ์ ไม่ใช่การยืนยันจากสโมสร.",
-   "angle": "Costinha กลับมา = Kadıoğlu ได้ย้ายไปฝั่งถนัด? ชวนแฟนคุยเรื่อง full-back คู่ที่ดีที่สุดของ Brighton ตอนนี้",
-   "source": "Sports Mole",
-   "author": "",
-   "tier": 2,
-   "url": "https://www.sportsmole.co.uk/football/bournemouth/preview/bournemouth-vs-brighton-prediction-team-news-lineups_610179.html",
-   "more": [],
-   "searchTerm": "Costinha Brighton Bournemouth available",
-   "teams": [
-    "BOU",
-    "BHA"
-   ],
-   "image": "img/p_costinha.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "boscagli-ban-bournemouth",
    "date": "2026-11-30",
    "level": "major",
@@ -1169,95 +1182,22 @@
  ],
  "lineup": {
   "match": {
-   "home": "PAO",
-   "away": "BHA",
-   "comp": "UECL",
-   "date": "18 ธ.ค.",
-   "kick": "03:00",
-   "iso": "2026-12-17T20:00:00Z",
-   "venue": "Olympic Stadium Athens"
+   "home": "BHA",
+   "away": "IPS",
+   "comp": "PL",
+   "date": "20 ธ.ค.",
+   "kick": "21:00",
+   "iso": "2026-12-20T14:00:00Z",
+   "venue": "Amex"
   },
   "status": "predicted",
-  "formation": "4-2-3-1",
-  "rows": [
-   1,
-   4,
-   2,
-   3,
-   1
-  ],
-  "source": "preview (The False 9 / Khelnow)",
-  "url": "https://thefalse9.com/2026/12/panathinaikos-vs-brighton-lineups-team-news-dunk-kostoulas-17-december.html",
-  "note": "ใช้ XI จาก preview ที่ให้รายชื่อครบ (16 ธ.ค.) · ทุกแหล่งตรงกันว่าใช้แผน 4-2-3-1 และ Kostoulas ยืนหน้าเป้า แต่อีก preview (Football Ground Guide) คาดว่า Struijk, De Cuyper และ Gómez จะได้ลงแทน · Wieffer และ Minteh ไม่อยู่ในรายชื่อนักเตะ UEFA ของ Brighton จึงลงเกมนี้ไม่ได้ · Dunk ยังเป็น doubt (Hürzeler บอกว่าใกล้ฟิต) · ถ้าชนะจะได้ 14 แต้ม การันตี top 8 เข้ารอบ 16 ทีมโดยตรง · ยังไม่ใช่รายชื่อทางการ · อัปเดต 17 ธ.ค. 07:15: Hürzeler แถลงข่าวที่ Athens แล้ว ยืนยันว่า Dunk ไม่พร้อม — Sussex Express ยืนยันว่า Hürzeler บอกว่า Dunk เจ็บซ้ำระหว่าง rehab และยังไม่แน่ว่าจะทันเกม Ipswich · เช็กล่าสุด 17 ธ.ค. 19:15 ยังไม่มีรายชื่อทางการ",
-  "updatedAt": "2026-12-17T12:15:00Z",
-  "players": [
-   {
-    "name": "Bart Verbruggen",
-    "short": "Verbruggen",
-    "pos": "GK",
-    "photo": "img/cut/bart-verbruggen.png"
-   },
-   {
-    "name": "Ferdi Kadıoğlu",
-    "short": "Kadıoğlu",
-    "pos": "RB",
-    "photo": "img/cut/ferdi-kadoglu.png"
-   },
-   {
-    "name": "Luka Vušković",
-    "short": "Vušković",
-    "pos": "CB",
-    "photo": "img/cut/luka-vuskovic.png"
-   },
-   {
-    "name": "Michael Svoboda",
-    "short": "Svoboda",
-    "pos": "CB",
-    "photo": "img/cut/michael-svoboda.png"
-   },
-   {
-    "name": "Olivier Boscagli",
-    "short": "Boscagli",
-    "pos": "LB",
-    "photo": "img/cut/olivier-boscagli.png"
-   },
-   {
-    "name": "Pascal Groß",
-    "short": "Groß",
-    "pos": "DM",
-    "photo": "img/cut/pascal-gro.png"
-   },
-   {
-    "name": "Chema Andrés",
-    "short": "Chema",
-    "pos": "DM",
-    "photo": "img/cut/chema-andres.png"
-   },
-   {
-    "name": "Ibrahim Osman",
-    "short": "Osman",
-    "pos": "RW",
-    "photo": "img/cut/ibrahim-osman.png"
-   },
-   {
-    "name": "Yasin Ayari",
-    "short": "Ayari",
-    "pos": "AM",
-    "photo": "img/cut/yasin-ayari.png"
-   },
-   {
-    "name": "Jack Hinshelwood",
-    "short": "Hinshelwood",
-    "pos": "LW",
-    "photo": "img/cut/jack-hinshelwood.png"
-   },
-   {
-    "name": "Charalampos Kostoulas",
-    "short": "Kostoulas",
-    "pos": "ST",
-    "photo": "img/cut/charalampos-kostoulas.png"
-   }
-  ],
+  "formation": "",
+  "rows": [],
+  "source": "",
+  "url": "",
+  "note": "ยังไม่มี predicted XI สำหรับเกม Ipswich — จะอัปเดตเมื่อสื่อออก preview · Dunk เจ็บซ้ำ ยังไม่แน่ว่าจะทันเกมนี้",
+  "updatedAt": "2026-12-18T00:20:00Z",
+  "players": [],
   "out": [
    {
     "name": "Lewis Dunk",
@@ -1422,6 +1362,30 @@
    ],
    "reds": [],
    "source": "TheSportsDB + Sky Sports / ESPN"
+  },
+  "2594755": {
+   "home": "PAO",
+   "away": "BHA",
+   "hs": 1,
+   "as": 1,
+   "comp": "UECL",
+   "iso": "2026-12-17T20:00:00Z",
+   "goals": [
+    {
+     "min": "32",
+     "side": "A",
+     "player": "Kostoulas",
+     "note": ""
+    },
+    {
+     "min": "62",
+     "side": "H",
+     "player": "Pellistri",
+     "note": ""
+    }
+   ],
+   "reds": [],
+   "source": "TheSportsDB + TNT Sports / VAVEL (นาทีประตู Pellistri ประมาณ 62')"
   }
  }
 }
