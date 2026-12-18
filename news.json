@@ -107,6 +107,40 @@
  },
  "items": [
   {
+   "id": "hurzeler-panathinaikos-reaction",
+   "date": "2026-12-18",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hürzeler: 'ทำไมต้องผิดหวัง?' — ภูมิใจที่ทีม 'ปิดงาน' เข้ารอบ 16 ทีม",
+   "summary": "หลังเสมอ Panathinaikos 1-1 Fabian Hürzeler ถามกลับว่าทำไมต้องผิดหวังกับผลนี้ และชมว่าทีมทำงานสำเร็จท่ามกลางบรรยากาศกดดันที่ Athens แม้ยอมรับว่าทีมมีโอกาสมากพอจะยิงลูกที่สองหรือสาม เขาบอกให้นักเตะ 'เชื่อในความสามารถของตัวเอง' และเก็บความมั่นใจจากเกมเหล่านี้",
+   "angle": "เข้ารอบแบบไม่แพ้ใคร — ชวนแฟนโหวตผู้เล่นยอดเยี่ยมของ league phase",
+   "source": "Irish News (PA) / beIN Sports / VAVEL",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.irishnews.com/sport/soccer/fabian-hurzeler-delighted-as-brighton-finish-the-job-in-conference-league-F4AXFG3DHRM3VMQ44QHZMB4TEA/",
+   "more": [
+    {
+     "label": "beIN Sports",
+     "url": "https://www.beinsports.com/en-asia/football/uefa-conference-league/articles/hurzeler-urges-brighton-to-trust-our-ability-after-panathinaikos-draw-2026-12-17"
+    },
+    {
+     "label": "VAVEL",
+     "url": "https://www.vavel.com/en/football/2026/12/18/brighton-hove-albion/1284293-why-disappointed-hurzeler-reacts-to-brighton-draw-at-panathinaikos.html"
+    },
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/panathinaikos-1-1-brighton-hurzeler-085521336.html"
+    }
+   ],
+   "searchTerm": "Hurzeler Panathinaikos reaction",
+   "teams": [
+    "BHA",
+    "PAO"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "panathinaikos-1-1",
    "date": "2026-12-18",
    "level": "major",
@@ -806,32 +840,6 @@
    "imageKind": "player"
   },
   {
-   "id": "gariba-kluivert-rumour",
-   "date": "2026-12-01",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "ข่าวลือ: Brighton จับตาดาวรุ่ง La Masia — Hafiz Gariba และ Shane Kluivert",
-   "summary": "fichajes อ้างหนังสือพิมพ์ Sport ซึ่งอ้าง BBC อีกต่อว่า Brighton ติดตามสองดาวรุ่งวัย 19 ปีของ Barcelona คือ centre-back ชาว Ghana Hafiz Gariba และปีกชาว Netherlands Shane Kluivert (ลูกชาย Patrick Kluivert) โดย Gariba เป็นเป้าหมายหลัก มีรายงานว่าเจ้าตัวอยากอยู่กับ Barcelona และยังไม่มีการเจรจาอย่างเป็นทางการ (ข่าวจากแหล่งรองเท่านั้น)",
-   "angle": "Brighton กับดาวรุ่ง Barcelona อีกแล้ว — แฟนอยากได้ centre-back หรือปีกมากกว่ากันเดือนมกราคมนี้?",
-   "source": "fichajes",
-   "author": "",
-   "tier": 3,
-   "url": "https://www.fichajes.net/en/news/brighton-on-the-hunt-for-two-young-stars-from-barcelona-20261201.html",
-   "more": [
-    {
-     "label": "Football Whispers",
-     "url": "https://footballwhispers.com/blog/brighton-and-hove-albion-transfer-news"
-    }
-   ],
-   "searchTerm": "Brighton Hafiz Gariba Shane Kluivert",
-   "teams": [
-    "BHA",
-    "BAR"
-   ],
-   "image": "img/t_BHA_2.jpg",
-   "imageKind": "wide"
-  },
-  {
    "id": "dunk-out-bournemouth",
    "date": "2026-12-01",
    "level": "major",
@@ -1195,8 +1203,8 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกม Ipswich — จะอัปเดตเมื่อสื่อออก preview · Dunk เจ็บซ้ำ ยังไม่แน่ว่าจะทันเกมนี้",
-  "updatedAt": "2026-12-18T00:20:00Z",
+  "note": "ยังไม่มี predicted XI สำหรับเกม Ipswich (20 ธ.ค. 21:00) · Dunk เจ็บซ้ำ ยังไม่แน่ว่าจะทันเกมนี้ · เช็กล่าสุด 18 ธ.ค. 19:15",
+  "updatedAt": "2026-12-18T12:15:00Z",
   "players": [],
   "out": [
    {
