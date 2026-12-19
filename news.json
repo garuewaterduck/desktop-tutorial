@@ -107,6 +107,36 @@
  },
  "items": [
   {
+   "id": "hurzeler-presser-ipswich",
+   "date": "2026-12-19",
+   "level": "medium",
+   "cat": "press",
+   "headline": "แถลงข่าวก่อนเกม Ipswich: Struijk เป็น doubt — Dunk ยังไม่หาย",
+   "summary": "ก่อนเกมเหย้าพบ Ipswich วันอาทิตย์ Fabian Hürzeler อัปเดตว่า Pascal Struijk ยังไม่แน่ว่าจะฟิต ส่วน Lewis Dunk ยังไม่พร้อม เขาบอกว่า Struijk และ Michael Svoboda เป็นตัวเลือกในตำแหน่งเซ็นเตอร์ฮาฟในตอนนี้ ฝั่ง Ipswich มีปัญหาผู้เล่นป่วย และไม่มี Furlong กับ Palacios",
+   "angle": "ถ้าไม่มี Struijk ใครควรยืนคู่ Vušković? ชวนแฟนโหวต",
+   "source": "Brighton & Hove Albion (official)",
+   "author": "",
+   "tier": 1,
+   "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-ipswich-press-conference",
+   "more": [
+    {
+     "label": "The False 9",
+     "url": "https://thefalse9.com/2026/12/brighton-vs-ipswich-lineups-team-news-struijk-matusiwa-20-december.html"
+    },
+    {
+     "label": "TribalFootball",
+     "url": "https://www.tribalfootball.com/article/soccer-premier-league-hurzeler-provides-crucial-brighton-team-news-ahead-of-ipswich-clash-this-weekend-b30e0741-06a4-4ef3-8fb9-e936e1e61590"
+    }
+   ],
+   "searchTerm": "Hurzeler Ipswich press conference",
+   "teams": [
+    "BHA",
+    "IPS"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "hurzeler-panathinaikos-reaction",
    "date": "2026-12-18",
    "level": "medium",
@@ -820,26 +850,6 @@
    "imageKind": "player"
   },
   {
-   "id": "hinshelwood-arsenal-january",
-   "date": "2026-12-02",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "ข่าวลือ: Arsenal ติดต่อเอเยนต์ Jack Hinshelwood — Brighton พร้อมต้านทุกข้อเสนอเดือนมกราคม",
-   "summary": "TEAMtalk รายงานว่า Arsenal ติดต่อฝั่งเอเยนต์ของ Jack Hinshelwood แล้ว โดยมี Manchester City, Manchester United, Liverpool และ Chelsea สนใจด้วย. รายงานระบุว่า Brighton อยากเก็บเขาไว้จนจบซีซั่นและจะตั้งราคาราว £42–50m เนื่องจากสัญญายาวถึง 2029 ข่าวนี้มาจากสื่อ tier 3 ยังไม่มีสื่อหลักยืนยัน",
-   "angle": "Hinshelwood ควรอยู่ต่ออีกซีซั่นหรือไปถ้าได้ £50m? ชวนแฟนโหวต",
-   "source": "TEAMtalk (via LiveScore)",
-   "author": "",
-   "tier": 3,
-   "url": "https://www.teamtalk.com/news/arsenal-transfer-news-make-contact-jack-hinshelwood-brighton-shortlisted-man-city",
-   "more": [],
-   "searchTerm": "Jack Hinshelwood Arsenal Brighton",
-   "teams": [
-    "BHA"
-   ],
-   "image": "img/p_hinshelwood.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "dunk-out-bournemouth",
    "date": "2026-12-01",
    "level": "major",
@@ -1199,13 +1209,86 @@
    "venue": "Amex"
   },
   "status": "predicted",
-  "formation": "",
-  "rows": [],
-  "source": "",
-  "url": "",
-  "note": "ยังไม่มี predicted XI ครบ 11 คนที่ยืนยันได้สำหรับเกม Ipswich (20 ธ.ค. 21:00) · preview ส่วนใหญ่ตรงกันว่าใช้แผน 4-2-3-1 มี Verbruggen, Kostoulas หน้าเป้า และ Gómez กับ De Cuyper แนวสอง · Wieffer เป็น doubt (ข้อเท้า) แต่ Hürzeler หวังว่าจะได้ลง · Struijk ยังไม่แน่ว่าจะฟิต · Dunk เจ็บซ้ำ · เช็กล่าสุด 19 ธ.ค. 07:15",
-  "updatedAt": "2026-12-19T00:15:00Z",
-  "players": [],
+  "formation": "4-2-3-1",
+  "rows": [
+   1,
+   4,
+   2,
+   3,
+   1
+  ],
+  "source": "Ladbrokes + Goal",
+  "url": "https://www.ladbrokes.com/en/news/brighton-vs-ipswich-predictions-premier-league-2026-12-20/",
+  "note": "ใช้ XI ของ Ladbrokes · Goal คาด XI ชุดเดียวกันแต่ใช้ Ayari แทน Hinshelwood · สื่อส่วนใหญ่ตรงกันเรื่อง Verbruggen, Kadıoğlu, Gómez, De Cuyper และ Kostoulas · Struijk เป็น doubt (ถ้าไม่ได้ลง Hürzeler บอกว่ามี Svoboda เป็นตัวเลือก) · Wieffer เป็น doubt (ข้อเท้า) · Dunk ยังเจ็บ · ยังไม่ใช่รายชื่อทางการ",
+  "updatedAt": "2026-12-19T12:20:00Z",
+  "players": [
+   {
+    "name": "Bart Verbruggen",
+    "short": "Verbruggen",
+    "pos": "GK",
+    "photo": "img/cut/bart-verbruggen.png"
+   },
+   {
+    "name": "Ferdi Kadıoğlu",
+    "short": "Kadıoğlu",
+    "pos": "RB",
+    "photo": "img/cut/ferdi-kadoglu.png"
+   },
+   {
+    "name": "Luka Vušković",
+    "short": "Vušković",
+    "pos": "CB",
+    "photo": "img/cut/luka-vuskovic.png"
+   },
+   {
+    "name": "Pascal Struijk",
+    "short": "Struijk",
+    "pos": "CB",
+    "photo": "img/cut/pascal-struijk.png"
+   },
+   {
+    "name": "Olivier Boscagli",
+    "short": "Boscagli",
+    "pos": "LB",
+    "photo": "img/cut/olivier-boscagli.png"
+   },
+   {
+    "name": "Chema Andrés",
+    "short": "Chema",
+    "pos": "DM",
+    "photo": "img/cut/chema-andres.png"
+   },
+   {
+    "name": "Pascal Groß",
+    "short": "Groß",
+    "pos": "DM",
+    "photo": "img/cut/pascal-gro.png"
+   },
+   {
+    "name": "Diego Gómez",
+    "short": "Gómez",
+    "pos": "RW",
+    "photo": "img/cut/diego-gomez.png"
+   },
+   {
+    "name": "Jack Hinshelwood",
+    "short": "Hinshelwood",
+    "pos": "AM",
+    "photo": "img/cut/jack-hinshelwood.png"
+   },
+   {
+    "name": "Maxim De Cuyper",
+    "short": "De Cuyper",
+    "pos": "LW",
+    "photo": "img/cut/maxim-de-cuyper.png"
+   },
+   {
+    "name": "Charalampos Kostoulas",
+    "short": "Kostoulas",
+    "pos": "ST",
+    "photo": "img/cut/charalampos-kostoulas.png"
+   }
+  ],
   "out": [
    {
     "name": "Lewis Dunk",
