@@ -107,6 +107,32 @@
  },
  "items": [
   {
+   "id": "hurzeler-ipswich-reaction",
+   "date": "2026-12-21",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hürzeler ชม Brighton 'ยอดเยี่ยมในพื้นฐาน' หลังถล่ม Ipswich — ดีใจกับ Minteh",
+   "summary": "หลังชนะ Ipswich 4-0 Fabian Hürzeler บอก BBC Match of the Day ว่าทีมใจเย็นในการครองบอลและมีวินัย 'ยอดเยี่ยมในเรื่องพื้นฐาน' และรับมือกับตารางแข่งที่แน่นได้ดี เขายังดีใจกับ Yankuba Minteh ที่ยิงประตูแรกของฤดูกาลหลังเจออาการเจ็บรบกวน",
+   "angle": "Minteh กลับมาแล้ว! ชวนแฟนคุยว่าควรได้ตัวจริงเกม Fulham ไหม",
+   "source": "beIN Sports / Yahoo Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/hurzeler-hails-brilliant-brighton-for-getting-basics-right-in-ipswich-rout-2026-12-20",
+   "more": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/soccer/articles/brighton-4-0-ipswich-hurzeler-170915059.html"
+    }
+   ],
+   "searchTerm": "Hurzeler Ipswich reaction",
+   "teams": [
+    "BHA",
+    "IPS"
+   ],
+   "image": "img/p_minteh.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "ipswich-4-0",
    "date": "2026-12-21",
    "level": "major",
@@ -813,26 +839,6 @@
    "imageKind": "player"
   },
   {
-   "id": "hinshelwood-no10-bou",
-   "date": "2026-12-02",
-   "level": "medium",
-   "cat": "team",
-   "headline": "Hinshelwood กลับมาเล่น No.10 แทน Ayari — Kadıoğlu ลงแทน Boscagli ที่ติดแบน",
-   "summary": "Hurzeler ส่ง Jack Hinshelwood กลับมาเล่นตำแหน่ง No.10 เกม Bournemouth แทน Yasin Ayari ที่ฟอร์มไม่ดีเกม Newcastle ก่อน Ayari จะลงเปลี่ยนนาที 80 ส่วน Ferdi Kadıoğlu ลงเล่นแทน Olivier Boscagli ที่ติดแบน และ Costinha กลับมาหลังพ้นโทษแบน",
-   "angle": "Hinshelwood หรือ Ayari — ใครควรได้ No.10 เกม Forest?",
-   "source": "Sussex World",
-   "author": "",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/jack-hinshelwood-decision-explained-for-brighton-at-bournemouth-as-fabian-hurzeler-makes-big-call-9392000",
-   "more": [],
-   "searchTerm": "Hinshelwood No 10 Bournemouth Brighton Hurzeler",
-   "teams": [
-    "BHA"
-   ],
-   "image": "img/p_hinshelwood.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "hurzeler-presser-bournemouth",
    "date": "2026-12-02",
    "level": "major",
@@ -1222,8 +1228,8 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Fulham (Boxing Day) — จะอัปเดตเมื่อสื่อออก preview",
-  "updatedAt": "2026-12-21T00:20:00Z",
+  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Fulham (26 ธ.ค. 22:00) · เช็กล่าสุด 21 ธ.ค. 19:15",
+  "updatedAt": "2026-12-21T12:15:00Z",
   "players": [],
   "out": [
    {
