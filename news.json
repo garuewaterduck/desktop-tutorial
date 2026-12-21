@@ -1,38 +1,27 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "fixtures": {
   "next": {
-   "date": "20 ธ.ค.",
+   "date": "26 ธ.ค.",
    "comp": "พรีเมียร์ลีก",
-   "opp": "อิปสวิช ทาวน์",
-   "venue": "เหย้า · Amex"
+   "opp": "ฟูแล่ม",
+   "venue": "เยือน · Craven Cottage"
   },
   "later": [
-   {
-    "date": "26 ธ.ค.",
-    "comp": "พรีเมียร์ลีก",
-    "opp": "ฟูแล่ม",
-    "venue": "เยือน"
-   },
    {
     "date": "30 ธ.ค.",
     "comp": "พรีเมียร์ลีก",
     "opp": "ท็อตแนม ฮ็อตสเปอร์",
     "venue": "เยือน"
+   },
+   {
+    "date": "2 ม.ค.",
+    "comp": "พรีเมียร์ลีก",
+    "opp": "แมนเชสเตอร์ ยูไนเต็ด",
+    "venue": "เหย้า"
    }
   ],
   "form": [
-   {
-    "r": "D",
-    "home": "BOU",
-    "away": "BHA",
-    "hs": 0,
-    "as": 0,
-    "comp": "PL",
-    "date": "3 ธ.ค.",
-    "id": "2494121",
-    "iso": "2026-12-02T20:15:00Z"
-   },
    {
     "r": "D",
     "home": "NFO",
@@ -76,18 +65,20 @@
     "date": "18 ธ.ค.",
     "id": "2594755",
     "iso": "2026-12-17T20:00:00Z"
+   },
+   {
+    "r": "W",
+    "home": "BHA",
+    "away": "IPS",
+    "hs": 4,
+    "as": 0,
+    "comp": "PL",
+    "date": "20 ธ.ค.",
+    "id": "2494155",
+    "iso": "2026-12-20T14:00:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "BHA",
-    "away": "IPS",
-    "comp": "PL",
-    "date": "20 ธ.ค.",
-    "kick": "21:00",
-    "venue": "Amex",
-    "note": "วันนี้"
-   },
    {
     "home": "FUL",
     "away": "BHA",
@@ -103,10 +94,48 @@
     "date": "30 ธ.ค.",
     "kick": "02:30",
     "venue": "Tottenham Hotspur Stadium"
+   },
+   {
+    "home": "BHA",
+    "away": "MUN",
+    "comp": "PL",
+    "date": "2 ม.ค.",
+    "kick": "19:30",
+    "venue": "Amex"
    }
   ]
  },
  "items": [
+  {
+   "id": "ipswich-4-0",
+   "date": "2026-12-21",
+   "level": "major",
+   "cat": "result",
+   "headline": "Brighton 4-0 Ipswich: Gómez ยิงเบิ้ล — ขึ้นอันดับ 3 ของตาราง",
+   "summary": "Diego Gómez ยิง 2 ประตูในนาทีที่ 36 และ 59, Pascal Groß ยิงเพิ่มนาทีที่ 68 และ Yankuba Minteh ตัวสำรองยิงด้วยการสัมผัสบอลครั้งแรกนาทีที่ 82 Brighton ชนะ 4-0 ที่ Amex และขึ้นอันดับ 3 ตามหลัง Man City 1 แต้ม หลังเกม Ipswich ปลด Gary O'Neil",
+   "angle": "Gómez ยิงเบิ้ล + Minteh ยิงทันทีที่ลงสนาม — ชวนแฟนโหวต man of the match",
+   "source": "TNT Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/brighton-hove-albion-ipswich-town_mtc21883146/live-commentary.shtml",
+   "more": [
+    {
+     "label": "ESPN",
+     "url": "https://africa.espn.com/football/story/_/id/50836729/brighton-hove-albion-ipswich-town-live-premier-league-updates"
+    },
+    {
+     "label": "VAVEL",
+     "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284595-brighton-vs-ipswich-town-live-score-premier-league.html"
+    }
+   ],
+   "searchTerm": "Brighton 4-0 Ipswich",
+   "teams": [
+    "BHA",
+    "IPS"
+   ],
+   "image": "img/ev_ips.jpg",
+   "imageKind": "wide"
+  },
   {
    "id": "hurzeler-presser-ipswich",
    "date": "2026-12-19",
@@ -804,27 +833,6 @@
    "imageKind": "player"
   },
   {
-   "id": "hurzeler-process-december",
-   "date": "2026-12-02",
-   "level": "medium",
-   "cat": "press",
-   "headline": "Hürzeler ยืนยันเชื่อใน process แม้แพ้ 2 นัดติด — สถิติ Brighton ไม่ชนะในเดือนธันวาคม 12 นัดลีกหลังสุด",
-   "summary": "Fabian Hürzeler บอกว่าผิดหวังกับผลการแข่งขันแต่ 'not worried' หลัง Brighton แพ้ Hull City และ Newcastle โดยไม่ได้ยิงสักลูก จนหล่นมาอยู่อันดับ 3 ของ Premier League ก่อนเกมเยือน Bournemouth คืนนี้ (03:15 เวลาไทย) ทั้งนี้ Brighton ไม่ชนะใน 12 เกม Premier League หลังสุดที่เตะในเดือนธันวาคม (เสมอ 7 แพ้ 5)",
-   "angle": "สถิติธันวาคมโหด 12 นัดไม่ชนะ — คืนนี้ที่ Vitality Stadium นกขาวจะแก้คำสาปได้ไหม? ทายสกอร์กัน!",
-   "source": "beIN Sports / Yahoo Sports",
-   "author": "",
-   "tier": 2,
-   "url": "https://www.beinsports.com/en-au/football/premier-league/articles/hurzeler-remains-focused-on-brightons-process-despite-losing-run-2026-12-01",
-   "more": "https://sports.yahoo.com/soccer/articles/albion-bounce-back-brighton-vs-173501384.html",
-   "searchTerm": "Hurzeler Brighton process Bournemouth",
-   "teams": [
-    "BHA",
-    "BOU"
-   ],
-   "image": "img/p_hurzeler.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "hurzeler-presser-bournemouth",
    "date": "2026-12-02",
    "level": "major",
@@ -1201,95 +1209,22 @@
  ],
  "lineup": {
   "match": {
-   "home": "BHA",
-   "away": "IPS",
+   "home": "FUL",
+   "away": "BHA",
    "comp": "PL",
-   "date": "20 ธ.ค.",
-   "kick": "21:00",
-   "iso": "2026-12-20T14:00:00Z",
-   "venue": "Amex"
+   "date": "26 ธ.ค.",
+   "kick": "22:00",
+   "iso": "2026-12-26T15:00:00Z",
+   "venue": "Craven Cottage"
   },
   "status": "predicted",
-  "formation": "4-2-3-1",
-  "rows": [
-   1,
-   4,
-   2,
-   3,
-   1
-  ],
-  "source": "Ladbrokes + Goal (Racing Post/Khelnow ตรงกันเรื่อง Struijk)",
-  "url": "https://www.ladbrokes.com/en/news/brighton-vs-ipswich-predictions-premier-league-2026-12-20/",
-  "note": "ใช้ XI ของ Ladbrokes · Goal คาด XI ชุดเดียวกันแต่ใช้ Ayari แทน Hinshelwood · สื่อส่วนใหญ่ตรงกันเรื่อง Verbruggen, Kadıoğlu, Gómez, De Cuyper และ Kostoulas · Struijk เป็น doubt (ถ้าไม่ได้ลง Hürzeler บอกว่ามี Svoboda เป็นตัวเลือก) · Wieffer เป็น doubt (ข้อเท้า) · Dunk ยังเจ็บ · ยังไม่ใช่รายชื่อทางการ · อัปเดต 20 ธ.ค. 07:15: Racing Post และ Khelnow ก็คาดว่า Struijk ได้ลง แต่ Sports Mole คาดว่า Struijk ไม่ได้ลง (thigh) และใช้ Costinha (RB), Vušković–Svoboda (CB) และ Kadıoğlu (LB) แทน · อัปเดต 20 ธ.ค. 19:15 (1 ชม. 45 นาทีก่อนเตะ): ยังไม่มีรายชื่อทางการ — Struijk ต้องตรวจความฟิตก่อนเกม (Beloud) และ Wieffer ก็ต้องเทสต์ช่วงท้ายเช่นกัน · preview ส่วนใหญ่ยังคาด XI ชุดนี้",
-  "updatedAt": "2026-12-20T12:15:00Z",
-  "players": [
-   {
-    "name": "Bart Verbruggen",
-    "short": "Verbruggen",
-    "pos": "GK",
-    "photo": "img/cut/bart-verbruggen.png"
-   },
-   {
-    "name": "Ferdi Kadıoğlu",
-    "short": "Kadıoğlu",
-    "pos": "RB",
-    "photo": "img/cut/ferdi-kadoglu.png"
-   },
-   {
-    "name": "Luka Vušković",
-    "short": "Vušković",
-    "pos": "CB",
-    "photo": "img/cut/luka-vuskovic.png"
-   },
-   {
-    "name": "Pascal Struijk",
-    "short": "Struijk",
-    "pos": "CB",
-    "photo": "img/cut/pascal-struijk.png"
-   },
-   {
-    "name": "Olivier Boscagli",
-    "short": "Boscagli",
-    "pos": "LB",
-    "photo": "img/cut/olivier-boscagli.png"
-   },
-   {
-    "name": "Chema Andrés",
-    "short": "Chema",
-    "pos": "DM",
-    "photo": "img/cut/chema-andres.png"
-   },
-   {
-    "name": "Pascal Groß",
-    "short": "Groß",
-    "pos": "DM",
-    "photo": "img/cut/pascal-gro.png"
-   },
-   {
-    "name": "Diego Gómez",
-    "short": "Gómez",
-    "pos": "RW",
-    "photo": "img/cut/diego-gomez.png"
-   },
-   {
-    "name": "Jack Hinshelwood",
-    "short": "Hinshelwood",
-    "pos": "AM",
-    "photo": "img/cut/jack-hinshelwood.png"
-   },
-   {
-    "name": "Maxim De Cuyper",
-    "short": "De Cuyper",
-    "pos": "LW",
-    "photo": "img/cut/maxim-de-cuyper.png"
-   },
-   {
-    "name": "Charalampos Kostoulas",
-    "short": "Kostoulas",
-    "pos": "ST",
-    "photo": "img/cut/charalampos-kostoulas.png"
-   }
-  ],
+  "formation": "",
+  "rows": [],
+  "source": "",
+  "url": "",
+  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Fulham (Boxing Day) — จะอัปเดตเมื่อสื่อออก preview",
+  "updatedAt": "2026-12-21T00:20:00Z",
+  "players": [],
   "out": [
    {
     "name": "Lewis Dunk",
@@ -1478,6 +1413,42 @@
    ],
    "reds": [],
    "source": "TheSportsDB + TNT Sports / VAVEL (นาทีประตู Pellistri ประมาณ 62')"
+  },
+  "2494155": {
+   "home": "BHA",
+   "away": "IPS",
+   "hs": 4,
+   "as": 0,
+   "comp": "PL",
+   "iso": "2026-12-20T14:00:00Z",
+   "goals": [
+    {
+     "min": "36",
+     "side": "H",
+     "player": "Gómez",
+     "note": ""
+    },
+    {
+     "min": "59",
+     "side": "H",
+     "player": "Gómez",
+     "note": ""
+    },
+    {
+     "min": "68",
+     "side": "H",
+     "player": "Groß",
+     "note": ""
+    },
+    {
+     "min": "82",
+     "side": "H",
+     "player": "Minteh",
+     "note": ""
+    }
+   ],
+   "reds": [],
+   "source": "TheSportsDB + TNT Sports / ESPN"
   }
  }
 }
