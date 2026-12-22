@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 07:14",
+ "updated": "2026-12-22 19:14",
  "source": "Fantasy Premier League",
  "matches": [
   {
@@ -10,7 +10,7 @@
    "away": "IPS",
    "hs": 4,
    "as": 0,
-   "finished": false,
+   "finished": true,
    "minutes": 90,
    "players": [
     {
