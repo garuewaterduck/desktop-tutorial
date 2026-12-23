@@ -107,6 +107,32 @@
  },
  "items": [
   {
+   "id": "mitoma-dunk-fulham-update",
+   "date": "2026-12-23",
+   "level": "major",
+   "cat": "injury",
+   "headline": "Mitoma ยังไม่ทันเกม Fulham แต่ใกล้กลับมาแล้ว — Dunk พักถึงต้นปี",
+   "summary": "Fabian Hürzeler บอกว่า Kaoru Mitoma (hamstring) จะกลับมาซ้อมกับทีมชุดใหญ่สัปดาห์หน้า แต่ยังไม่พร้อมเกมเยือน Fulham วัน Boxing Day ส่วน Lewis Dunk จะพลาดเกมที่เหลือของปี 2026 และคาดว่าจะกลับมาต้นเดือนมกราคม โดย Hürzeler เตือนว่าต้องระวังเรื่องอาการเจ็บกล้ามเนื้อ",
+   "angle": "Mitoma กลับมาซ้อมแล้ว — ชวนแฟนทายว่าจะได้ลงเกมแรกนัดไหน",
+   "source": "Yahoo Sports / RotoWire",
+   "author": "",
+   "tier": 2,
+   "url": "https://sports.yahoo.com/soccer/articles/hurzeler-gives-updates-returns-brighton-112200916.html",
+   "more": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/soccer/headlines/kaoru-mitoma-injury-set-to-resume-team-training-555100"
+    }
+   ],
+   "searchTerm": "Mitoma Dunk injury update",
+   "teams": [
+    "BHA",
+    "FUL"
+   ],
+   "image": "img/p_mitoma.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "hurzeler-ipswich-reaction",
    "date": "2026-12-21",
    "level": "medium",
@@ -818,27 +844,6 @@
    "imageKind": "player"
   },
   {
-   "id": "hurzeler-handball-var",
-   "date": "2026-12-03",
-   "level": "medium",
-   "cat": "press",
-   "headline": "Hurzeler ยืนยัน Brighton ควรได้จุดโทษ — ตั้งคำถามกฎ handball หลัง VAR ไม่ให้",
-   "summary": "ลูกยิงของ Jack Hinshelwood โดนแขน Antonio Silva ในกรอบเขตโทษ แต่ VAR ตรวจแล้วไม่เปลี่ยนคำตัดสิน Fabian Hurzeler ตอบว่า Brighton ควรได้จุดโทษ และตั้งคำถามเรื่องความชัดเจนของกฎ handball เขาพอใจเกมรับและ clean sheet แต่ยอมรับว่ายังต้องปรับใน final third",
-   "angle": "ภาพจังหวะ handball ของ Silva — ถามแฟนว่าจุดโทษไหม?",
-   "source": "Sussex World",
-   "author": "",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-makes-brighton-penalty-and-var-claim-after-bournemouth-stalemate-9412729",
-   "more": [],
-   "searchTerm": "Hurzeler penalty VAR Bournemouth handball Silva",
-   "teams": [
-    "BHA",
-    "BOU"
-   ],
-   "image": "img/p_hurzeler.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "hurzeler-presser-bournemouth",
    "date": "2026-12-02",
    "level": "major",
@@ -1228,13 +1233,13 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Fulham (26 ธ.ค. 22:00) · Squawka: Struijk, Wieffer, Tzimas เป็น doubt; Dunk, Mitoma, Ferguson, Yalcouyé, Yohanna ยังเจ็บ · OG.com บอกว่า Mitoma อาจกลับมา (แหล่งเดียว) · ฝั่ง Fulham ไม่มี Antonee Robinson (แบน) · เช็กล่าสุด 23 ธ.ค. 07:15",
-  "updatedAt": "2026-12-23T00:15:00Z",
+  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Fulham (26 ธ.ค. 22:00) · Hürzeler ยืนยันว่า Mitoma ยังไม่พร้อม (กลับมาซ้อมสัปดาห์หน้า) และ Dunk พักถึงต้นมกราคม · Squawka: Struijk, Wieffer, Tzimas เป็น doubt · ฝั่ง Fulham ไม่มี Antonee Robinson (แบน) · เช็กล่าสุด 23 ธ.ค. 19:15",
+  "updatedAt": "2026-12-23T12:15:00Z",
   "players": [],
   "out": [
    {
     "name": "Lewis Dunk",
-    "reason": "เจ็บ hip ซ้ำระหว่าง rehab"
+    "reason": "hip — คาดกลับมาต้นมกราคม"
    },
    {
     "name": "Matt O'Riley",
@@ -1242,7 +1247,7 @@
    },
    {
     "name": "Kaoru Mitoma",
-    "reason": "เจ็บ hamstring — rehab สะดุดหลายครั้ง"
+    "reason": "hamstring — กลับมาซ้อมกับทีมสัปดาห์หน้า"
    },
    {
     "name": "Malick Yalcouyé",
