@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "fixtures": {
   "next": {
    "date": "26 ธ.ค.",
@@ -1229,13 +1229,86 @@
    "venue": "Craven Cottage"
   },
   "status": "predicted",
-  "formation": "",
-  "rows": [],
-  "source": "",
-  "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Fulham (26 ธ.ค. 22:00) · Hürzeler ยืนยันว่า Mitoma ยังไม่พร้อม (กลับมาซ้อมสัปดาห์หน้า) และ Dunk พักถึงต้นมกราคม · Squawka: Struijk, Wieffer, Tzimas เป็น doubt · ฝั่ง Fulham ไม่มี Antonee Robinson (แบน) · เช็กล่าสุด 23 ธ.ค. 19:15",
-  "updatedAt": "2026-12-23T12:15:00Z",
-  "players": [],
+  "formation": "4-2-3-1",
+  "rows": [
+   1,
+   4,
+   2,
+   3,
+   1
+  ],
+  "source": "previews GW17 (Ladbrokes / Squawka / Fantasy Football Pundit)",
+  "url": "https://www.ladbrokes.com/en/news/fulham-brighton-premier-league-predictions-2026-12-26/",
+  "note": "XI จาก preview ล่าสุด (24 ธ.ค.) · หลายแหล่งตรงกันเรื่อง Verbruggen, Kadıoğlu, Vušković, Struijk, Groß, De Cuyper, Gómez และ Kostoulas แต่ยังไม่ชัดว่ารายชื่อครบ 11 คนนี้มาจากแหล่งไหน · Struijk เป็น doubt แต่ยังถูกคาดว่าจะได้ลง · Mitoma ยังไม่พร้อม และ Dunk พักถึงต้นมกราคม · ยังไม่ใช่รายชื่อทางการ",
+  "updatedAt": "2026-12-24T00:20:00Z",
+  "players": [
+   {
+    "name": "Bart Verbruggen",
+    "short": "Verbruggen",
+    "pos": "GK",
+    "photo": "img/cut/bart-verbruggen.png"
+   },
+   {
+    "name": "Costinha",
+    "short": "Costinha",
+    "pos": "RB",
+    "photo": "img/cut/costinha.png"
+   },
+   {
+    "name": "Luka Vušković",
+    "short": "Vušković",
+    "pos": "CB",
+    "photo": "img/cut/luka-vuskovic.png"
+   },
+   {
+    "name": "Pascal Struijk",
+    "short": "Struijk",
+    "pos": "CB",
+    "photo": "img/cut/pascal-struijk.png"
+   },
+   {
+    "name": "Ferdi Kadıoğlu",
+    "short": "Kadıoğlu",
+    "pos": "LB",
+    "photo": "img/cut/ferdi-kadoglu.png"
+   },
+   {
+    "name": "Chema Andrés",
+    "short": "Chema",
+    "pos": "DM",
+    "photo": "img/cut/chema-andres.png"
+   },
+   {
+    "name": "Pascal Groß",
+    "short": "Groß",
+    "pos": "DM",
+    "photo": "img/cut/pascal-gro.png"
+   },
+   {
+    "name": "Diego Gómez",
+    "short": "Gómez",
+    "pos": "RW",
+    "photo": "img/cut/diego-gomez.png"
+   },
+   {
+    "name": "Jack Hinshelwood",
+    "short": "Hinshelwood",
+    "pos": "AM",
+    "photo": "img/cut/jack-hinshelwood.png"
+   },
+   {
+    "name": "Maxim De Cuyper",
+    "short": "De Cuyper",
+    "pos": "LW",
+    "photo": "img/cut/maxim-de-cuyper.png"
+   },
+   {
+    "name": "Charalampos Kostoulas",
+    "short": "Kostoulas",
+    "pos": "ST",
+    "photo": "img/cut/charalampos-kostoulas.png"
+   }
+  ],
   "out": [
    {
     "name": "Lewis Dunk",
