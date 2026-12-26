@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "fixtures": {
   "next": {
    "date": "26 ธ.ค.",
@@ -85,7 +85,8 @@
     "comp": "PL",
     "date": "26 ธ.ค.",
     "kick": "22:00",
-    "venue": "Craven Cottage"
+    "venue": "Craven Cottage",
+    "note": "วันนี้"
    },
    {
     "home": "TOT",
@@ -1239,8 +1240,8 @@
   ],
   "source": "previews GW17 (Ladbrokes / Squawka / Fantasy Football Pundit)",
   "url": "https://www.ladbrokes.com/en/news/fulham-brighton-premier-league-predictions-2026-12-26/",
-  "note": "XI จาก preview ล่าสุด (24 ธ.ค.) · หลายแหล่งตรงกันเรื่อง Verbruggen, Kadıoğlu, Vušković, Struijk, Groß, De Cuyper, Gómez และ Kostoulas แต่ยังไม่ชัดว่ารายชื่อครบ 11 คนนี้มาจากแหล่งไหน · Struijk เป็น doubt แต่ยังถูกคาดว่าจะได้ลง · Mitoma ยังไม่พร้อม และ Dunk พักถึงต้นมกราคม · ยังไม่ใช่รายชื่อทางการ · อัปเดต 24 ธ.ค. 19:15: Hürzeler แถลงข่าวยืนยันว่า Dunk ไม่ได้ลง (Yahoo) และยังไม่มีข่าวว่า Struijk ฟิตหรือไม่ · อัปเดต 25 ธ.ค. 19:15: preview อีกชุดคาดแนวรับต่างออกไปเป็น Kadıoğlu (RB) – Vušković – Struijk – Boscagli (LB) ส่วนตำแหน่งอื่นตรงกัน",
-  "updatedAt": "2026-12-25T12:15:00Z",
+  "note": "XI จาก preview ล่าสุด (24 ธ.ค.) · หลายแหล่งตรงกันเรื่อง Verbruggen, Kadıoğlu, Vušković, Struijk, Groß, De Cuyper, Gómez และ Kostoulas แต่ยังไม่ชัดว่ารายชื่อครบ 11 คนนี้มาจากแหล่งไหน · Struijk เป็น doubt แต่ยังถูกคาดว่าจะได้ลง · Mitoma ยังไม่พร้อม และ Dunk พักถึงต้นมกราคม · ยังไม่ใช่รายชื่อทางการ · อัปเดต 24 ธ.ค. 19:15: Hürzeler แถลงข่าวยืนยันว่า Dunk ไม่ได้ลง (Yahoo) และยังไม่มีข่าวว่า Struijk ฟิตหรือไม่ · อัปเดต 25 ธ.ค. 19:15: preview อีกชุดคาดแนวรับต่างออกไปเป็น Kadıoğlu (RB) – Vušković – Struijk – Boscagli (LB) ส่วนตำแหน่งอื่นตรงกัน · อัปเดต 26 ธ.ค. 07:15: ยังไม่มีข่าวใหม่เรื่องความฟิตของ Struijk · Brighton อันดับ 3 มี 30 แต้ม ส่วน Fulham อันดับ 17 มี 13 แต้ม",
+  "updatedAt": "2026-12-26T00:15:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
