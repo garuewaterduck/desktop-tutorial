@@ -1238,10 +1238,10 @@
    3,
    1
   ],
-  "source": "previews GW17 (Ladbrokes / Squawka / Fantasy Football Pundit)",
-  "url": "https://www.ladbrokes.com/en/news/fulham-brighton-premier-league-predictions-2026-12-26/",
-  "note": "XI จาก preview ล่าสุด (24 ธ.ค.) · หลายแหล่งตรงกันเรื่อง Verbruggen, Kadıoğlu, Vušković, Struijk, Groß, De Cuyper, Gómez และ Kostoulas แต่ยังไม่ชัดว่ารายชื่อครบ 11 คนนี้มาจากแหล่งไหน · Struijk เป็น doubt แต่ยังถูกคาดว่าจะได้ลง · Mitoma ยังไม่พร้อม และ Dunk พักถึงต้นมกราคม · ยังไม่ใช่รายชื่อทางการ · อัปเดต 24 ธ.ค. 19:15: Hürzeler แถลงข่าวยืนยันว่า Dunk ไม่ได้ลง (Yahoo) และยังไม่มีข่าวว่า Struijk ฟิตหรือไม่ · อัปเดต 25 ธ.ค. 19:15: preview อีกชุดคาดแนวรับต่างออกไปเป็น Kadıoğlu (RB) – Vušković – Struijk – Boscagli (LB) ส่วนตำแหน่งอื่นตรงกัน · อัปเดต 26 ธ.ค. 07:15: ยังไม่มีข่าวใหม่เรื่องความฟิตของ Struijk · Brighton อันดับ 3 มี 30 แต้ม ส่วน Fulham อันดับ 17 มี 13 แต้ม",
-  "updatedAt": "2026-12-26T00:15:00Z",
+  "source": "WhoScored / Football Faithful (preview 26 ธ.ค.)",
+  "url": "https://www.whoscored.com/articles/wRr__toUvE65vfjXfNjoYQ/show/cng111-20261226-fulham-vs-brighton-prediction-1798268826",
+  "note": "อัปเดต 26 ธ.ค. 19:15: เปลี่ยนเป็น XI ที่ preview ล่าสุดคาดไว้มากกว่า คือ Kadıoğlu (RB), Vušković, Struijk และ Boscagli (LB) · preview ก่อนหน้าคาดว่า Costinha จะเล่น RB และ Kadıoğlu จะเล่น LB · ตำแหน่งอื่นตรงกันทุกแหล่ง · Hürzeler ยืนยันว่า Dunk พลาดเกมนี้และเกม Tottenham · Mitoma ยังไม่พร้อม · ยังไม่ใช่รายชื่อทางการ (ประกาศราว 21:00)",
+  "updatedAt": "2026-12-26T12:15:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
@@ -1250,10 +1250,10 @@
     "photo": "img/cut/bart-verbruggen.png"
    },
    {
-    "name": "Costinha",
-    "short": "Costinha",
+    "name": "Ferdi Kadıoğlu",
+    "short": "Kadıoğlu",
     "pos": "RB",
-    "photo": "img/cut/costinha.png"
+    "photo": "img/cut/ferdi-kadoglu.png"
    },
    {
     "name": "Luka Vušković",
@@ -1268,22 +1268,22 @@
     "photo": "img/cut/pascal-struijk.png"
    },
    {
-    "name": "Ferdi Kadıoğlu",
-    "short": "Kadıoğlu",
+    "name": "Olivier Boscagli",
+    "short": "Boscagli",
     "pos": "LB",
-    "photo": "img/cut/ferdi-kadoglu.png"
-   },
-   {
-    "name": "Chema Andrés",
-    "short": "Chema",
-    "pos": "DM",
-    "photo": "img/cut/chema-andres.png"
+    "photo": "img/cut/olivier-boscagli.png"
    },
    {
     "name": "Pascal Groß",
     "short": "Groß",
     "pos": "DM",
     "photo": "img/cut/pascal-gro.png"
+   },
+   {
+    "name": "Chema Andrés",
+    "short": "Chema",
+    "pos": "DM",
+    "photo": "img/cut/chema-andres.png"
    },
    {
     "name": "Diego Gómez",
