@@ -107,13 +107,43 @@
  },
  "items": [
   {
+   "id": "hurzeler-hinshelwood-special",
+   "date": "2026-12-27",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hürzeler ชม Hinshelwood 'มีอะไรพิเศษ' หลังยิงเบิ้ลถล่ม Fulham",
+   "summary": "หลังชนะ Fulham 4-0 Fabian Hürzeler บอกว่า Jack Hinshelwood ซึ่งยิง 2 ประตู 'มีอะไรบางอย่างที่พิเศษ' และชื่นชมความเป็นผู้นำของเขา โดยย้ำว่าจะไม่ตัดสินผลงานของ Hinshelwood จากจำนวนประตูอย่างเดียว เขายังขอบคุณแฟนบอลที่เดินทางไปเชียร์และทีมงาน",
+   "angle": "Hinshelwood 2 ประตู + ความเป็นผู้นำ — ชวนแฟนโหวตผู้เล่นยอดเยี่ยมเดือนธันวาคม",
+   "source": "Yahoo Sports / Sky Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://sports.yahoo.com/soccer/articles/hurzeler-hails-special-brighton-star-185000356.html",
+   "more": [
+    {
+     "label": "Sky Sports",
+     "url": "https://www.skysports.com/football/news/13626795/fulham-0-4-brighton-alvaro-arbeloa-booed-as-jack-hinshelwood-scores-twice-in-dominant-premier-league-win-for-seagulls"
+    },
+    {
+     "label": "Yahoo (What Hurzeler said)",
+     "url": "https://sports.yahoo.com/soccer/articles/fulham-0-4-brighton-hurzeler-183701762.html"
+    }
+   ],
+   "searchTerm": "Hurzeler Hinshelwood special",
+   "teams": [
+    "BHA",
+    "FUL"
+   ],
+   "image": "img/p_hinshelwood.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "fulham-0-4",
    "date": "2026-12-27",
    "level": "major",
    "cat": "result",
-   "headline": "Fulham 0-4 Brighton: Hinshelwood ยิงเบิ้ล — ขึ้นอันดับ 2 ของตาราง",
-   "summary": "Jack Hinshelwood ยิง 2 ประตูในนาทีที่ 6 และ 50, Charalampos Kostoulas ยิงเพิ่มนาทีที่ 57 และ Yasin Ayari ปิดท้ายนาทีที่ 90 Brighton ถล่ม Fulham 4-0 ที่ Craven Cottage วัน Boxing Day ยิงไป 21 ครั้ง ส่วน Fulham ยิงได้ 4 ครั้ง และครองบอล 64% ทีมขึ้นอันดับ 2 มี 33 แต้ม ตามหลัง Arsenal 4 แต้ม",
-   "angle": "อันดับ 2 ของตาราง! — ชวนแฟนคุยว่า Brighton ลุ้นแชมป์ได้จริงไหม",
+   "headline": "Fulham 0-4 Brighton: Hinshelwood ยิงเบิ้ล — แซงขึ้นอันดับ 2 (อย่างน้อยชั่วคราว)",
+   "summary": "Jack Hinshelwood ยิง 2 ประตูในนาทีที่ 6 และ 50, Charalampos Kostoulas ยิงเพิ่มนาทีที่ 57 และ Yasin Ayari ปิดท้ายนาทีที่ 90 Brighton ถล่ม Fulham 4-0 ที่ Craven Cottage วัน Boxing Day ยิงไป 21 ครั้ง ส่วน Fulham ยิงได้ 4 ครั้ง และครองบอล 64% ทีมมี 33 แต้ม และแซงขึ้นอันดับ 2 ทันทีหลังเกม แต่มีรายงานหนึ่งระบุว่าหลังเกมอื่นจบลง Brighton ตกไปอยู่อันดับ 3 (อันดับสุดท้ายของสัปดาห์ยังไม่ยืนยัน)",
+   "angle": "33 แต้มหลัง 17 นัด — ชวนแฟนคุยว่า Brighton ลุ้น top 4 ได้จริงไหม",
    "source": "beIN Sports",
    "author": "",
    "tier": 2,
@@ -792,32 +822,6 @@
    "imageKind": "player"
   },
   {
-   "id": "forest-preview-statszone",
-   "date": "2026-12-03",
-   "level": "medium",
-   "cat": "preview",
-   "headline": "พรีวิวเกม Forest: สื่อคาด Boscagli กลับมาตัวจริง — Mitoma ยังไม่พร้อม",
-   "summary": "The Stats Zone คาดว่า Brighton จะใช้ 4-2-3-1 เกมเยือน Nottingham Forest วันเสาร์ที่ City Ground โดย Olivier Boscagli กลับมาหลังพ้นโทษแบน คู่กับ Pascal Struijk และ Luka Vušković ส่วน Kostoulas ยังเป็นหน้าเป้า Kaoru Mitoma ยังไม่ฟิตพอ ขณะที่ฝั่ง Forest ขาด Liam Delap ที่ติดแบน (ข้อมูลจากแหล่งเดียว ยังไม่มีการยืนยันจากสโมสร)",
-   "angle": "Brighton ไม่ได้ประตูในลีกมา 3 นัด — ถามแฟนว่าเกม Forest ควรเปลี่ยนอะไรในเกมรุก",
-   "source": "The Stats Zone",
-   "author": "",
-   "tier": 3,
-   "url": "https://www.thestatszone.com/nottingham-forest-vs-brighton-preview-team-news-prediction-243679",
-   "more": [
-    {
-     "label": "Sky Sports (Bournemouth 0-0 Brighton)",
-     "url": "https://www.skysports.com/football/news/13618395/bournemouth-0-0-brighton-cherries-see-11-game-winning-run-end-with-goalless-draw"
-    }
-   ],
-   "searchTerm": "Nottingham Forest vs Brighton preview",
-   "teams": [
-    "NFO",
-    "BHA"
-   ],
-   "image": "img/t_NFO_1.jpg",
-   "imageKind": "wide"
-  },
-  {
    "id": "bournemouth-0-0",
    "date": "2026-12-03",
    "level": "major",
@@ -1237,8 +1241,8 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Tottenham — จะอัปเดตเมื่อสื่อออก preview · Dunk พลาดเกมนี้ (Hürzeler ยืนยัน)",
-  "updatedAt": "2026-12-27T00:20:00Z",
+  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Tottenham (30 ธ.ค. 02:30) · Dunk พลาดเกมนี้ (Hürzeler ยืนยัน) · เช็กล่าสุด 27 ธ.ค. 19:15",
+  "updatedAt": "2026-12-27T12:15:00Z",
   "players": [],
   "out": [
    {
