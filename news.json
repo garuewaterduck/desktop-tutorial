@@ -1,38 +1,27 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "fixtures": {
   "next": {
-   "date": "26 ธ.ค.",
+   "date": "30 ธ.ค.",
    "comp": "พรีเมียร์ลีก",
-   "opp": "ฟูแล่ม",
-   "venue": "เยือน · Craven Cottage"
+   "opp": "ท็อตแนม ฮ็อตสเปอร์",
+   "venue": "เยือน · Tottenham Hotspur Stadium"
   },
   "later": [
-   {
-    "date": "30 ธ.ค.",
-    "comp": "พรีเมียร์ลีก",
-    "opp": "ท็อตแนม ฮ็อตสเปอร์",
-    "venue": "เยือน"
-   },
    {
     "date": "2 ม.ค.",
     "comp": "พรีเมียร์ลีก",
     "opp": "แมนเชสเตอร์ ยูไนเต็ด",
     "venue": "เหย้า"
+   },
+   {
+    "date": "9 ม.ค.",
+    "comp": "เอฟเอ คัพ",
+    "opp": "ฟูแล่ม",
+    "venue": "เยือน"
    }
   ],
   "form": [
-   {
-    "r": "D",
-    "home": "NFO",
-    "away": "BHA",
-    "hs": 0,
-    "as": 0,
-    "comp": "PL",
-    "date": "6 ธ.ค.",
-    "id": "2494138",
-    "iso": "2026-12-05T17:30:00Z"
-   },
    {
     "r": "D",
     "home": "BHA",
@@ -76,18 +65,20 @@
     "date": "20 ธ.ค.",
     "id": "2494155",
     "iso": "2026-12-20T14:00:00Z"
+   },
+   {
+    "r": "W",
+    "home": "FUL",
+    "away": "BHA",
+    "hs": 0,
+    "as": 4,
+    "comp": "PL",
+    "date": "26 ธ.ค.",
+    "id": "2494162",
+    "iso": "2026-12-26T15:00:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "FUL",
-    "away": "BHA",
-    "comp": "PL",
-    "date": "26 ธ.ค.",
-    "kick": "22:00",
-    "venue": "Craven Cottage",
-    "note": "วันนี้"
-   },
    {
     "home": "TOT",
     "away": "BHA",
@@ -103,10 +94,48 @@
     "date": "2 ม.ค.",
     "kick": "19:30",
     "venue": "Amex"
+   },
+   {
+    "home": "FUL",
+    "away": "BHA",
+    "comp": "FAC",
+    "date": "9 ม.ค.",
+    "kick": "22:00",
+    "venue": "Craven Cottage"
    }
   ]
  },
  "items": [
+  {
+   "id": "fulham-0-4",
+   "date": "2026-12-27",
+   "level": "major",
+   "cat": "result",
+   "headline": "Fulham 0-4 Brighton: Hinshelwood ยิงเบิ้ล — ขึ้นอันดับ 2 ของตาราง",
+   "summary": "Jack Hinshelwood ยิง 2 ประตูในนาทีที่ 6 และ 50, Charalampos Kostoulas ยิงเพิ่มนาทีที่ 57 และ Yasin Ayari ปิดท้ายนาทีที่ 90 Brighton ถล่ม Fulham 4-0 ที่ Craven Cottage วัน Boxing Day ยิงไป 21 ครั้ง ส่วน Fulham ยิงได้ 4 ครั้ง และครองบอล 64% ทีมขึ้นอันดับ 2 มี 33 แต้ม ตามหลัง Arsenal 4 แต้ม",
+   "angle": "อันดับ 2 ของตาราง! — ชวนแฟนคุยว่า Brighton ลุ้นแชมป์ได้จริงไหม",
+   "source": "beIN Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/fulham-0-4-brighton-hurzelers-side-climb-to-second-with-boxing-day-rout-2026-12-26",
+   "more": [
+    {
+     "label": "Brighton & Hove News",
+     "url": "https://www.brightonandhovenews.org/2026/12/26/boxing-day-treat-as-brighton-and-hove-albion-thrash-fulham-away/"
+    },
+    {
+     "label": "FotMob",
+     "url": "https://www.fotmob.com/news/22clpbvdyr3f1pbowo5yk7268-fulham-0-4-brighton-hurzelers-side-climb-second-boxing-day-rout"
+    }
+   ],
+   "searchTerm": "Fulham 0-4 Brighton",
+   "teams": [
+    "FUL",
+    "BHA"
+   ],
+   "image": "img/ev_ful.jpg",
+   "imageKind": "wide"
+  },
   {
    "id": "mitoma-dunk-fulham-update",
    "date": "2026-12-23",
@@ -819,32 +848,6 @@
    "imageKind": "wide"
   },
   {
-   "id": "verbruggen-bou-motm",
-   "date": "2026-12-03",
-   "level": "medium",
-   "cat": "analysis",
-   "headline": "Bart Verbruggen เซฟ 5 ครั้ง คว้า man of the match เกม Bournemouth",
-   "summary": "Bart Verbruggen เซฟได้ 5 ครั้ง รวมถึงเซฟต่ำปัดลูกของ Amine Adli นาที 25 และใช้ขาเซฟ David Brooks นาที 69 จนได้ man of the match และ Sofascore rating 9.1 ช่วงท้ายเกม Bournemouth เป็นฝ่ายมีโอกาสดีกว่า",
-   "angle": "โพสต์คลิปเซฟของ Verbruggen + ถามแฟนว่าเซฟไหนเด็ดที่สุด",
-   "source": "Sofascore / Dave.sport",
-   "author": "",
-   "tier": 3,
-   "url": "https://www.sofascore.com/news/verbruggen-keeps-bournemouth-out-as-brighton-earn-a-0-0-draw",
-   "more": [
-    {
-     "label": "Dave.sport",
-     "url": "https://dave.sport/news/bournemouth-0-0-brighton-match-report/"
-    }
-   ],
-   "searchTerm": "Verbruggen saves Bournemouth Brighton 0-0",
-   "teams": [
-    "BHA",
-    "BOU"
-   ],
-   "image": "img/p_verbruggen.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "hurzeler-presser-bournemouth",
    "date": "2026-12-02",
    "level": "major",
@@ -1221,95 +1224,22 @@
  ],
  "lineup": {
   "match": {
-   "home": "FUL",
+   "home": "TOT",
    "away": "BHA",
    "comp": "PL",
-   "date": "26 ธ.ค.",
-   "kick": "22:00",
-   "iso": "2026-12-26T15:00:00Z",
-   "venue": "Craven Cottage"
+   "date": "30 ธ.ค.",
+   "kick": "02:30",
+   "iso": "2026-12-29T19:30:00Z",
+   "venue": "Tottenham Hotspur Stadium"
   },
   "status": "predicted",
-  "formation": "4-2-3-1",
-  "rows": [
-   1,
-   4,
-   2,
-   3,
-   1
-  ],
-  "source": "WhoScored / Football Faithful (preview 26 ธ.ค.)",
-  "url": "https://www.whoscored.com/articles/wRr__toUvE65vfjXfNjoYQ/show/cng111-20261226-fulham-vs-brighton-prediction-1798268826",
-  "note": "อัปเดต 26 ธ.ค. 19:15: เปลี่ยนเป็น XI ที่ preview ล่าสุดคาดไว้มากกว่า คือ Kadıoğlu (RB), Vušković, Struijk และ Boscagli (LB) · preview ก่อนหน้าคาดว่า Costinha จะเล่น RB และ Kadıoğlu จะเล่น LB · ตำแหน่งอื่นตรงกันทุกแหล่ง · Hürzeler ยืนยันว่า Dunk พลาดเกมนี้และเกม Tottenham · Mitoma ยังไม่พร้อม · ยังไม่ใช่รายชื่อทางการ (ประกาศราว 21:00)",
-  "updatedAt": "2026-12-26T12:15:00Z",
-  "players": [
-   {
-    "name": "Bart Verbruggen",
-    "short": "Verbruggen",
-    "pos": "GK",
-    "photo": "img/cut/bart-verbruggen.png"
-   },
-   {
-    "name": "Ferdi Kadıoğlu",
-    "short": "Kadıoğlu",
-    "pos": "RB",
-    "photo": "img/cut/ferdi-kadoglu.png"
-   },
-   {
-    "name": "Luka Vušković",
-    "short": "Vušković",
-    "pos": "CB",
-    "photo": "img/cut/luka-vuskovic.png"
-   },
-   {
-    "name": "Pascal Struijk",
-    "short": "Struijk",
-    "pos": "CB",
-    "photo": "img/cut/pascal-struijk.png"
-   },
-   {
-    "name": "Olivier Boscagli",
-    "short": "Boscagli",
-    "pos": "LB",
-    "photo": "img/cut/olivier-boscagli.png"
-   },
-   {
-    "name": "Pascal Groß",
-    "short": "Groß",
-    "pos": "DM",
-    "photo": "img/cut/pascal-gro.png"
-   },
-   {
-    "name": "Chema Andrés",
-    "short": "Chema",
-    "pos": "DM",
-    "photo": "img/cut/chema-andres.png"
-   },
-   {
-    "name": "Diego Gómez",
-    "short": "Gómez",
-    "pos": "RW",
-    "photo": "img/cut/diego-gomez.png"
-   },
-   {
-    "name": "Jack Hinshelwood",
-    "short": "Hinshelwood",
-    "pos": "AM",
-    "photo": "img/cut/jack-hinshelwood.png"
-   },
-   {
-    "name": "Maxim De Cuyper",
-    "short": "De Cuyper",
-    "pos": "LW",
-    "photo": "img/cut/maxim-de-cuyper.png"
-   },
-   {
-    "name": "Charalampos Kostoulas",
-    "short": "Kostoulas",
-    "pos": "ST",
-    "photo": "img/cut/charalampos-kostoulas.png"
-   }
-  ],
+  "formation": "",
+  "rows": [],
+  "source": "",
+  "url": "",
+  "note": "ยังไม่มี predicted XI สำหรับเกมเยือน Tottenham — จะอัปเดตเมื่อสื่อออก preview · Dunk พลาดเกมนี้ (Hürzeler ยืนยัน)",
+  "updatedAt": "2026-12-27T00:20:00Z",
+  "players": [],
   "out": [
    {
     "name": "Lewis Dunk",
@@ -1534,6 +1464,42 @@
    ],
    "reds": [],
    "source": "TheSportsDB + TNT Sports / ESPN"
+  },
+  "2494162": {
+   "home": "FUL",
+   "away": "BHA",
+   "hs": 0,
+   "as": 4,
+   "comp": "PL",
+   "iso": "2026-12-26T15:00:00Z",
+   "goals": [
+    {
+     "min": "6",
+     "side": "A",
+     "player": "Hinshelwood",
+     "note": ""
+    },
+    {
+     "min": "50",
+     "side": "A",
+     "player": "Hinshelwood",
+     "note": ""
+    },
+    {
+     "min": "57",
+     "side": "A",
+     "player": "Kostoulas",
+     "note": ""
+    },
+    {
+     "min": "90",
+     "side": "A",
+     "player": "Ayari",
+     "note": ""
+    }
+   ],
+   "reds": [],
+   "source": "TheSportsDB + beIN Sports / Brighton & Hove News"
   }
  }
 }
