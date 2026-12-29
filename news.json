@@ -107,6 +107,26 @@
  },
  "items": [
   {
+   "id": "gabriel-sara-rumour",
+   "date": "2026-12-29",
+   "level": "rumour",
+   "cat": "transfer",
+   "headline": "ข่าวลือ: Brighton สนใจ Gabriel Sara กองกลาง Galatasaray",
+   "summary": "มีรายงานว่า Brighton สนใจ Gabriel Sara กองกลางชาว Brazil วัย 27 ปีของ Galatasaray ซึ่งตั้งราคาไว้ราว €25m แต่ตัวผู้เล่นมีรายงานว่าอยากย้ายไป Napoli มากกว่า (ข่าวจากแหล่งรวบรวมข่าวแหล่งเดียว ยังไม่มีสื่อหลักยืนยัน)",
+   "angle": "Sara จะเหมาะกับแดนกลาง Brighton ไหม? ชวนแฟนโหวตก่อนตลาดมกราคมเปิด",
+   "source": "LiveScore Daily News",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.livescore.com/en/news/football/team/brighton/daily/tuesday-brighton-daily-news-20261229/",
+   "more": [],
+   "searchTerm": "Gabriel Sara Brighton",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/p_sara.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "hurzeler-hinshelwood-special",
    "date": "2026-12-27",
    "level": "medium",
@@ -792,36 +812,6 @@
    "imageKind": "player"
   },
   {
-   "id": "forest-predicted-xi-rutter",
-   "date": "2026-12-04",
-   "level": "medium",
-   "cat": "injury",
-   "headline": "สื่อคาด XI เกม Forest: Rutter ยืนหน้าเป้า — Boscagli กลับแนวรับ",
-   "summary": "Sports Mole และ Racing Post คาดว่า Brighton จะใช้ 4-2-3-1 ที่ City Ground โดยมี Georginio Rutter เป็น striker, Yasin Ayari เล่น No.10 และ Maxim De Cuyper ขยับขึ้นไปเล่นปีกซ้าย ส่วน Olivier Boscagli กลับมาหลังพ้นโทษแบน ทั้งสองเจ้าเห็นต่างกันที่ right-back (Costinha หรือ Kadıoğlu) และปีกขวา (Diego Gómez หรือ Yankuba Minteh) เป็นเพียงการคาดการณ์ ยังไม่ใช่รายชื่อทางการ",
-   "angle": "โพลแฟน: เกม Forest อยากเห็น Rutter หรือ Kostoulas ยืนหน้าเป้า?",
-   "source": "Sports Mole",
-   "author": "",
-   "tier": 3,
-   "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html",
-   "more": [
-    {
-     "label": "Racing Post (predicted XI)",
-     "url": "https://www.racingpost.com/sport/football-tips/premier-league/nottingham-forest-vs-brighton-predictions-team-news-odds-betting-tips-bet-builder-aaOAk1M8I29s/"
-    },
-    {
-     "label": "Squawka preview",
-     "url": "https://www.squawka.com/us/news/premier-league/match-preview-nottingham-forest-vs-brighton-05-12-26-premier-league/"
-    }
-   ],
-   "searchTerm": "Nottingham Forest vs Brighton predicted lineup",
-   "teams": [
-    "NFO",
-    "BHA"
-   ],
-   "image": "img/p_rutter.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "bournemouth-0-0",
    "date": "2026-12-03",
    "level": "major",
@@ -1247,8 +1237,8 @@
   ],
   "source": "previews (Sports Mole / Khelnow / Squawka / The False 9)",
   "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
-  "note": "XI จาก preview ล่าสุด (28 ธ.ค.) — คาดว่าจะใช้ชุดเดียวกับที่ชนะ Fulham 4-0 · ยังไม่มีแหล่งไหนคาดต่างออกไปสำหรับ Brighton · Dunk, Mitoma, Ferguson, Yalcouyé, Yohanna, Tzimas ไม่ได้ลง · ยังไม่ใช่รายชื่อทางการ · เช็กล่าสุด 28 ธ.ค. 19:15 ยังไม่พบแถลงข่าวก่อนเกมนัดนี้ · อัปเดต 29 ธ.ค. 07:15: The False 9 ก็คาดว่า Brighton จะใช้ XI ชุดเดิม (unchanged) · Mitoma กลับมาซ้อมแล้วแต่ยังไม่เต็มที่ และ Hürzeler ไม่ระบุวันกลับมาลงสนาม",
-  "updatedAt": "2026-12-29T00:15:00Z",
+  "note": "XI จาก preview ล่าสุด (28 ธ.ค.) — คาดว่าจะใช้ชุดเดียวกับที่ชนะ Fulham 4-0 · ยังไม่มีแหล่งไหนคาดต่างออกไปสำหรับ Brighton · Dunk, Mitoma, Ferguson, Yalcouyé, Yohanna, Tzimas ไม่ได้ลง · ยังไม่ใช่รายชื่อทางการ · เช็กล่าสุด 28 ธ.ค. 19:15 ยังไม่พบแถลงข่าวก่อนเกมนัดนี้ · อัปเดต 29 ธ.ค. 07:15: The False 9 ก็คาดว่า Brighton จะใช้ XI ชุดเดิม (unchanged) · Mitoma กลับมาซ้อมแล้วแต่ยังไม่เต็มที่ และ Hürzeler ไม่ระบุวันกลับมาลงสนาม · เช็กล่าสุด 29 ธ.ค. 19:15 ยังไม่มีข่าวทีมเพิ่มเติม",
+  "updatedAt": "2026-12-29T12:15:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
