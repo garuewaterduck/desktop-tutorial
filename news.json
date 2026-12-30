@@ -107,6 +107,36 @@
  },
  "items": [
   {
+   "id": "hurzeler-spurs-take-point",
+   "date": "2026-12-30",
+   "level": "medium",
+   "cat": "press",
+   "headline": "Hürzeler รับ 1 แต้มจาก Spurs — หัวเราะใส่เสียงบ่นเรื่องฟรีคิกตีเสมอ",
+   "summary": "Fabian Hürzeler บอก BBC Match of the Day ว่า Brighton 'เป็นทีมที่ดีกว่าในครึ่งแรก' แต่เสียประตู 'แบบไม่ทันตั้งตัว' และยอมรับว่าครึ่งหลัง Tottenham มีโอกาสดีกว่า จึงพอใจที่จะรับ 1 แต้มไปต่อยอด ส่วนฝั่ง Spurs ไม่พอใจที่ Pascal Groß เล่นฟรีคิกเร็ว (จากจังหวะแฮนด์บอลของ Conor Gallagher) ก่อนแนวรับตั้งตัว จนนำไปสู่ประตูของ Kostoulas ซึ่ง Hürzeler ตอบแบบขำๆ ว่าพอใจกับประตูนี้",
+   "angle": "ฟรีคิกเร็วของ Groß ฉลาดหรือเอาเปรียบ? ชวนแฟนโหวต ก่อนเกมเจ้าบ้านพบ Man United 2 ม.ค.",
+   "source": "Yahoo Sports / SoccerNews",
+   "author": "",
+   "tier": 2,
+   "url": "https://uk.sports.yahoo.com/news/hurzeler-laughs-off-spurs-complaints-050000525.html",
+   "more": [
+    {
+     "label": "Yahoo (What Hurzeler said)",
+     "url": "https://sports.yahoo.com/soccer/articles/tottenham-1-1-brighton-hurzeler-100703105.html"
+    },
+    {
+     "label": "SoccerNews",
+     "url": "https://www.soccernews.com/brighton-boss-hurzeler-will-take-the-point-from-spurs-draw/410894/"
+    }
+   ],
+   "searchTerm": "Hurzeler take the point Spurs",
+   "teams": [
+    "BHA",
+    "TOT"
+   ],
+   "image": "img/p_hurzeler.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "tottenham-1-1",
    "date": "2026-12-30",
    "level": "major",
@@ -718,32 +748,6 @@
    "imageKind": "player"
   },
   {
-   "id": "camara-monaco-rumour",
-   "date": "2026-12-05",
-   "level": "rumour",
-   "cat": "transfer",
-   "headline": "ข่าวลือ: Brighton อยู่ในกลุ่มจับตา Lamine Camara กองกลาง Monaco ก่อนตลาดมกราคม",
-   "summary": "สื่อหลายเจ้ารายงานว่า Brighton เป็นหนึ่งในสโมสร Premier League ที่ติดตาม Lamine Camara กองกลางทีมชาติ Senegal ของ Monaco ร่วมกับ Liverpool, Crystal Palace และ Newcastle ก่อนตลาดเดือนมกราคม 2027 แต่หลายรายงานชี้ว่า Liverpool เป็นตัวเต็ง และตัวเลขค่าตัวยังขัดกัน (ราว £47m–€70m) ยังไม่มีการยืนยันจากสโมสรใด",
-   "angle": "Brighton จะเจอ Monaco ใน Conference League 11 ธ.ค. — Camara คือตัวที่ทีมแมวมองจะได้ดูกับตา คุ้มไหมถ้าราคาเกิน £45m?",
-   "source": "Sports Mole / Newsy Today",
-   "author": "",
-   "tier": 3,
-   "url": "https://www.sportsmole.co.uk/football/as-monaco/transfer-talk/news/four-pl-contenders-in-race-for-monaco-starlet-camara-in-january_605940.html",
-   "more": [
-    {
-     "label": "Newsy Today: Liverpool face Brighton battle for Camara",
-     "url": "https://www.newsy-today.com/liverpool-face-brighton-battle-for-46m-camara-in-january/"
-    }
-   ],
-   "searchTerm": "Lamine Camara Brighton Monaco January",
-   "teams": [
-    "MON",
-    "BHA"
-   ],
-   "image": "img/p_camara.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "dunk-out-forest",
    "date": "2026-12-04",
    "level": "major",
@@ -1235,8 +1239,8 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มี predicted XI สำหรับเกม Man United — จะอัปเดตเมื่อสื่อออก preview · Hürzeler คาดว่า Dunk จะกลับมาต้นมกราคม",
-  "updatedAt": "2026-12-30T00:20:00Z",
+  "note": "ยังไม่มีสื่อเผยแพร่ predicted XI สำหรับเกม BHA–MUN (2 ม.ค.) — จะอัปเดตเมื่อมีพรีวิวที่เชื่อถือได้",
+  "updatedAt": "2026-12-30T12:20:00Z",
   "players": [],
   "out": [
    {
