@@ -1,38 +1,27 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "fixtures": {
   "next": {
-   "date": "30 ธ.ค.",
+   "date": "2 ม.ค.",
    "comp": "พรีเมียร์ลีก",
-   "opp": "ท็อตแนม ฮ็อตสเปอร์",
-   "venue": "เยือน · Tottenham Hotspur Stadium"
+   "opp": "แมนเชสเตอร์ ยูไนเต็ด",
+   "venue": "เหย้า · Amex"
   },
   "later": [
-   {
-    "date": "2 ม.ค.",
-    "comp": "พรีเมียร์ลีก",
-    "opp": "แมนเชสเตอร์ ยูไนเต็ด",
-    "venue": "เหย้า"
-   },
    {
     "date": "9 ม.ค.",
     "comp": "เอฟเอ คัพ",
     "opp": "ฟูแล่ม",
     "venue": "เยือน"
+   },
+   {
+    "date": "16 ม.ค.",
+    "comp": "พรีเมียร์ลีก",
+    "opp": "เบรนท์ฟอร์ด",
+    "venue": "เยือน"
    }
   ],
   "form": [
-   {
-    "r": "D",
-    "home": "BHA",
-    "away": "MON",
-    "hs": 2,
-    "as": 2,
-    "comp": "UECL",
-    "date": "11 ธ.ค.",
-    "id": "2594704",
-    "iso": "2026-12-10T20:00:00Z"
-   },
    {
     "r": "W",
     "home": "BHA",
@@ -76,17 +65,20 @@
     "date": "26 ธ.ค.",
     "id": "2494162",
     "iso": "2026-12-26T15:00:00Z"
+   },
+   {
+    "r": "D",
+    "home": "TOT",
+    "away": "BHA",
+    "hs": 1,
+    "as": 1,
+    "comp": "PL",
+    "date": "30 ธ.ค.",
+    "id": "2494174",
+    "iso": "2026-12-29T19:30:00Z"
    }
   ],
   "upcoming": [
-   {
-    "home": "TOT",
-    "away": "BHA",
-    "comp": "PL",
-    "date": "30 ธ.ค.",
-    "kick": "02:30",
-    "venue": "Tottenham Hotspur Stadium"
-   },
    {
     "home": "BHA",
     "away": "MUN",
@@ -102,10 +94,48 @@
     "date": "9 ม.ค.",
     "kick": "22:00",
     "venue": "Craven Cottage"
+   },
+   {
+    "home": "BRE",
+    "away": "BHA",
+    "comp": "PL",
+    "date": "16 ม.ค.",
+    "kick": "22:00",
+    "venue": "Gtech Community Stadium"
    }
   ]
  },
  "items": [
+  {
+   "id": "tottenham-1-1",
+   "date": "2026-12-30",
+   "level": "major",
+   "cat": "result",
+   "headline": "Tottenham 1-1 Brighton: Kostoulas ตีเสมอ — Spurs ยิงชนเสา 2 ครั้ง",
+   "summary": "Omar Marmoush ยิงนำให้ Tottenham ตั้งแต่นาทีที่ 4 ก่อนที่ Charalampos Kostoulas จะวอลเลย์ตีเสมอนาทีที่ 33 จากลูกฟรีคิกของ Pascal Groß Spurs ยิงชนเสา 2 ครั้ง (Marmoush และ Porro) และเล่นดีกว่าในครึ่งหลัง แต่ยิงไม่เพิ่ม Brighton ยังอยู่อันดับ 3 ตามรายงานของ Sky Sports",
+   "angle": "Kostoulas ยิงอีกแล้ว! ชวนแฟนนับว่าเดือนธันวาคมเขายิงไปกี่ลูก",
+   "source": "Sky Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/5708303327466522232",
+   "more": [
+    {
+     "label": "TNT Sports",
+     "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/tottenham-hotspur-brighton-hove-albion_mtc21883001/live-commentary.shtml"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://africa.espn.com/football/match/_/gameId/401879186"
+    }
+   ],
+   "searchTerm": "Tottenham 1-1 Brighton",
+   "teams": [
+    "TOT",
+    "BHA"
+   ],
+   "image": "img/ev_tot.jpg",
+   "imageKind": "wide"
+  },
   {
    "id": "gabriel-sara-rumour",
    "date": "2026-12-29",
@@ -714,32 +744,6 @@
    "imageKind": "player"
   },
   {
-   "id": "forest-delap-banned",
-   "date": "2026-12-05",
-   "level": "medium",
-   "cat": "injury",
-   "headline": "Forest ไม่มี Liam Delap เกมพบ Brighton — ติดแบนใบเหลืองสะสม 5 ใบ",
-   "summary": "Nottingham Forest จะขาด Liam Delap ในเกมพบ Brighton ที่ City Ground คืนนี้ (00:30 เวลาไทย) เพราะโดนแบนจากใบเหลืองสะสมครบ 5 ใบ สื่อส่วนใหญ่คาดว่า Chris Wood จะได้ลงตัวจริงแทน ขณะที่ Nicolás Domínguez เจ็บกล้ามเนื้อ และ James McAtee ยังไม่แน่ว่าจะหาย hamstring ทันหรือไม่",
-   "angle": "Forest ขาดหน้าเป้าตัวหลัก — โอกาสของแนวรับ Vušković/Struijk/Boscagli เก็บ clean sheet นัดที่ 2 ติด?",
-   "source": "Sports Mole / The False 9",
-   "author": "",
-   "tier": 3,
-   "url": "https://thefalse9.com/2026/12/nottingham-forest-vs-brighton-predicted-lineup-team-news-5-december.html",
-   "more": [
-    {
-     "label": "Sports Mole (team news Forest vs Brighton)",
-     "url": "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/team-news/nottm-forest-vs-brighton-injury-suspension-list-predicted-xis_610434.html"
-    }
-   ],
-   "searchTerm": "Liam Delap suspended Nottingham Forest Brighton",
-   "teams": [
-    "NFO",
-    "BHA"
-   ],
-   "image": "img/t_NFO_1.jpg",
-   "imageKind": "wide"
-  },
-  {
    "id": "dunk-out-forest",
    "date": "2026-12-04",
    "level": "major",
@@ -1218,95 +1222,22 @@
  ],
  "lineup": {
   "match": {
-   "home": "TOT",
-   "away": "BHA",
+   "home": "BHA",
+   "away": "MUN",
    "comp": "PL",
-   "date": "30 ธ.ค.",
-   "kick": "02:30",
-   "iso": "2026-12-29T19:30:00Z",
-   "venue": "Tottenham Hotspur Stadium"
+   "date": "2 ม.ค.",
+   "kick": "19:30",
+   "iso": "2027-01-02T12:30:00Z",
+   "venue": "Amex"
   },
   "status": "predicted",
-  "formation": "4-2-3-1",
-  "rows": [
-   1,
-   4,
-   2,
-   3,
-   1
-  ],
-  "source": "previews (Sports Mole / Khelnow / Squawka / The False 9)",
-  "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
-  "note": "XI จาก preview ล่าสุด (28 ธ.ค.) — คาดว่าจะใช้ชุดเดียวกับที่ชนะ Fulham 4-0 · ยังไม่มีแหล่งไหนคาดต่างออกไปสำหรับ Brighton · Dunk, Mitoma, Ferguson, Yalcouyé, Yohanna, Tzimas ไม่ได้ลง · ยังไม่ใช่รายชื่อทางการ · เช็กล่าสุด 28 ธ.ค. 19:15 ยังไม่พบแถลงข่าวก่อนเกมนัดนี้ · อัปเดต 29 ธ.ค. 07:15: The False 9 ก็คาดว่า Brighton จะใช้ XI ชุดเดิม (unchanged) · Mitoma กลับมาซ้อมแล้วแต่ยังไม่เต็มที่ และ Hürzeler ไม่ระบุวันกลับมาลงสนาม · เช็กล่าสุด 29 ธ.ค. 19:15 ยังไม่มีข่าวทีมเพิ่มเติม",
-  "updatedAt": "2026-12-29T12:15:00Z",
-  "players": [
-   {
-    "name": "Bart Verbruggen",
-    "short": "Verbruggen",
-    "pos": "GK",
-    "photo": "img/cut/bart-verbruggen.png"
-   },
-   {
-    "name": "Ferdi Kadıoğlu",
-    "short": "Kadıoğlu",
-    "pos": "RB",
-    "photo": "img/cut/ferdi-kadoglu.png"
-   },
-   {
-    "name": "Luka Vušković",
-    "short": "Vušković",
-    "pos": "CB",
-    "photo": "img/cut/luka-vuskovic.png"
-   },
-   {
-    "name": "Pascal Struijk",
-    "short": "Struijk",
-    "pos": "CB",
-    "photo": "img/cut/pascal-struijk.png"
-   },
-   {
-    "name": "Olivier Boscagli",
-    "short": "Boscagli",
-    "pos": "LB",
-    "photo": "img/cut/olivier-boscagli.png"
-   },
-   {
-    "name": "Chema Andrés",
-    "short": "Chema",
-    "pos": "DM",
-    "photo": "img/cut/chema-andres.png"
-   },
-   {
-    "name": "Pascal Groß",
-    "short": "Groß",
-    "pos": "DM",
-    "photo": "img/cut/pascal-gro.png"
-   },
-   {
-    "name": "Diego Gómez",
-    "short": "Gómez",
-    "pos": "RW",
-    "photo": "img/cut/diego-gomez.png"
-   },
-   {
-    "name": "Jack Hinshelwood",
-    "short": "Hinshelwood",
-    "pos": "AM",
-    "photo": "img/cut/jack-hinshelwood.png"
-   },
-   {
-    "name": "Maxim De Cuyper",
-    "short": "De Cuyper",
-    "pos": "LW",
-    "photo": "img/cut/maxim-de-cuyper.png"
-   },
-   {
-    "name": "Charalampos Kostoulas",
-    "short": "Kostoulas",
-    "pos": "ST",
-    "photo": "img/cut/charalampos-kostoulas.png"
-   }
-  ],
+  "formation": "",
+  "rows": [],
+  "source": "",
+  "url": "",
+  "note": "ยังไม่มี predicted XI สำหรับเกม Man United — จะอัปเดตเมื่อสื่อออก preview · Hürzeler คาดว่า Dunk จะกลับมาต้นมกราคม",
+  "updatedAt": "2026-12-30T00:20:00Z",
+  "players": [],
   "out": [
    {
     "name": "Lewis Dunk",
@@ -1567,6 +1498,30 @@
    ],
    "reds": [],
    "source": "TheSportsDB + beIN Sports / Brighton & Hove News"
+  },
+  "2494174": {
+   "home": "TOT",
+   "away": "BHA",
+   "hs": 1,
+   "as": 1,
+   "comp": "PL",
+   "iso": "2026-12-29T19:30:00Z",
+   "goals": [
+    {
+     "min": "4",
+     "side": "H",
+     "player": "Marmoush",
+     "note": ""
+    },
+    {
+     "min": "33",
+     "side": "A",
+     "player": "Kostoulas",
+     "note": ""
+    }
+   ],
+   "reds": [],
+   "source": "TheSportsDB + Sky Sports / TNT Sports"
   }
  }
 }
