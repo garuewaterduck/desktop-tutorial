@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "fixtures": {
   "next": {
    "date": "2 ม.ค.",
@@ -106,6 +106,32 @@
   ]
  },
  "items": [
+  {
+   "id": "dunk-out-mun",
+   "date": "2026-12-31",
+   "level": "medium",
+   "cat": "injury",
+   "headline": "Team news: Dunk ยังไม่ทันเกม Man United — Hürzeler คาดกลับมาใน 2 สัปดาห์แรกของ ม.ค.",
+   "summary": "Fabian Hürzeler ยืนยันว่า Lewis Dunk (บาดเจ็บ hip flexor ซึ่งเคยมีอาการกำเริบระหว่าง rehab) จะไม่ทันเกมเปิดบ้านพบ Manchester United วันเสาร์ที่ 2 ม.ค. แต่คาดว่าจะกลับมาได้ภายใน 2 สัปดาห์แรกของเดือนมกราคม มีรายงานด้วยว่า Olivier Boscagli พร้อมลงเล่น (รายละเอียดทีมอื่นยังยืนยันได้ไม่ครบ)",
+   "angle": "ไม่มีกัปตัน Dunk อีกนัด — แฟนๆ อยากเห็นคู่เซ็นเตอร์แบ็กคู่ไหนเจอ Man United?",
+   "source": "RotoWire / Yahoo Sports",
+   "author": "",
+   "tier": 3,
+   "url": "https://www.rotowire.com/soccer/headlines/lewis-dunk-injury-remains-unavailable-saturday-555741",
+   "more": [
+    {
+     "label": "Yahoo Sports (team news)",
+     "url": "https://sports.yahoo.com/soccer/articles/brighton-team-news-confirmed-fabian-120813921.html"
+    }
+   ],
+   "searchTerm": "Dunk ruled out Manchester United Hurzeler",
+   "teams": [
+    "BHA",
+    "MUN"
+   ],
+   "image": "img/p_dunk.jpg",
+   "imageKind": "player"
+  },
   {
    "id": "hurzeler-spurs-take-point",
    "date": "2026-12-30",
@@ -723,31 +749,6 @@
    "imageKind": "wide"
   },
   {
-   "id": "hurzeler-no-panic-forest",
-   "date": "2026-12-06",
-   "level": "medium",
-   "cat": "press",
-   "headline": "Hürzeler ไม่กังวลปัญหายิงไม่เข้า: 'ไม่มีเหตุผลต้อง panic'",
-   "summary": "หลังเสมอ Forest 0-0 Fabian Hürzeler บอกว่าเกมคล้ายกับนัด Bournemouth ทีมคุมเกมและมีโอกาส แต่เจาะ low block ของ Forest ได้ยาก เขาย้ำว่าไม่มีเหตุผลต้อง panic หรือโทษใครที่ยิงไม่ได้ และชี้ว่า Brighton มี clean sheet มากที่สุดในลีก (9 นัด)",
-   "angle": "Clean sheet 9 นัดมากสุดในลีก — ชวนคุยว่าเกมรับดีขนาดนี้ ควรเปลี่ยนอะไรในเกมรุก?",
-   "source": "Sussex Express / beIN Sports",
-   "author": "",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/this-is-how-fabian-hurzeler-reacted-to-brightons-goal-drought-after-nottingham-forest-9488299",
-   "more": [
-    {
-     "label": "Irish News (PA)",
-     "url": "https://www.irishnews.com/sport/soccer/fabian-hurzeler-relaxed-despite-brightons-scoring-problems-3EWDHBJKD5JYRCEPAOD6ZFUWM4/"
-    }
-   ],
-   "searchTerm": "Hurzeler Brighton goal drought",
-   "teams": [
-    "BHA"
-   ],
-   "image": "img/p_hurzeler.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "dunk-out-forest",
    "date": "2026-12-04",
    "level": "major",
@@ -1239,14 +1240,10 @@
   "rows": [],
   "source": "",
   "url": "",
-  "note": "ยังไม่มีสื่อเผยแพร่ predicted XI สำหรับเกม BHA–MUN (2 ม.ค.) — จะอัปเดตเมื่อมีพรีวิวที่เชื่อถือได้",
-  "updatedAt": "2026-12-30T12:20:00Z",
+  "note": "ยังไม่มีสื่อเผยแพร่ predicted XI สำหรับเกม BHA–MUN (2 ม.ค.) — Dunk ไม่ทันเกมนี้; จะอัปเดตเมื่อมีพรีวิวที่เชื่อถือได้",
+  "updatedAt": "2026-12-31T00:20:00Z",
   "players": [],
   "out": [
-   {
-    "name": "Lewis Dunk",
-    "reason": "hip — คาดกลับมาต้นมกราคม"
-   },
    {
     "name": "Matt O'Riley",
     "reason": "ข้อเท้า"
@@ -1270,6 +1267,10 @@
    {
     "name": "Zadok Yohanna",
     "reason": "เจ็บ"
+   },
+   {
+    "name": "Lewis Dunk",
+    "reason": "hip flexor"
    }
   ]
  },
