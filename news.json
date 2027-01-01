@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "fixtures": {
   "next": {
    "date": "2 ม.ค.",
@@ -106,6 +106,51 @@
   ]
  },
  "items": [
+  {
+   "id": "jan-window-2027-plan",
+   "date": "2027-01-01",
+   "level": "medium",
+   "cat": "transfer",
+   "headline": "ตลาด January 2027 เปิดแล้ว: Brighton คาดว่าจะเงียบ — Barber 'ไม่คาดว่าจะยุ่งเลย'",
+   "summary": "Sky Sports สรุปแผนตลาด January ของทุกสโมสรใน Premier League โดยระบุว่า CEO Paul Barber 'ไม่คาดว่า January จะยุ่งเลย' เพราะ squad ของ Fabian Hürzeler แข็งแรงพอจะสู้หลายรายการ ชื่อที่ถูกโยงมากที่สุดคือกองหน้าวัย 19 Artem Stepanov (Leverkusen ยืมตัวไป Utrecht) แต่มีแนวโน้มเป็นดีลช่วง summer 2027 มากกว่า ขณะที่ Evan Ferguson และ Matt O'Riley อาจถูกปล่อยออก ตลาดปิด 1 ก.พ. 23:00 GMT",
+   "angle": "ตลาดเงียบแบบนี้ดีหรือไม่ดี? แฟนๆ อยากให้เสริมตำแหน่งไหนที่สุด?",
+   "source": "Sky Sports",
+   "author": "",
+   "tier": 2,
+   "url": "https://www.skysports.com/football/news/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+   "more": [
+    {
+     "label": "We Are Brighton",
+     "url": "https://www.wearebrighton.com/newsopinion/brighton-transfer-news-who-could-arrive-and-leave-in-january-2027/"
+    }
+   ],
+   "searchTerm": "Brighton January window 2027 Barber",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/t_BHA_1.jpg",
+   "imageKind": "team"
+  },
+  {
+   "id": "rumour-cvetkovic-anderlecht",
+   "date": "2027-01-01",
+   "level": "rumour",
+   "cat": "transfer",
+   "headline": "ข่าวลือ: Brighton จับตา Mihajlo Cvetkovic กองหน้าดาวรุ่ง Anderlecht (~€20m)",
+   "summary": "มีรายงานว่า Brighton ระบุตัว Mihajlo Cvetkovic กองหน้าวัยรุ่นของ Anderlecht เป็นเป้าหมายในตลาด January โดยแข่งกับ RB Leipzig และ Anderlecht ต้องการราว €20m (£17m) ข่าวนี้มาจากสื่อ Serbia แหล่งเดียว ยังไม่มีสื่อหลักยืนยัน",
+   "angle": "ข่าวแหล่งเดียว — รอดูว่าจะมีสื่อหลักยืนยันไหม",
+   "source": "Football Whispers (อ้างสื่อ Serbia)",
+   "author": "",
+   "tier": 3,
+   "url": "https://footballwhispers.com/blog/brighton-transfer-news-seagulls-identify-17m-rated-anderlecht-striker-for-january-window/",
+   "more": [],
+   "searchTerm": "Brighton Cvetkovic Anderlecht",
+   "teams": [
+    "BHA"
+   ],
+   "image": "img/t_BHA_2.jpg",
+   "imageKind": "team"
+  },
   {
    "id": "dunk-out-mun",
    "date": "2026-12-31",
@@ -664,62 +709,6 @@
     "MON"
    ],
    "image": "img/ev_mon.jpg",
-   "imageKind": "wide"
-  },
-  {
-   "id": "hurzeler-presser-monaco",
-   "date": "2026-12-10",
-   "level": "medium",
-   "cat": "press",
-   "headline": "แถลงข่าวก่อนเกม Monaco: Dunk ยังไม่ฟิต — Hürzeler เปิดทางให้ Kostoulas ลงตัวจริง",
-   "summary": "Fabian Hürzeler ยืนยันว่า Lewis Dunk ไม่พร้อมเกม Monaco แต่เป็นคนหายเจ็บเร็วและน่าจะกลับมาเร็วๆ นี้ เมื่อถูกถามว่า Charalampos Kostoulas จะได้ลงตัวจริงไหม เขาตอบว่า 'มีโอกาส' และบอกว่าจะตัดสินใจวันแข่งว่าจะ rotate กี่คน โดยย้ำว่าทีมที่ rotate ก็ยังแข็งแกร่ง",
-   "angle": "Kostoulas ได้โอกาสแล้ว — ชวนแฟนทายว่าจะยิงประตูแรกให้ทีมในรอบ 5 นัดได้ไหม",
-   "source": "Brighton & Hove Albion (official)",
-   "author": "",
-   "tier": 1,
-   "url": "https://www.brightonandhovealbion.com/media-article/every-word-from-fabian-hurzelers-pre-monaco-press-conference",
-   "more": [
-    {
-     "label": "Yahoo Sports",
-     "url": "https://sports.yahoo.com/soccer/articles/hurzeler-team-fitness-mental-side-154350338.html"
-    },
-    {
-     "label": "dave.sport",
-     "url": "https://dave.sport/news/brighton-monaco-team-news-lewis-dunk-kostoulas/"
-    }
-   ],
-   "searchTerm": "Hurzeler Monaco press conference",
-   "teams": [
-    "BHA",
-    "MON"
-   ],
-   "image": "img/p_hurzeler.jpg",
-   "imageKind": "player"
-  },
-  {
-   "id": "monaco-preview-squawka",
-   "date": "2026-12-08",
-   "level": "medium",
-   "cat": "preview",
-   "headline": "พรีวิว Brighton vs Monaco: ชนะแล้วแซงจ่าฝูง Conference League ได้",
-   "summary": "Squawka ประเมินว่าถ้า Brighton ชนะ Monaco ที่ Amex คืนวันพฤหัสฯ จะแซง Monaco ซึ่งเป็นจ่าฝูง league phase ได้ และชี้ว่า Brighton ยังไม่เสียประตูเลยใน league phase โดยทายผล Brighton ชนะ 2-0 (ข้อมูลตารางคะแนนมาจากพรีวิวแหล่งเดียว ยังไม่ได้ยืนยันกับ UEFA)",
-   "angle": "ชวนทายผลคืนวันพฤหัสฯ: Brighton จะเก็บ clean sheet ในยุโรปต่อได้ไหม?",
-   "source": "Squawka",
-   "author": "",
-   "tier": 3,
-   "url": "https://www.squawka.com/en/news/previews/brighton-vs-monaco-predictions-betting-tips-10-12-26/",
-   "more": [
-    {
-     "label": "The Stats Zone",
-     "url": "https://www.thestatszone.com/brighton-vs-monaco-preview-prediction-2026-27-uefa-conference-league-league-phase-247596"
-    }
-   ],
-   "searchTerm": "Brighton vs Monaco preview",
-   "teams": [
-    "BHA",
-    "MON"
-   ],
-   "image": "img/t_MON_1.jpg",
    "imageKind": "wide"
   },
   {
