@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "fixtures": {
   "next": {
    "date": "2 ม.ค.",
@@ -85,7 +85,8 @@
     "comp": "PL",
     "date": "2 ม.ค.",
     "kick": "19:30",
-    "venue": "Amex"
+    "venue": "Amex",
+    "note": "วันนี้"
    },
    {
     "home": "FUL",
@@ -1233,10 +1234,10 @@
    3,
    1
   ],
-  "source": "Khel Now (predicted XI)",
-  "url": "https://khelnow.com/football/brighton-vs-manchester-united-preview-premier-league-202612",
-  "note": "Predicted XI จากแหล่งเดียว (Khel Now, tier 3) — ยังไม่มีสื่อหลักยืนยัน; พรีวิวของ Onside Arena เห็นตรงกันเรื่อง Verbruggen, Kadıoğlu, Vušković, Struijk แต่ใส่ Costinha ในแนวรับ (แทน Hadjam) — Dunk ไม่ทันเกมนี้; จะเปลี่ยนเป็น XI จริงเมื่อประกาศ",
-  "updatedAt": "2026-12-31T12:20:00Z",
+  "source": "Sports Mole (predicted XI)",
+  "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/predicted-lineups/boscagli-hadjam-decision-brighton-predicted-xi-vs-man-united_612232.html",
+  "note": "Predicted XI — Sports Mole และพรีวิวส่วนใหญ่ตรงกัน: Boscagli กลับมาเล่น LB หลังพลาดเกม Tottenham; ตัวแปร: Statz.ai ยังใส่ Hadjam, SI/LiveScore ใส่ Wieffer และ Minteh; Dunk, Yohanna, Ferguson, Yalcouyé ไม่ทัน, Tzimas ไม่แน่นอน — จะเปลี่ยนเป็น XI จริงเมื่อประกาศ (~18:30 เวลาไทย)",
+  "updatedAt": "2027-01-02T00:20:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
@@ -1263,10 +1264,10 @@
     "photo": "img/cut/pascal-struijk.png"
    },
    {
-    "name": "Jaouen Hadjam",
-    "short": "Hadjam",
+    "name": "Olivier Boscagli",
+    "short": "Boscagli",
     "pos": "LB",
-    "photo": "img/cut/jaouen-hadjam.png"
+    "photo": "img/cut/olivier-boscagli.png"
    },
    {
     "name": "Pascal Groß",
@@ -1287,10 +1288,10 @@
     "photo": "img/cut/diego-gomez.png"
    },
    {
-    "name": "Yasin Ayari",
-    "short": "Ayari",
+    "name": "Jack Hinshelwood",
+    "short": "Hinshelwood",
     "pos": "AM",
-    "photo": "img/cut/yasin-ayari.png"
+    "photo": "img/cut/jack-hinshelwood.png"
    },
    {
     "name": "Maxim De Cuyper",

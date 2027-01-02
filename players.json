@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 19:14",
+ "updated": "2027-01-02 07:14",
  "season": "2026/27",
  "source": "เบอร์เสื้อจาก Premier League / ESPN (ตรวจ 29 พ.ย. 2026)",
  "note": "Mitoma: บางเว็บระบุเบอร์ 22 แต่หน้า Premier League ระบุ 7",
@@ -190,7 +190,7 @@
      "minutes": 132,
      "seasons": 1
     },
-    "status": "Lack of match fitness - 50% chance of playing"
+    "status": "Lack of match fitness - Expected back 5 Jan"
    },
    "fplId": 137
   },
@@ -762,7 +762,7 @@
    "fplId": 504
   }
  ],
- "gw": 18,
+ "gw": 19,
  "nextFixture": {
   "gw": 19,
   "home": "BHA",
