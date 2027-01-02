@@ -108,6 +108,32 @@
  },
  "items": [
   {
+   "id": "xi-bha-mun-confirmed",
+   "date": "2027-01-02",
+   "level": "medium",
+   "cat": "team",
+   "headline": "ตัวจริงเกม Man United ออกแล้ว: Boscagli คืนตำแหน่ง LB — Hinshelwood ยืนหลังกองหน้า",
+   "summary": "Fabian Hürzeler ส่ง 4-2-3-1: Verbruggen; Kadıoğlu, Vušković, Struijk, Boscagli; Groß, Chema Andrés; Gómez, Hinshelwood, De Cuyper; Kostoulas โดย Olivier Boscagli กลับมาแทน Jaouen Hadjam หลังพลาดเกม Tottenham ส่วน Lewis Dunk, Evan Ferguson, Kaoru Mitoma และ Malick Yalcouyé ยังไม่อยู่ในทีม ฝั่ง Man United ของ Pochettino มี Dalot และ Lisandro Martínez กลับมา ขณะที่ Luke Shaw ป่วย",
+   "angle": "ทายสกอร์กันหน่อย! ชุดนี้ชนะ Man United ได้ไหม?",
+   "source": "Yahoo Sports / WhoScored",
+   "author": "",
+   "tier": 3,
+   "url": "https://sports.yahoo.com/soccer/articles/brighton-manchester-united-confirmed-xis-111900583.html",
+   "more": [
+    {
+     "label": "WhoScored",
+     "url": "https://www.whoscored.com/news/0Y4Gh8OhOUOZ6bfnzPTzqQ/show/cng112-20270102-brighton-vs-manchester-united-confirmed-lineup-1798889188"
+    }
+   ],
+   "searchTerm": "Brighton Manchester United confirmed XI",
+   "teams": [
+    "BHA",
+    "MUN"
+   ],
+   "image": "img/p_boscagli.jpg",
+   "imageKind": "player"
+  },
+  {
    "id": "jan-window-2027-plan",
    "date": "2027-01-01",
    "level": "medium",
@@ -653,36 +679,6 @@
    "imageKind": "player"
   },
   {
-   "id": "hurzeler-monaco-reaction",
-   "date": "2026-12-11",
-   "level": "medium",
-   "cat": "press",
-   "headline": "Hürzeler ไม่พอใจหลังหลุดนำ 2-0: 'เป็นสิ่งที่เรายอมรับไม่ได้'",
-   "summary": "หลังเสมอ Monaco 2-2 Fabian Hürzeler บอกว่า Brighton 'โยนชัยชนะทิ้ง' หลังนำ 2-0 ที่ Amex และเรียกการเสียสองประตูในสองนาทีว่าเป็นสิ่งที่ทีมยอมรับไม่ได้ ทีมจะกลับมาเตรียมเกม Everton ในวันอาทิตย์",
-   "angle": "Hürzeler โกรธจริง — ชวนแฟนคุยว่าเกม Everton ต้องแก้อะไรก่อน: เกมรับช่วงท้าย หรือ finishing",
-   "source": "Goal / Sussex Express / beIN Sports",
-   "author": "",
-   "tier": 2,
-   "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/fabian-hurzeler-makes-feelings-clear-after-brighton-throw-away-two-goal-lead-against-monaco-9499409",
-   "more": [
-    {
-     "label": "Goal",
-     "url": "https://www.goal.com/en-ae/news/fabian-hurzeler-brighton-collapse-edan-diop-monaco-draw-conference-league/blt6df0a249823c2f4d"
-    },
-    {
-     "label": "beIN Sports",
-     "url": "https://www.beinsports.com/en-au/football/uefa-conference-league/articles/brighton-threw-the-win-away-against-monaco-laments-hurzeler-2026-12-10"
-    }
-   ],
-   "searchTerm": "Hurzeler Monaco reaction",
-   "teams": [
-    "BHA",
-    "MON"
-   ],
-   "image": "img/p_hurzeler.jpg",
-   "imageKind": "player"
-  },
-  {
    "id": "monaco-2-2",
    "date": "2026-12-11",
    "level": "major",
@@ -1225,7 +1221,7 @@
    "iso": "2027-01-02T12:30:00Z",
    "venue": "Amex"
   },
-  "status": "predicted",
+  "status": "announced",
   "formation": "4-2-3-1",
   "rows": [
    1,
@@ -1234,10 +1230,10 @@
    3,
    1
   ],
-  "source": "Sports Mole (predicted XI)",
-  "url": "https://www.sportsmole.co.uk/football/brighton-and-hove-albion/predicted-lineups/boscagli-hadjam-decision-brighton-predicted-xi-vs-man-united_612232.html",
-  "note": "Predicted XI — Sports Mole และพรีวิวส่วนใหญ่ตรงกัน: Boscagli กลับมาเล่น LB หลังพลาดเกม Tottenham; ตัวแปร: Statz.ai ยังใส่ Hadjam, SI/LiveScore ใส่ Wieffer และ Minteh; Dunk, Yohanna, Ferguson, Yalcouyé ไม่ทัน, Tzimas ไม่แน่นอน — จะเปลี่ยนเป็น XI จริงเมื่อประกาศ (~18:30 เวลาไทย)",
-  "updatedAt": "2027-01-02T00:20:00Z",
+  "source": "Yahoo Sports / WhoScored (confirmed XI)",
+  "url": "https://sports.yahoo.com/soccer/articles/brighton-manchester-united-confirmed-xis-111900583.html",
+  "note": "ตัวจริงประกาศแล้ว — ตรงกับ predicted XI ของ Sports Mole ทุกตำแหน่ง: Boscagli กลับมาเล่น LB; Dunk, Ferguson, Mitoma, Yalcouyé ไม่อยู่ในทีม",
+  "updatedAt": "2027-01-02T12:15:00Z",
   "players": [
    {
     "name": "Bart Verbruggen",
